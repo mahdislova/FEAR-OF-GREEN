@@ -27,9 +27,9 @@
 
 ## Scenes
 
-### 1. Count to fifty (cold open)
+### 1. Eight posts (cold open)
 
-c. 1878, the Reach. Under an iron cot, seven-year-old Alice and ten-year-old Miriam lie flat in the dust. Boots cross the floor above them. A belt buckle clinks against the boards, inches from Alice's face. Miriam puts her hand over her sister's mouth and counts into her ear. "At fifty he's tired. At fifty we run." Alice counts with her. The boots stop at the bed.
+c. 1878, the Reach. Under an iron cot, nine-year-old Alice and thirteen-year-old Miriam lie flat in the dust. Boots cross the floor above them. A belt buckle clinks against the boards, inches from Alice's face. Miriam puts her hand over her sister's mouth and counts into her ear. They can't see the fence from under the bed, so she counts the posts from memory. "Eight posts, Ali. At eight he's done." Alice counts with her. Neither of them moves. The boots stop at the bed.
 
 ### 2. Dawn
 

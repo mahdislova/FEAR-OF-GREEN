@@ -16,4 +16,4 @@
 
 **With Nixon:** the father who never was. Raised him, taught him, pinned the lantern on him, and kept a Hargrave where he could see him. "Did you love me, or did you keep me?" "Yes."
 
-**End.** Confesses (Ep 9). Dies at Morgana's hand when she's freed (Ep 10).
+**End.** Makes his case, with numbers, and is cut off before the one confession that matters (Ep 9). Morgana keeps him: gallowglass, alive, eyes still moving, for ever (Ep 10).

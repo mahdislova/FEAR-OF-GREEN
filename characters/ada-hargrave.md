@@ -12,7 +12,7 @@
 
 **Ep 8.** Nixon: "Did you know?" Ada: "Forgive them? Love, I forgave them before you were born. They took us in when they didn't have to. That's more than God did for Hargrave."
 
-**Death (Ep 9).** She works out the break-out plan and goes to report Nixon to Eldgard, as she reported her brother. On the servants' stair he begs her to wait one night. She touches his cheek: "I'm saving you, love. We're not them. We were never going to be them. We're Hargraves." He panics and holds his hand over her mouth too long. Her lamp smashes on the stairs. She dies still believing.
+**Death (Ep 9).** She works out the break-out plan and goes to report Nixon to Eldgard, as she reported her brother. On the servants' stair he begs her to wait one night. She touches his cheek: "I'm saving you, love. We're not them. We were never going to be them. We're Hargraves." She turns to call up the stair to Eldgard's rooms. He covers her mouth to stop her calling out; she twists against his hand and falls. Her lamp smashes on the stairs. She dies still believing. Tamara's "Mrs Hargrave fell" is literally true.
 
 **Ep 6:** sees Tamara reading Alistair's book in the library, and is afraid. **Ep 9 aftermath:** Tamara finds her body and tells the household she fell.
 

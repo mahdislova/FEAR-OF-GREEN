@@ -13,4 +13,4 @@
 
 **Key lines.** "Where is my child?" (to Jamie, Ep 1). "My child is out." (Ep 1 tag). "My child." (Ep 8 tag).
 
-**End (Ep 10).** Freed. Kills Eldgard. The ship damages London. Morgana waits aboard the ship. When her child chooses Alice, she lets her stay and departs in silence.
+**End (Ep 10).** Freed. Keeps Eldgard alive in gallowglass, the way he kept her. The ship damages London. Morgana waits aboard the ship. When her child chooses Alice, she lets her stay and departs in silence.

@@ -2,7 +2,7 @@
 
 **Cold open:** 1873, the offspring's side. Jamie's room first.
 
-**In short:** Nixon kills Ada to protect the break-out, frees Marsh from Newgate and storms the Works with Nathaniel and Alice. Eldgard confesses, and the one question his son asks goes unanswered. Across town the war for the Lambrick chair ends in the snow at Gin Lane.
+**In short:** Nixon kills Ada to protect the break-out, frees Marsh from Newgate and storms the Works with Nathaniel and Alice. Eldgard makes his case, and the one question his son asks goes unanswered. Across town the war for the Lambrick chair ends in the snow at Gin Lane.
 
 **Change:** the truth is spoken aloud.
 
@@ -22,7 +22,7 @@
 - At Newgate Marsh tells Nixon he is his uncle. He can get them into the Works by freight and stop the draw. Nixon breaks him out with Ada's blood on his cuffs.
 - **The Duke's warrant, in person:** the Charter suspended; Royal Engineers in the vaults at dusk. The Crown's coal goes to Tamara in front of her brother. "Whose name is on the East's carts?" (Ep 4's question, returned.) Their father's runner reaches the gate before the Duke's carriage has left it: Lord Lambrick has sent for his lawyer, and for Tamara, tonight. Hector orders the hit before he's home.
 - **Imprint reveal #2:** Morgana tells the Lost One she did what she was told: both boys, both seeds. "Did I love you because I was made to?" Alice answers the old way: "You're mine." (Ep 10 corrects it.)
-- **Eldgard's confession, with numbers.** He comes alone because the lock answers only the mind he put in Nathaniel; he needs his son willing. "Did you love me, or did you keep me?" "Yes." Then Nathaniel: "A son, or the lock?" Morgana's palm hits the glass before the answer.
+- **Eldgard's case, with numbers.** He comes alone because the lock answers only the mind he put in Nathaniel; he needs his son willing. "Did you love me, or did you keep me?" "Yes." Then Nathaniel: "A son, or the lock?" Morgana's palm hits the glass before the answer.
 - **Marsh dies at the wheel,** unseen, and jams it with his body. **Byron comes back** through the core guard's stair and talks half the guard down.
 - **Tamara's track.**
   - *The servants' stair:* she finds Nixon over Ada and takes the lamp. "Go. Whatever you're doing, go now." Love: she saves him. Power: she holds his worst act for ever.
@@ -38,7 +38,7 @@
 
 ### 2. The servants' stair
 
-Before dawn. Nixon is halfway down the servants' stair with the transfer papers in his coat when he sees lamplight above him, turning toward Eldgard's rooms. Ada read the destination upside down. He goes back up two at a time and catches her on the landing. He takes her arm. She pulls. The lamp smashes. She goes down the stairs, all of them, and lies still on the flags.
+Before dawn. Nixon is halfway down the servants' stair with the transfer papers in his coat when he sees lamplight above him, turning toward Eldgard's rooms. Ada read the destination upside down. He goes back up two at a time and catches her on the landing. He takes her arm. She turns to call up the stair toward Eldgard's rooms. He puts his hand over her mouth to stop the shout. She twists against it. The lamp smashes. She goes down the stairs, all of them, and lies still on the flags.
 
 He goes down after her. Out of the habit of saving her a job, he rights the lamp. He has promised to carve on Sunday. He stands there with the lamp in his hands and her blood on his cuffs.
 

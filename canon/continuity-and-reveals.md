@@ -58,7 +58,7 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | The way into the pod is buried in Nathaniel's 1873 memory | The Lost One | Ep 7 | Nathaniel: Ep 7, when she reminds him |
 | Tamara can read Alistair's book | Eldgard (he gave it to her), Tamara; Ada sees it | Ep 6 | — |
 | The beacon (what opening the pod calls) | Eldgard; Tamara (from the book, Ep 8) | Ep 1 cold open | Nathaniel: Tamara keeps it from him on their wedding day (Ep 8) |
-| Nixon killed Ada | Nixon, Tamara | Ep 9 | The household is told she fell |
+| Nixon killed Ada | Nixon, Tamara | Ep 9 | The household is told she fell, which is literally true; only Nixon and Tamara know what came before the fall |
 | Eldgard is alive inside the gallowglass | Morgana | Ep 10 | The Royal Engineers, at dusk (Ep 10). London: Season 2 |
 | Hector ordered Tamara killed | Hector, Ajax | Ep 9 | Tamara: from Ajax, before the tag (off screen; the audience learns it in the crater) |
 | Tamara killed Hector | Tamara, Ajax | Ep 9 tag | London blames the East (Ep 10). Lord Lambrick: suspects at dawn (Ep 10) and never asks. Nixon: Season 2 |
@@ -140,11 +140,11 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Miriam's feet know the throw (Eps 1–2, 7) | They walk the Lost One home to a door she has no key for (Ep 7) |
 | Byron sealed alive in the ring's green shell (Ep 6) | Morgana keeps Eldgard in gallowglass, alive (Ep 10) |
 | The Duke's warrant: engineers at dusk (Ep 9) | They find Eldgard in crystal beside the empty pod (Ep 10) |
-| Under the bed: "At fifty we run" (Ep 7 cold open) | Alice's love as holding on: "You're mine" (Ep 9); she lets go at the ship (Ep 10) |
+| Under the bed: "Eight posts, Ali. At eight he's done." Neither sister moves (Ep 7 cold open) | "Nine is the one where we get up" (Ep 8); Alice's love as holding on: "You're mine" (Ep 9); she lets go at the ship (Ep 10) |
 | Jennie confesses the bridge arch on her knees; "She is really, truly gone" (Ep 6) | Jennie keeps it from Alice. In the riot she has to take the hand that told her (Ep 7); she names Josephine to Alice (Ep 8) and signs (Ep 9) |
 | "The spare orange you always carried" (Ep 6) | The orange in Jennie's room at dawn (Ep 10) |
 
 ## Gin Lane and the Works approach
 
-- Ep 5 establishes the isolation fault, Byron’s gift and Marsh’s boyhood service. Ep 6 ends on the shield. Ep 7 follows Byron out of it and into the relief effort.
+- Ep 5 establishes the isolation fault, the ring Eldgard issued Byron, and Marsh’s boyhood service. Ep 6 ends on the shield. Ep 7 follows Byron out of it and into the relief effort.
 - Ep 8 gives Nixon a reason to seek Marsh before Ada confronts him. Ep 9 confirms the kinship and the cleaning shutdown in Marsh’s own words. Marsh halts extraction. Ep 10 frees Morgana and ends the light.
