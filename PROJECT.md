@@ -29,16 +29,17 @@ A ten-episode gothic drama. London, November 1889. The whole city glows green, a
 
 ## Open questions
 
-- The writer's plot twist (mentioned, not yet given).
-- **Ep 3:** the cold open remains open.
-- **After cutting Jamie-alive:** Byron's secret and the Ep 5 title.
-- **New reveal staging:** what brings Nathaniel into Alice and the Lost One's Ep 7 conversation; enough aftermath for the East End freeze, shared confession and Jennie's Josephine disclosure.
-- The tag at the end of Episode 9.
-- Josephine's fate after the finale.
-- The scale and staging of the ship's damage in Episode 10.
-- The book Miriam stole from the Lambrick Narrows consignment (Ep 1): what it is, and what the Lambricks aren't admitting.
+- The writer's plot twist: given and placed. Hector orders Tamara killed; Ajax sells him to her; she kills him in the Gin Lane crater (Ep 9 tag).
+- **Ep 3:** the cold open: the Essex marsh line, Nixon's scarf.
+- ~~Byron's secret~~ dropped. Ep 5 is titled **The Second Statement**.
+- **Ep 7 staging:** Nathaniel arrives at the Bounds room from Ren's table. The Lost One walks home from the riot on Miriam's feet and waits on the stair without a key ("The stair").
+- The tag at the end of Episode 9: Tamara kills Hector in the Gin Lane crater. (The fracture across Morgana's glass closes the vault scene before it.)
+- Josephine's fate: Grise takes her downriver in the first dark night (Ep 10). They flee together. Season 2.
+- The scale and staging of the ship's damage in Episode 10: it comes down over Tyburn; its wake tears off church spires and brings chimneys down across Fleet Street.
+- The book Miriam stole from the Lambrick Narrows consignment (Ep 1): Hector's private audit proving the Gin Lane housings are fractured; Grise sells it back (Ep 4); Hector says nothing (Ep 6).
 - Whether Nathaniel knows what opening the pod will call (the beacon).
 - The chief engineer's name. (His Ep 1 tag scene is cut.)
 - Marsh's arrest date; Nixon's mother's name.
 - The Lantern Hymn: keep it, and is it Morgana's lullaby?
 - The aura's finer rules (proximity, exposure).
+- **The intern merge (`claude/intern-merge`):** your calls are listed in `drafts/claude/intern-merge-review.md`.

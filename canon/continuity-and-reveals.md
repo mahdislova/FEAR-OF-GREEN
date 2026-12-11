@@ -44,7 +44,7 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Alice was hired to get close to Nathaniel | Josephine, Grise, Alice | Ep 2 | Nathaniel: Ep 6 (Alice tells him herself, the night they get together) |
 | Miriam drowned their stepfather to join the Vykra | Grise (Miriam is dead) | Ep 6 | Alice: Ep 6 (Grise); confirmed Ep 7 (the Lost One) |
 | Josephine killed Miriam | Josephine; Jennie (witness) | Ep 2 (she burns her gloves). Played as dread, not a twist | Alice: Ep 8, after her return |
-| The Lost One isn't Miriam | The Lost One | Ep 1 | Jennie: Ep 2 threshold (saw Miriam fall; recognizes the impossible return). Grise: Ep 4 (the hand-sign). Josephine: Ep 6 (from Alice’s reports and Grise’s test). Alice: Ep 7, told by the Lost One just before Nathaniel hears the Jamie confession |
+| The Lost One isn't Miriam | The Lost One | Ep 1 | Jennie: Ep 2 threshold (saw Miriam fall; recognizes the impossible return); told outright by the Lost One in Ep 6, and keeps it from Alice. Grise: Ep 4 (the hand-sign). Josephine: Ep 6 (from Alice’s reports and Grise’s test). Alice: Ep 7, told by the Lost One just before Nathaniel hears the Jamie confession |
 | Josephine paid Grise to remove the witness | Josephine, Grise | Ep 6 | Jennie: Ep 7 |
 | Grise's lie that Miriam ran off and left Alice | Grise, Jennie | Ep 2 | Alice knows Grise is lying: Ep 3 (she has Miriam at home). Alice learns Miriam died: Ep 7. That Grise sold the rendezvous: Ep 8 |
 | "Miriam" is back | Alice, Ren, Jennie | Ep 2 | Grise: Ep 3, from the street after the market |
@@ -59,10 +59,17 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Tamara can read Alistair's book | Eldgard (he gave it to her), Tamara; Ada sees it | Ep 6 | — |
 | The beacon (what opening the pod calls) | Eldgard; Tamara (from the book, Ep 8) | Ep 1 cold open | Nathaniel: Tamara keeps it from him on their wedding day (Ep 8) |
 | Nixon killed Ada | Nixon, Tamara | Ep 9 | The household is told she fell |
+| Eldgard is alive inside the gallowglass | Morgana | Ep 10 | The Royal Engineers, at dusk (Ep 10). London: Season 2 |
+| Hector ordered Tamara killed | Hector, Ajax | Ep 9 | Tamara: from Ajax, before the tag (off screen; the audience learns it in the crater) |
+| Tamara killed Hector | Tamara, Ajax | Ep 9 tag | London blames the East (Ep 10). Lord Lambrick: suspects at dawn (Ep 10) and never asks. Nixon: Season 2 |
+| Josephine fled with Grise | Josephine, Grise, a waterman | Ep 10 | Nathaniel: finds the empty jewel case that night (Ep 10). Alice: Season 2 (she left Josephine for the law) |
+| Josephine killed Miriam (Nathaniel) | — | — | Nathaniel: Ep 10, from Alice on the cellar step |
+| Marsh died at the wheel | The two core guard | Ep 9 | Nixon: Ep 10, when he finds the body |
+| The Crown means to enter the vaults | The Duke, Eldgard | Ep 6 (the ultimatum) | Everyone: Ep 9 (the warrant) |
 | The Hargrave massacre | Eldgard, Ada, Marsh | Ep 8 cold open | Nixon: Ep 8 |
 | Marsh is Nixon's uncle | Ada, Marsh | Ep 4 (hinted) | Nixon: Ep 9 |
 | The yield is failing | Eldgard, the chief engineer | Ep 1 | Lambrick: suspects Ep 2 (the hour of the Duke’s question), confirms Ep 4. London: Ep 4 |
-| A book in the Lambrick Narrows consignment; Miriam stole it for Grise | Hector, Miriam, Grise | Ep 1 | Open |
+| A book in the Lambrick Narrows consignment: Hector's private audit proving the Ring's Gin Lane housings are fractured. Miriam stole it for Grise | Hector, Miriam, Grise | Ep 1 | Grise sells it back to Hector (Ep 4). Hector knows Gin Lane will fail and says nothing (Ep 6). Tamara: sees it in his drawer (Ep 7); takes it and reads it to him as he dies (Ep 9) |
 | The chief engineer sold out to Lambrick | The engineer, Lambrick | Ep 4 | Nathaniel: unset |
 
 ## Setups and payoffs
@@ -80,13 +87,18 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Hector pays the Gin Lane widows; Tamara holds the ledger (Ep 3) | Gin Lane trusts Lambrick coal (Ep 7); Tamara gives it away free (Ep 10) |
 | Nathaniel sends Nixon's search to the wrong street (Ep 3) | Nixon remembers the map (Ep 5) |
 | Josephine offers her wrist for the buttons (Ep 4); "Have you family, Miss Bounds?" (Ep 5) | Alice stops at two buttons (Ep 8); "I chose you so I'd have to look at you" (Ep 10) |
-| Miriam's one-handed throw on the Narrows raid (Ep 1) | The girl throws a boy the same way; Alice recognises it (Ep 2) |
+| Miriam's one-handed throw on the Narrows raid (Ep 1); Alice has never landed it | The girl throws a boy the same way; Alice recognises it (Ep 2). Alice lands it for the first time on the roofs (Ep 7) |
 | Tamara's fingers on the engagement letter in her glove (Ep 3) | The toast she makes herself (Ep 5) |
 | Nathaniel watches Eldgard give Nixon the keys, then gives Nixon a false account of the study (Ep 2) | The Works drawing gives Nathaniel reason to doubt it (Ep 4). He produces the shard after dinner and Nixon takes his statement again (Ep 5). |
 | Alice buttons Josephine’s cuff while reporting (Ep 4) | She stops halfway after Jennie names Josephine (Ep 8). The dye on Alice’s hem gives Josephine Jennie’s address. Jennie brings Alice the arrest news. |
 | Tamara asks Nixon for time to speak to Hector (Ep 3) | The public toast reaches Nixon before she tells him herself (Ep 5). |
 | Ada sends Marsh his spectacles (Ep 4) | Nixon’s first kindness to his uncle comes from the aunt who reported him. He frees him in Ep 9. |
-| Ada polishes lamps (Ep 1) and feeds Nixon at the wake: "You're thin, love" (Ep 2) | Her death on the servants' stair (Ep 9) |
+| Ada polishes lamps (Ep 1) and feeds Nixon at the wake: "You're thin, love" (Ep 2); mends his shirts at midnight: "A house doesn't ask to be built" (Ep 6) | Her death on the servants' stair (Ep 9) |
+| Josephine and Ada at the scullery table: "Do you ever hate this house?" (Ep 6) | Ada dies keeping the house's secret (Ep 9); Josephine leaves it with the pearls (Ep 10) |
+| Nixon: "I do what I'm told because if I don't, I sleep in the mews" (Ep 3) | He hands Eldgard the journal anyway (Ep 5); "Did you love me, or did you keep me?" (Ep 9) |
+| Miriam's red mittens at the bridge (Ep 1); the girl won't take them off (Ep 3) | She pulls them on, waiting on the stair (Ep 7); her mittened hand finds Alice's at the ramp (Ep 10) |
+| Hector: "We take the room we're given." Tamara: "I'm measuring the foundations." (Ep 7) | The heir paper, folded next to the audit (Ep 10) |
+| Byron let the boy believe he'd dreamed it (Ep 6) | "I said nothing for sixteen years. I'm done saying nothing." (Ep 9) |
 | Marsh pinches Nixon's chin (Ep 4) | Nixon learns he's his uncle (Ep 9) |
 | The nightmare: a shadow, eyes as limitless as the sky (Ep 2 cold open) | The full 1873 memory (Ep 6) |
 | Nathaniel's unexplained genius (Ep 1) | It was planted (Ep 6), and it opens the pod (Ep 10) |
@@ -98,12 +110,39 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Nathaniel conceals the suspected Frost Killer from Nixon (Eps 3–5) | Nixon discovers the concealment (Ep 5); Nathaniel hears her account with Alice (Ep 7) and confirms it to Nixon before the raid (Ep 8) |
 | Alice stops Nathaniel restraining the Lost One, then sends her away (Ep 7) | She returns to the Lost One by choice (Ep 8); Nathaniel opposes the child's imprisonment without forgiving Jamie's death |
 | The counting game, "eight posts" (Ep 2 onward) | "Nine is the one where we get up" (Ep 8) |
-| Tamara writes the time of the Duke’s question on the back of the Narrows tally (Ep 2) | Open |
+| Tamara writes the time of the Duke’s question on the back of the Narrows tally (Ep 2) | Her card at the hearing: "Ask the Duke how many days" (Ep 4) |
 | Alistair's book in cipher | Tamara cracks it (Ep 8) |
 | The chief engineer's yield figures (Ep 4) | Lambrick learns the secret |
 | Jennie rides the Narrows raid with Miriam and Alice (Ep 1); witnesses the bridge | She names Josephine to Alice after Alice returns (Ep 8), then signs her bridge testimony (Ep 9) |
 | Morgana: "Where is my child?" (Ep 1) | "My child." (Ep 8 tag) |
-| Alistair: "You have my word." (Ep 4 cold open) | He closes the pod (Ep 10 cold open) |
+| Alistair: "You have my word." (Ep 4 cold open) | He closes the pod and has the ledger record she gave her life freely (Ep 10 cold open) |
+| The Duke keeps his word for Jamie (Ep 2); broken at the hearing; "Ask me when the lamps in my sister's street go out" (Ep 4) | His ultimatum at the Works (Ep 6); his warrant suspends the Charter (Ep 9) |
+| The Duke's ultimatum: engineers in the vaults if the light fails (Ep 6) | Eldgard keeps the West lit and cuts the East (Ep 6 tag) |
+| Grise sells to everyone (Eps 1–4); the reward on the Frost Killer bulletin (Ep 3) | The bounty men in the Shadwell fog; Jennie sees what Alice is and lies for her (Ep 4) |
+| Ada meets Jamie on the servants' stair the night he dies (Ep 1) | Ada dies on the same stair (Ep 9) |
+| Half an orange on Miriam's pillow (Ep 1) | Alice halves an orange with the Lost One (Ep 10, last scene) |
+| Hector locks the Gin Lane audit away and says nothing (Eps 4, 6); Tamara glimpses it in his drawer (Ep 7) | "You knew this street would go." (Ep 9 tag) |
+| Tamara writes Ajax's dead men's names, which Hector never asked (Ep 3); Ajax takes her first cart east (Ep 7) | "Everyone has a price, sir. Sorry." (Ep 9 tag) |
+| Hector asks the Duke how many days, in front of the Lords (Ep 4) | The Duke asks Hector whose name is on the carts, in front of the clerks (Ep 9) |
+| Tamara's lie: prove your worth and your father will see you (her dossier); "Your sister found them. You'll say them." (Ep 4) | Her brother sees her first, and orders her killed (Ep 9); her father names her heir over Hector's body (Ep 10) |
+| "You paid them. She remembered them." (Ep 3); "I put her in it." "Did you." (Ep 6) | The heir paper (Ep 10) |
+| Lord Lambrick: "Hector will have it. You'll be the one who keeps him alive." (Ep 7) | "Don't make me regret the one who lived." (Ep 10) |
+| Tamara does up Hector's cuff on her wedding morning; he shares his breakfast (Ep 8) | She does up his cuff as he dies (Ep 9 tag) |
+| Lord Lambrick sends for his lawyer, and for Tamara alone (Ep 9) | It's what makes Hector order the hit (Ep 9) |
+| Grise's bridge-night page Alice can't read (Ep 6) | Grise burns it with her last match when Jennie's statement reaches her (Ep 10) |
+| Josephine burns her gloves while Grise stitches a knot (Ep 2) | Grise hands Josephine a new pair, knot inside, and takes her downriver (Ep 10) |
+| "I just want a room where you aren't holding a knife." (Ep 6) | Burned hand in ruined hand on the cellar step, no knife in it (Ep 10) |
+| "Blow out the lamp, Nat." The first time she uses his name, after the near-kiss (Ep 4) | "Together, Nat. Look at me. On three." (Ep 10) |
+| Eldgard put the lock's mind in Nathaniel (Ep 6); he asks his son to turn it (Ep 9) | Nathaniel turns it the other way (Ep 10) |
+| "Did you ever see a son? Or did you just see the lock?" Cut off by Morgana's palm (Ep 9) | "You were going to tell me." The crystal father can never answer (Ep 10) |
+| Ada sends Marsh his spectacles, mended with thread (Eps 4–5) | He dies in them at the wheel (Ep 9); Nixon keeps them (Ep 10) |
+| Byron's years as a guard of the core; the ring (Eps 5–6) | He comes through the core guard's stair and talks half the guard down (Ep 9) |
+| Miriam's feet know the throw (Eps 1–2, 7) | They walk the Lost One home to a door she has no key for (Ep 7) |
+| Byron sealed alive in the ring's green shell (Ep 6) | Morgana keeps Eldgard in gallowglass, alive (Ep 10) |
+| The Duke's warrant: engineers at dusk (Ep 9) | They find Eldgard in crystal beside the empty pod (Ep 10) |
+| Under the bed: "At fifty we run" (Ep 7 cold open) | Alice's love as holding on: "You're mine" (Ep 9); she lets go at the ship (Ep 10) |
+| Jennie confesses the bridge arch on her knees; "She is really, truly gone" (Ep 6) | Jennie keeps it from Alice. In the riot she has to take the hand that told her (Ep 7); she names Josephine to Alice (Ep 8) and signs (Ep 9) |
+| "The spare orange you always carried" (Ep 6) | The orange in Jennie's room at dawn (Ep 10) |
 
 ## Gin Lane and the Works approach
 
