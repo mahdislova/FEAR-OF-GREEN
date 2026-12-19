@@ -32,28 +32,21 @@
 
 ## Scenes
 
-### 1. The Works meeting — morning after the toast *(intercut with Sc. 4, The Duke)*
+### 1. The Works meeting & the Duke — morning after the toast
 
-Hector has left the engineer’s figures at Tamara’s place. She reads them while Eldgard asks how many hours cutting the East will buy. The engineer gives him the number. Tamara has a finger beside the same figure on the page, and another on the engineer's pencilled note beside Gin Lane: *fractured district housing*. “Drain that branch before you cut it, or it goes.” Eldgard: “Next estimate.” She tries once more. “And when do they come back on?” The engineer waits for Eldgard. Eldgard asks for the next estimate. The engineer turns his page.
+Hector has left Silas’s figures at Tamara’s place. She reads them while Eldgard asks how many hours cutting the East will buy. Silas gives him the number. Tamara has a finger beside the same figure on the page, and another on Silas's pencilled note beside Gin Lane: *fractured district housing*. “Drain that branch before you cut it, or it goes.” Eldgard: “Next estimate.” She tries once more. “And when do they come back on?” Silas waits for Eldgard. Eldgard asks for the next estimate. Silas turns his page.
 
-Last night she wanted to hear what went missing from the papers. By the time the meeting ends she understands that nobody has agreed when the East will get its light back. She keeps her copy of the figures. Eldgard makes the decision at the end of the episode.
-
-*Edit cue:* braid directly with Sc. 4 (the Duke's ultimatum) so Eldgard takes the Crown's blow in the same breath as the district-cut math; play Scs. 7 → 8 → 9 as one continuous midnight movement through Shadwell and Mayfair, and cut straight from Sc. 10 (Nixon following in the snow) into Scs. 11–13 so the vice is already closed during the kiss and confession.
-
+Eldgard steps straight from the meeting into his office to find the Duke waiting without an appointment, refusing to sit. The Lords are drafting a requisition. If the light fails in the frost, the Crown will send the Royal Engineers into the vaults with picks to find out why. He gives Eldgard until the frost breaks. "You asked me to be wrong in public. I won't be wrong twice." He goes out into the rain. Eldgard turns Silas's figures face down.
 
 ### 2. The corridor
 
-Eldgard catches Tamara outside the meeting room. "You were right about the branch." "Then why—" "Because being right about one street is easy. You'll learn." He takes a book from under his arm. Alistair's, in his private cipher; no Harding has read it in a hundred years. The mother is failing faster than the yield admits, the child is loose, and he needs the old instructions. "Can you?" She takes the book. She doesn't ask what the instructions are for.
+Still carrying the Duke's ultimatum, Eldgard catches Tamara outside the meeting room. "You were right about the branch." "Then why—" "Because being right about one street is easy. You'll learn." He takes a book from under his arm. Alistair's, in his private cipher; no Harding has read it in a hundred years. The mother is failing faster than the yield admits, the child is loose, and he needs the old instructions. "Can you?" She takes the book. She doesn't ask what the instructions are for.
 
 ### 3. The tail
 
-Harding House, breakfast. Nathaniel has slept here since he gave his second statement. Eldgard is warm with him, warmer than he has ever been. Nixon stands at the door in his Guard coat. When Nathaniel goes out, Nixon goes out too, twenty yards behind. Neither of them mentions it.
+Harding House, late morning. Nathaniel has slept here since he gave his second statement. Eldgard is warm with him, warmer than he has ever been. Nixon stands at the door in his Guard coat. When Nathaniel goes out, Nixon goes out too, twenty yards behind. Neither of them mentions it.
 
-### 4. The Duke
-
-The Works, Eldgard's office. The Duke arrives without an appointment and doesn't sit. The Lords are drafting a requisition. If the light fails in the frost, the Crown will send the Royal Engineers into the vaults with picks to find out why. He gives Eldgard until the frost breaks. "You asked me to be wrong in public. I won't be wrong twice." He goes out into the rain. Eldgard turns the engineer's figures face down.
-
-### 5. Crumpets
+### 4. Crumpets
 
 The workshop, afternoon. Jennie arrives in a laundry coat three sizes too big, sleeves rolled twice, and starts unloading it like a conjuror. Two crumpets, squashed flat. A twist of salt. A knob of butter wrapped in a dock leaf. A thimble, which isn't food, and which she looks at as if it has betrayed her.
 
@@ -63,7 +56,7 @@ Jennie toasts the crumpets on Nathaniel's cold-sink, which nobody thought of bef
 
 Alice laughs until her throat hurts. Jennie laughs so hard she has to sit on the floor. For a few minutes three young women laugh in a cold room, and nobody in London is hunting anyone.
 
-### 6. Is she in there?
+### 5. Is she in there?
 
 Alice goes downstairs to check the alley door. Her steps fade on the stair.
 
@@ -81,79 +74,21 @@ Footsteps on the stair. Jennie scrubs her face on her enormous sleeve, gets up a
 
 When Jennie has gone, the girl takes two folded sheets out of her pocket and gives them to Alice: the outside of the ornament, and the inside she drew from memory. "Bring him back. When it's safe." Alice folds them into her coat.
 
-### 7. Josephine and Grise
+### 6. Edge to edge
 
-The Shadwell laundry, the back room. Josephine has come in person. Grise tells her what she found in her own test: the girl living with Alice isn't Miriam. Josephine works out the timing herself: the night the ornament broke, the night of the bridge. The sister she hired is living with the face of the girl she killed.
-
-"You were the one holding the knife. And you hired her sister."
-
-There's a witness to the bridge. Josephine puts a purse on the ironing board. Grise makes it disappear.
-
-### 8. Two keepers
-
-Harding House, past midnight. Josephine comes in through the area door from Shadwell with Grise's receipt in her glove and finds the scullery lamp still lit. Ada is at the table mending Nixon's shirts, the way she has every Thursday for twenty years. She starts to rise. Josephine tells her to sit.
-
-Josephine doesn't go up. She sits on the other side of the table in her good coat and watches Ada's swollen fingers work the needle. Forty years under this roof for one of them, thirty for the other, and neither with a drop of Harding blood. Neither of them can say what she's done tonight, or any night.
-
-"Do you ever hate this house, Ada?"
-
-Ada doesn't look up from the needle. "A house doesn't ask to be built, ma'am. It only asks to be swept." She bites off the thread. "When the master took my brother, he gave my nephew a captain's coat. God never offered me half as good a trade."
-
-Josephine looks at the shirt in Ada's lap: Nixon's, the collar turned so the wear won't show. She thinks of her own son's collar, and what she has just paid for. "No," she says. "Nor me."
-
-She goes upstairs. Ada threads the needle again, and holds it a moment longer than she needs to before she starts.
-
-### 9. The ledger room
-
-Night. Alice goes into the Shadwell laundry the Vykra way: across the drying lines, round the bell wire, through the shutter. Grise's ledger is open on the desk. The bridge night is there in Grise's private marks, and Alice can't read a word of it.
-
-The lamp comes up. Grise is in the doorway. A heartbeat later Alice is behind her with a knife under her chin. Nobody saw her cross the room.
-
-Grise doesn't struggle. She chooses cruelty. "Want to know what your sister paid to get in? Your stepfather. She was sixteen. The river." Alice's knife hand doesn't move. Then it does, away. Grise has won and they both know it. Alice goes out the way she came.
-
-### 10. Left at the chimneys
-
-Nathaniel goes over the Harding roofs the way he and Jamie did as boys. At the chimneys he stops and checks the street. It's empty. He's lost the tail. He goes left.
-
-Two roofs on, Nixon is already sitting on a parapet in the snow. He didn't follow. He knew. "You always went left at the chimneys," he says, to nobody. He gets up and goes after him.
-
-### 11. Edge to edge
-
-The workshop. Alice gives Nathaniel the drawings. He lays them edge to edge on the bench: the outside and the inside of the same wall. The lines meet. She remembers being inside it.
+Dusk, the workshop. Alice brings Nathaniel the drawings while Nixon's shift changes. He lays them edge to edge on the bench: the outside and the inside of the same wall. The lines meet. She remembers being inside it.
 
 He asks the Lost One if he may put the gauntlet to her wrist to read her cold. She holds out her arm. The coil touches her skin. Her cold answers it, and green light jumps between them with a shriek like the ornament breaking. Nathaniel goes down.
 
-### 12. 1873
+### 7. 1873
 
 Nathaniel at five, in bed. Something slips into the room. Eyes as limitless as the sky. Something goes into him and stays: the shape of a coil, the way a lock thinks. Under it all, a machine holding a signal down, the way you hold a hand over a mouth. Then his father in the doorway with a lantern, swinging it slowly, speaking softly. *A dream. You had a dream.* The light swings. The boy forgets.
 
 He wakes on the workshop floor retching, with blood in his mouth. Alice has his head in her lap and her fingers in his hair, and she doesn't stop when he opens his eyes. His genius was never his. His father didn't just forget him; he erased him. He holds onto her sleeve like a boy, and for once she lets someone hold on.
 
-### 13. Paid at first
+### 8. You were always enough
 
-Later, by one candle. The Lost One is asleep behind the curtain. Nathaniel has stopped shaking, mostly. He takes Alice's hand, the one with the rag still wrapped round the knuckles, and doesn't let go.
-
-"When this is over, come with me. You and Miriam. We take a train north, somewhere the light doesn't cost anybody anything. I don't care about the Works. I don't care about him." He looks at her hand in his. "I just want a room where you aren't holding a knife."
-
-She takes her hand back as if it's burned her. She can't take the gentleness, because she knows what she is. She goes to her coat, takes out Grise's envelope and puts it on the bench between them, his name on the front in Grise's hand.
-
-"Your mother paid for this. She hired me through Grise the week Jamie was buried, to get close to you and tell her where you went."
-
-He looks at the envelope a long time. His hand goes to his own breast pocket, where Jamie's ticket has been since the funeral, her name on it in a clerk's hand. He doesn't take it out. "Paid. All of it?"
-
-"At first. Never after." Her voice holds, barely. "Before I knew who you were."
-
-The cruel thing comes out of him before he can stop it. "Did she pay you to let me kiss you?"
-
-She doesn't hit him. She doesn't leave. She stands there and lets it land on her, because she thinks she's earned it. "Nobody's ever paid me enough for that."
-
-He puts his face in his hands. When he looks up she's still there. He doesn't leave. Neither does she. That night they stop circling.
-
-Outside, in the snow, Nixon looks up at the lit window for a long time. Then he decides.
-
-### 14. You were always enough
-
-Harding House, dawn. Byron is laying the breakfast silver. Nathaniel stands in the pantry door with dried blood on his collar. "Byron. What's under the Works?"
+Harding House, early evening. Still shaken, dried blood on his collar, Nathaniel walks straight into the pantry where Byron is laying the evening silver. "Byron. What's under the Works?"
 
 Thirty years of silence give out. "A woman. In a pod. That's the light, Master Nat. That's all it ever was."
 
@@ -165,7 +100,67 @@ Byron's hands keep wrapping the fork in its cloth. They're shaking. "I sat with 
 
 "What should I have told a five-year-old boy? You were happy, building your little carts. It was the only kindness anyone in this house could give you, and it wasn't much." Then, his silver-polishing thumb never stopping, the uglier truth comes out: "I didn't just sit by your bed, Master Nat. I poured the brandy your father drank before he took the lantern into your room." And because it's the thing he has wanted to say for sixteen years: "Your father didn't make you clever. You were always enough."
 
-### 15. Two books
+When Nathaniel goes, Byron sets down the silver cloth, takes his old heavy coat off its peg, and heads east toward Gin Lane — done standing quietly inside this house.
+
+### 9. Josephine and Grise
+
+*Play Scs. 9 → 10 → 11 as one continuous night movement through Shadwell and Mayfair.* The Shadwell laundry, the back room. Josephine has come in person. Grise tells her what she found in her own test: the girl living with Alice isn't Miriam. Josephine works out the timing herself: the night the ornament broke, the night of the bridge. The sister she hired is living with the face of the girl she killed.
+
+"You were the one holding the knife. And you hired her sister." Grise adds one quiet barb from her noon test: "You hired her to watch your boy. Better check she's still looking at him the way you paid for."
+
+There's a witness to the bridge. Josephine puts a purse on the ironing board. Grise makes it disappear.
+
+### 10. Two keepers
+
+Harding House, late evening. Josephine comes in through the area door from Shadwell with Grise's receipt in her glove and finds the scullery lamp still lit. Ada is at the table mending Nixon's shirts, the way she has every Thursday for twenty years. She starts to rise. Josephine tells her to sit.
+
+Josephine doesn't go up. She sits on the other side of the table in her good coat and watches Ada's swollen fingers work the needle. Forty years under this roof for one of them, thirty for the other, and neither with a drop of Harding blood. Neither of them can say what she's done tonight, or any night.
+
+"Do you ever hate this house, Ada?"
+
+Ada doesn't look up from the needle. "A house doesn't ask to be built, ma'am. It only asks to be swept." She bites off the thread. "When the master took my brother, he gave my nephew a captain's coat. God never offered me half as good a trade."
+
+Josephine looks at the shirt in Ada's lap: Nixon's, the collar turned so the wear won't show. She thinks of her own son's collar, and what she has just paid for. "No," she says. "Nor me."
+
+She goes upstairs. Ada threads the needle again, and holds it a moment longer than she needs to before she starts.
+
+### 11. The ledger room
+
+Night. Alice goes into the Shadwell laundry the Vykra way: across the drying lines, round the bell wire, through the shutter. Grise's ledger is open on the desk. The bridge night is there in Grise's private marks, and Alice can't read a word of it.
+
+The lamp comes up. Grise is in the doorway. A heartbeat later Alice is behind her with a knife under her chin. Nobody saw her cross the room.
+
+Grise doesn't struggle. She chooses cruelty. "Want to know what your sister paid to get in? Your stepfather. She was sixteen. The river." Alice's knife hand doesn't move. Then it does, away. Grise has won and they both know it. Alice goes out the way she came.
+
+### 12. Left at the chimneys
+
+*Cut straight into Sc. 13 so the vice is already closed during the kiss and confession.* Knowing what is under the Works, Nathaniel climbs back over the Harding roofs toward the workshop the way he and Jamie did as boys. At the chimneys he stops and checks the street. It's empty. He's lost the tail. He goes left.
+
+Two roofs on, Nixon is already sitting on a parapet in the snow. He didn't follow. He knew. "You always went left at the chimneys," he says, to nobody. He gets up and goes after him.
+
+### 13. Paid at first
+
+The workshop, night, by one candle. The Lost One is asleep behind the curtain. Nathaniel has told Alice nothing yet of the pod; he just wants her out of London before his father's house swallows them both. He takes Alice's hand, the one with the rag still wrapped round the knuckles, and doesn't let go.
+
+"When this is over, come with me. You and Miriam. We take a train north, somewhere the light doesn't cost anybody anything. I don't care about the Works. I don't care about him." He looks at her hand in his. "I just want a room where you aren't holding a knife."
+
+She takes her hand back as if it's burned her. She can't take the gentleness, because she knows what she is. She goes to her coat, takes out Grise's envelope and puts it on the bench between them, his name on the front in Grise's hand.
+
+"Your mother paid for this. She hired me through Grise the week Jamie was buried, to get close to you and tell her where you went."
+
+He looks at the envelope a long time. "Paid. All of it?"
+
+"At first. Never after." Her voice holds, barely. "Before I knew who you were."
+
+The cruel thing comes out of him before he can stop it. "Did she pay you to let me kiss you?"
+
+She doesn't hit him. She doesn't leave. She stands there and lets it land on her, because she thinks she's earned it. "Nobody's ever paid me enough for that."
+
+He puts his face in his hands. When he looks up she's still there. He doesn't leave. Neither does she. That night they stop circling.
+
+Outside, in the snow, Nixon looks up at the lit window for a long time. Then he decides.
+
+### 14. Two books
 
 Night, cross-cut.
 
@@ -181,11 +176,11 @@ A runner from the Works: the East End is to be cut tonight. "Gin Lane," Lord Lam
 
 Two books, two houses, and each one shut on what it knows.
 
-### 16. Gin Lane washhouse
+### 15. Gin Lane washhouse
 
-The engineer has pencilled “fractured district housing” beside Gin Lane. Tamara asks if they can empty the branch before the cut. The engineer asks for twelve minutes to blow the steam whistle down the street so the washhouse clears before isolation. Eldgard checks his pocket watch: twelve minutes of West End dip triggers the Duke's requisition by morning. He snaps the watch lid shut. *"Twelve minutes puts the Royal Engineers in my cellar by Tuesday. Cut the branch."* He keeps the West lit — the hospitals, the pumps and the Works are there, and the engineer's figures say the East's old housings fail first either way. It's the defensible choice, bought with twelve minutes of optics, and it's still the one that kills Gin Lane. Tamara sends word to clear the washhouse. Her runner reaches the near end of the street.
+Silas has pencilled “fractured district housing” beside Gin Lane. Tamara asks if they can empty the branch before the cut. Silas asks for twelve minutes to blow the steam whistle down the street so the washhouse clears before isolation. Eldgard checks his pocket watch: twelve minutes of West End dip triggers the Duke's requisition by morning. He snaps the watch lid shut. *"Twelve minutes puts the Royal Engineers in my cellar by Tuesday. Cut the branch."* He keeps the West lit — the hospitals, the pumps and the Works are there, and Silas's figures say the East's old housings fail first either way. It's the defensible choice, bought with twelve minutes of optics, and it's still the one that kills Gin Lane. Tamara sends word to clear the washhouse. Her runner reaches the near end of the street.
 
-At the washhouse Byron helps a laundress named Nell lower the drying racks to make room for families coming in out of the cold. An old man has brought his rent tin. Nell makes Byron take it for safekeeping so the man will lie down. When the lamps die, Nell is halfway across the floor with a blanket. Green light comes back through the soles of her shoes.
+At the washhouse Byron — having come east straight from breaking his silence to Nathaniel — helps a laundress named Nell lower the drying racks to make room for families coming in out of the cold. An old man has brought his rent tin. Nell makes Byron take it for safekeeping so the man will lie down. When the lamps die, Nell is halfway across the floor with a blanket. Green light comes back through the soles of her shoes.
 
 The shot stays outside long enough to see light run the length of the block. The street lifts. Both rows of houses go with it. In the sudden quiet the rent tin rolls across the washhouse tiles and comes to rest against something green. A tight shell has crystallized around Byron. His eyes are open inside it. There is nowhere left for the runner to deliver the warning. 
 

@@ -111,13 +111,13 @@ She goes alone. Nathaniel gets as far as Alice. To follow he would have to pull 
 
 ### 12. Her terms
 
-Eldgard's study. The East is freezing. Tamara comes with her family's coal and her own terms: coal to the East tonight, the wedding on Saturday. Eldgard agrees.
+Eldgard's study. The East is freezing. Saturday's wedding is already set on the chapel calendar; Tamara holds it hostage with her own terms: Lambrick coal rolls east *tonight*, on her signature, or she doesn't walk down the aisle tomorrow. Eldgard agrees.
 
 Lambrick House, the sickroom. Lord Lambrick has had himself propped up to hear it. Hector stands at the foot of the bed; he expected to make this deal himself. Their father listens to Tamara's terms without interrupting, then turns his head on the pillow.
 
 "Give your sister the delivery orders, Hector."
 
-Hector goes to his desk and takes them out of the drawer. Under them, for a second, Tamara sees an audit with the Lambrick crest and the words *Gin Lane*. He shuts the drawer and hands her the orders with a little bow, as if it were a joke between them. "Your terms. Your carts."
+Hector goes to his desk and takes them out of the drawer. Under them, for a second, Tamara sees an audit with the Lambrick crest and the words *Gin Lane*. **Hector catches her eyes on the paper** — a two-second locked stare — before shutting the drawer and handing her the orders with a little bow, as if it were a joke between them. "Your terms. Your carts."
 
 "Thank you, brother." From tonight the East's coal moves on her orders, and the man who takes the first cart east is Ajax.
 

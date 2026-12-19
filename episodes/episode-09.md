@@ -42,7 +42,7 @@ Before dawn, Harding House. Nixon checks the first departure against his transfe
 
 Nixon is halfway down the servants' stair when he sees lamplight above him, turning toward Eldgard's rooms. Ada read the destination upside down. He goes back up two at a time and catches her on the landing. He takes her arm. She turns to call up the stair toward Eldgard's rooms. He puts his hand over her mouth to stop the shout. She twists against it. The lamp smashes. She goes down the stairs, all of them, and lies still on the flags.
 
-He goes down after her. Out of the habit of saving her a job, he rights the lamp. He has promised to carve on Sunday. He stands there with the lamp in his hands and her blood on his cuffs.
+He goes down after her. At the bottom she draws one last ragged breath. Hearing footsteps on the upper landing — knowing the only train leaves at dawn — Nixon checks the transfer papers in his coat instead of calling a doctor. By the time Tamara reaches the flags, Ada is still. Out of the habit of saving her a job, he rights the lamp. He has promised to carve on Sunday. He stands there with the lamp in his hands and her blood on his cuffs.
 
 Tamara is at the top of the stair, still dressed. Her husband never came home. She understands in one look. She comes down, takes the lamp out of his hands and sends the footman away. To the household she says Mrs Hargrave fell. "Tamara—" "Go. Whatever you're doing, go now."
 
@@ -95,7 +95,7 @@ Ajax has carried Hector's coat for eleven years. He watched Tamara spell his dea
 
 ### 7. The boy’s door
 
-They land beside the valley freight line and ride the returning empties to Tyburn. Nathaniel and Alice are waiting at the terminus. He spent his wedding night on its bench; she came at first light from Jennie's empty room, and they have waited out the morning side by side without saying much. This is their first real minute since Ep 7's door. Nathaniel's dead gauntlet (the one Jamie held on the Ep 1 roof) hangs unbuckled on his good left arm; his wrapped right hand can't close the strap. Without apologizing, Alice steps in, cinches the buckle tight, and holds on one beat longer than needed. He doesn't look at her. *"Jamie turned this in his hands the night he died. If I turn that wheel, the thing that killed him walks out free."* She doesn't excuse it. *"Then decide who you're turning it for."*
+They land beside the valley freight line and ride the returning empties to Tyburn. Nathaniel and Alice are waiting at the terminus. He spent his wedding night on its bench; she came at first light from Jennie's empty room, and they have waited out the morning side by side without saying much. When Nixon steps off the wagon, the two friends hold one four-second silence: Nathaniel sees the faint rust-brown smear on Nixon's cuff and doesn't ask; Nixon sees Nathaniel's bound two-fingered hand and doesn't apologize. Then, as Marsh checks the weigh clerk's hatch, Alice and Nathaniel have their first real minute since Ep 7's door. Nathaniel's dead gauntlet (the one Jamie held on the Ep 1 roof) hangs unbuckled on his good left arm; his wrapped right hand can't close the strap. Without apologizing, Alice steps in, cinches the buckle tight, and holds on one beat longer than needed. He doesn't look at her. *"Jamie turned this in his hands the night he died. If I turn that wheel, the thing that killed him walks out free."* She doesn't excuse it. *"Then decide who you're turning it for."*
 
 Marsh finds his old height mark behind the weigh clerk’s hatch. His hand remembers the catch above it. He takes them through to the draw room and winds the cleaning wheel until the green silt settles. The extraction stops. The reserve lamps come on. They have bought time to reach the captive child. Opening Morgana’s pod still takes Nathaniel and the Lost One. The assault, imprint and Eldgard confrontation follow in this episode. 
 
@@ -118,7 +118,7 @@ Alice is sawing at the straps. "I don't care whose plan it was. You're mine." Th
 
 The gallery door opens. Eldgard comes in alone and unarmed, the night ledger under his arm. He tells the guard to stay where they are. He hasn't come to take his son. He's come to ask him.
 
-"Alistair built the lock to answer one mind. I put that mind in you, Nat. I'm sorry for how. The transfer needs the lock turned, and only you can turn it." Then he makes his case with numbers: how many die in one winter without the light, and which go first. The children's ward at Saint Bartholomew's on candles inside four hours. The Shadwell pumps stopping, and the river cellars flooding. Every figure is true. It should sound right, because it partly is.
+"Alistair dissolved the manual key in acid a hundred years ago — Tamara's page proved it last night. He built the lock to answer one mind, and I put that mind in you, Nat. I'm sorry for how. The transfer needs the lock turned, and only you can turn it." Then he makes his case with numbers: how many die in one winter without the light, and which go first. The children's ward at Saint Bartholomew's on candles inside four hours. The Shadwell pumps stopping, and the river cellars flooding. Every figure is true. It should sound right, because it partly is.
 
 Nixon steps into the light with Ada's blood on his cuffs. "Did you love me, or did you keep me?"
 
@@ -130,9 +130,9 @@ Nathaniel has spent his whole life waiting to be asked into this room. Now his f
 
 Eldgard opens his mouth. For once in his life he looks like a man about to tell the truth.
 
-Morgana's palm hits the glass.
+The Lost One twists her one free hand forward and slams her palm flat against the glass — choosing the break herself — and from inside, Morgana's palm hits directly against hers.
 
-Frost leaps across the open gap between the pod and the child's restraints — *dual resonance*: draw stopped, child in the room, casing fatigued. Alice has both hands on the straps when it hits. The cold goes through the leather into her palms. She doesn't let go. The core guard on the stair flinch back; twenty years of cleaning days never did this. The sound comes through every head at once, a shriek with words folded inside it. The gallery lamps flare white and burst. A hairline fracture runs across the pane, and keeps running. Eldgard turns to the pod, and whatever he was going to say goes with him.
+Frost leaps across the open gap between the pod and the child's restraints — *dual resonance*: draw stopped, child touching the glass, casing fatigued. Alice has both hands gripping the straps to hold her steady when it hits. The cold goes through the leather into her palms. She doesn't let go. The core guard on the stair flinch back; twenty years of cleaning days never did this. The sound comes through every head at once, a shriek with words folded inside it. The gallery lamps flare white and burst. A hairline fracture runs across the pane, and keeps running. Eldgard turns to the pod, and whatever he was going to say goes with him.
 
 "Restart the draw. Now. Before she's strong enough to finish that."
 
@@ -148,7 +148,7 @@ The chamber. Nixon takes the first guard on the stair, and the second takes Nixo
 
 A door nobody looked at opens in the chamber wall: the old core guard's stair from the Works yard. A man in a guard's coat thirty years out of fashion comes through it, and he doesn't hurry. He takes the fourth man's wrist, turns it, and puts him into the wall. The guard on the floor look up and know him. Half of them he trained.
 
-He has been on his way down since breakfast, when the household was told Mrs Hargrave fell and Master Nat hadn't come home. "Stand down, lads," Byron says. "You know what's in that tank. I sat on the landing the night the master swung his lantern over a five-year-old boy, and I said nothing for sixteen years. I'm done saying nothing."
+He has been waiting in the Works yard since the Duke's warrant at mid-morning, watching for the reserve lamps to dip. "Stand down, lads," Byron says. "You know what's in that tank. I sat on the landing the night the master swung his lantern over a five-year-old boy, and I said nothing for sixteen years. I'm done saying nothing."
 
 Not all of them stand down. Enough do. Byron puts himself between the rest and Alice, and holds his hand out to Nathaniel without looking round. "Master Nat. Finish whatever you came to do."
 
@@ -172,6 +172,6 @@ Tamara crouches so her brother can see her face. She takes his wrist and does up
 
 He tries to speak. She waits, politely, the way he taught her to wait in a negotiation. Nothing comes.
 
-"I would have lived in peace, brother. You brought war to my doorstep." Very quietly: "You taught me what grief costs. I only paid it forward."
+"I would have lived in peace, brother. You brought war to my doorstep."
 
 Hector Lambrick dies in the snow where the washhouse was, with his cuff done up. Tamara takes her cloak back off the coal sacks. Ajax asks what London should hear. "The East had every reason. Let them have the credit." She wipes her hands on the snow. "Father's sent for me tonight. Have the carriage ready."

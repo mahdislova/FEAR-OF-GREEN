@@ -20,7 +20,7 @@
 - On the Narrows raid Miriam drops a man with her one-handed throw, the move Alice has watched her whole life. (It pays off in Ep 2 when the girl from the river throws a boy the same way and Alice recognises it.) Jennie rides the raid with them.
 - On the Narrows raid Miriam steals a book from the Lambrick consignment and hands it to Grise: Hector's private audit of the Ring under Gin Lane, proving its housings are fractured. The consignment is Harding glass with the Works crest chiselled off. There is more to the cargo than the Lambricks want to admit.
 - **Grise's black wax.** A letter sealed in plain black wax asks Grise for an operative to make sure a son stays home. Grise sends Jennie after Miriam. (Josephine, unrevealed; she buys the rendezvous.)
-- **Three berths.** With the Lambrick gold Miriam buys three berths on the dawn packet: herself, Jamie, Alice. She gives Jamie his ticket in the coach. (Nathaniel finds it in Ep 2 and carries it, unspoken, until Ep 10.)
+- **Three berths.** With the Lambrick gold Miriam buys three berths on the dawn packet under Jamie's name alone (*J. Harding — three berths*; Vykra discipline, never writing her own name in a public ledger) and puts the ticket in Jamie's coat in the coach. (Nathaniel finds it in Ep 2, unaware who the other two berths are for, until Ep 10.)
 - **Byron covers for Josephine.** She is the Exhibition's hostess and must leave before midnight. Byron tells anyone who asks that the mistress went home with a headache. He suspects, and says nothing: loyalty means silence.
 - **Half an orange.** It's Alice's birthday. Miriam: "Not tonight." Alice chooses to trust her, eats half the orange and leaves the other half on Miriam's pillow.
 - Cross-cut: Jamie at Harding House breaks the ornament; the offspring, starved and half-mad, ravages him and goes out of the window. Miriam waits at the bridge. We see only her fall, and a figure in the shadows backing away (Josephine, unrevealed). Jennie watches from the stair. The river. Miriam's last thought is Alice: "Go back for my sister."
@@ -81,7 +81,7 @@ The Bounds room, Gin Lane. Miriam dresses to go out and tosses Alice an orange f
 
 ### 9. Three berths
 
-The Wapping packet office, dusk. Miriam pays for three berths on the dawn boat to Southampton with the Lambrick gold. The clerk writes the names. Across the street Jennie watches through the rain. When Miriam's cab pulls away, Jennie gives its driver a coin for the address.
+The Wapping packet office, dusk. Miriam pays for three berths on the dawn boat to Southampton with the Lambrick gold. Vykra habit: she never gives a dock clerk her own name. The clerk writes the booking: *J. Harding — three berths.* Across the street Jennie watches through the rain. When Miriam's cab pulls away, Jennie gives its driver a coin for the address.
 
 ### 10. A child in a box
 

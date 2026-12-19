@@ -32,7 +32,7 @@ Every major turn asks the same unspoken question — *do you take the offered ha
 6. **Ep 10, Sc. 2 / Sc. 8 / Sc. 12:** Burned hand in ruined hand at the wheel → on the cellar step with no knife → Morgana meets her child's palm across the glass → red-mittened hand finds Alice's in the snow.
 
 ## 6. Episode-Specific Edit & Pacing Notes
-- **Ep 6 (braid pass):** Intercut **Sc. 1** (Works meeting) with **Sc. 4** (Duke's ultimatum); play **Scs. 7 → 8 → 9** as one continuous midnight movement through Shadwell and Mayfair; cut directly from **Sc. 10** (Nixon tailing in the snow) into **Scs. 11–13** so the vice is already shut during the kiss and confession.
+- **Ep 6 (decompressed flow):** `Sc 1` now fuses the Works meeting straight into the Duke's ultimatum before `Sc 2` (Eldgard handing Tamara the book); `Scs 9 → 10 → 11` play as one continuous night movement through Shadwell and Mayfair; `Sc 12` (Nixon already waiting on the parapet) cuts directly into `Sc 13` (*Paid at first*) so the vice is already shut during the kiss and confession.
 - **Ep 7 (dread relief):** Hold three full seconds on Alice's startled, half-wild laugh after throwing the Lantern onto the coal heap (Sc. 3) before the flash-net drops in Sc. 4.
 - **Ep 4 & Ep 9 (action weight):** Keep Royal Lantern wings, boosters, and crystal bombs *industrial, bruising, and loud* — waxed canvas cracking over brass ribs, skidding chalk-dust landings, never weightless heroics.
 - **Single beat to protect in the edit:** **Ep 10, Sc. 3** — Nathaniel before his crystal father (*"You were going to tell me."* / *The eyes don't move. They can't.*). No blink, no tear, no score swell.

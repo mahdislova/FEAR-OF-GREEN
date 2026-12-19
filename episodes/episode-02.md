@@ -18,7 +18,7 @@
 - Letters from the darkened east interrupt the convoy. The Duke honours Jamie; the Lanterns lower their crystal lights. Nixon returns to Nathaniel under the mended umbrella. At the wake the Duke privately asks Hector how much coal his sister’s house east of the line will need. Hector sends him to another merchant and learns from the hour of the question that the Duke expects the light to fail. Tamara writes the time on the back of the Narrows tally. Hector sends Ajax to find out what was taken.
 - Two children and a frightened gang give Alice a trail. Miriam’s fighting reflex survives in a body the Lost One is still learning to use.
 - Alice brings her home. The girl’s skin stays cold long after she is dry; Alice blames the river. Ren offers a provisional explanation for the silence and memory loss. The girl chooses Alice for company.
-- Ada feeds Nixon at the wake: “love.” Nathaniel keeps the shard, and the packet ticket he finds in Jamie's coat: three berths, *J. Harding, M. Bounds, A. Bounds*. He watches Eldgard give Nixon the keys, then lies to his friend, knowing the account goes to his father. Tamara and Nixon steal a minute together at the wake.
+- Ada feeds Nixon at the wake: “love.” Nathaniel keeps the shard, and the packet ticket he finds in Jamie's coat: *J. Harding — three berths* (no other names; Jamie was leaving with two people and never told him). He watches Eldgard give Nixon the keys, then lies to his friend, knowing the account goes to his father. Tamara and Nixon steal a minute together at the wake.
 - Josephine burns her Vykra gloves while Grise stitches the knot into Alice’s. Josephine hires Grise to put someone close to Nathaniel. **Grise names Alice in front of her: "Bounds."** Josephine knowingly hires the sister of the girl she killed. Grise sends Jennie with the gloves. Jennie sees Miriam’s face.
 - **Tamara's track.**
   - *The wake:* she takes the Narrows tally from Ajax's hand and writes the hour of the Duke's question (canon). Across the room, Eldgard sees her do it.
@@ -45,6 +45,16 @@ Alice folds the shift and puts it back on the pillow. She crosses yesterday’s 
 ### 3. The knot
 
 Noon at the Shadwell laundry. Steam, lye, the slap of wet linen. The women stop work at the tubs to watch. Alice swears the guild’s oath with her hand flat on Grise’s ledger. “Come for your gloves in the morning,” Grise says. Alice looks for one face among the women and finds Jennie. Jennie knows where Miriam went. She says nothing. Alice goes back to the river to keep looking.
+
+### 3a. The vestry
+
+Before the service, in the quiet vestry off the nave. Eldgard stands by the cold grate with his oldest friend, the Duke. The eastern failures are reaching the Lords' ears; Eldgard asks him to tell Westminster it is a fault in the lines, temporary, already being mended.
+
+"You're asking me to be wrong in public, so you don't have to be."
+
+"Will you?"
+
+The Duke looks at the closed door where Jamie's coffin waits. "For Jamie. Not for the light."
 
 ### 4. The Duke at the funeral doors
 
@@ -94,7 +104,7 @@ Nixon asks if, before he goes, Nathaniel will take him through the night Jamie d
 
 ### 11. The Bounds room, afternoon
 
-Dry clothes, a towel, too many questions. Alice first takes the silence for Miriam’s usual refusal to explain herself. Then she offers two shifts and asks which scratches. The girl patiently watches Alice’s mouth even after Alice has finished asking. Alice remembers the shift on the pillow. She helps her into it. The skin under her hands is still cold, though the girl has been dry for an hour. Alice chafes her arms and blames the river. Then she fetches a coat and takes her straight to Ren.
+Dry clothes, a towel, too many questions. Alice first takes the silence for Miriam’s usual refusal to explain herself. Then she offers two shifts and asks which scratches. The girl patiently watches Alice’s mouth even after Alice has finished asking. Alice remembers the shift on the pillow. She helps her into it. Her thumb brushes Miriam's collarbone where the old scar from fourteen should sit — and finds pale, unbroken skin, no mark at all, no wound in her side either. For half a second Alice blinks in the dim lamplight, then blames her own tired eyes. The skin under her hands is still cold, though the girl has been dry for an hour. Alice chafes her arms and blames the river. Then she fetches a coat and takes her straight to Ren.
 
 ### 12. Nixon and Tamara, service yard
 
@@ -110,7 +120,7 @@ Josephine unpins the mourning ribbon she tied to Jamie’s bedroom door. It leav
 
 He begins by asking when Jamie’s behaviour changed. Nathaniel tells him Jamie came up to the Exhibition roof to see him after the gauntlet failed. Eldgard wants to know where Jamie went next. Nathaniel snaps: did he ever once ask what Jamie did on that roof? “He went to see if you were all right,” Eldgard says. “I should have gone myself.” It takes the wind out of Nathaniel. Then his father asks again where Jamie went. Even now he needs the answer. Nathaniel walks out.
 
-Back in the study Nathaniel follows Jamie’s last movements for himself. His father’s first question that night was whether Jamie had opened anything. He gets down beside the skirting and finds a shard the sweep missed. He pockets it. Jamie's coat still hangs on the back of the door. In its pocket is a packet ticket for the dawn boat to Southampton, three berths in a clerk's hand: *J. Harding. M. Bounds. A. Bounds.* Jamie was leaving. Nathaniel didn't know. He doesn't know the other two names. He pockets that too. Out in the hall, Nixon has arrived for his promised account.
+Back in the study Nathaniel follows Jamie’s last movements for himself. His father’s first question that night was whether Jamie had opened anything. He gets down beside the skirting and finds a shard the sweep missed. He pockets it. Jamie's coat still hangs on the back of the door. In its pocket is a packet ticket for the dawn boat to Southampton, in a clerk's hand: *J. Harding — three berths.* No other names. Jamie was leaving with two people and never told his brother. He pockets that too. Out in the hall, Nixon has arrived for his promised account.
 
 ### 15. Eldgard’s keys / Nixon’s journal
 

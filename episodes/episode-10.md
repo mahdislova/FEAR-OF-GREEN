@@ -10,14 +10,14 @@
 
 **Background:** Alice spares Josephine; Grise's laundry empties, and she and Josephine flee together; Tamara's coup, with Ajax at her side; Nixon leads the Guard for London.
 
-**Not in this episode:** Hector (dead, Ep 9), the chief engineer. Marsh appears only as his body (he died in Ep 9). Lord Lambrick appears. (Jennie appears only in the last scene.)
+**Not in this episode:** Hector (dead, Ep 9). Marsh appears only as his body (he died in Ep 9). Lord Lambrick appears; Silas appears silently behind the Lambrick clerks. (Jennie appears only in the last scene.)
 
 - Morgana is dying. Eldgard moves to put the Lost One in the pod. **He asks Nathaniel to turn the lock (Ep 9). Nathaniel turns it, the other way.**
 - Alice confronts Josephine and doesn't kill her. Here Alice learns the last layer: Josephine knew who she was from the first day. "I chose you so I'd have to look at you." Alice's mercy lands harder because Josephine never spared herself.
 - Nathaniel uses the knowledge planted in 1873 to open the pod. His ruined hand can't work the lock alone; it takes Alice's hand on it too. "Us" at the lock: both of them choose it, and he literally can't do it without her. The Lost One lays her palm on the glass, and her mother's meets it from inside; the lock wants both of them. (Ep 9: "Opening Morgana’s pod still takes Nathaniel and the Lost One.") Opening the pod releases the beacon Alistair silenced.
 - Morgana goes free. Her vengeance: Eldgard. She doesn't kill him; she keeps him. One touch and he turns to gallowglass where he stands, alive, eyes open: the keeper kept, sealed the way the ring sealed Byron, for ever. London goes dark. At dusk the Royal Engineers come down under the Duke's warrant and find him.
 - **The question that never gets answered.** Nathaniel stands in front of his father in the crystal: "You were going to tell me." The eyes can't move. Son or lock, the answer is sealed in green for ever (set up in Ep 9). Byron turns him away: "He's had all of you he's getting."
-- **Nathaniel learns what his mother did.** On a cellar step in the first dark night, Alice tells him Josephine killed Miriam, and that she left her alive. He gives her the packet ticket he has carried since the funeral: three berths, her name among them. Miriam was coming back for her; Jamie was going with them; that is what his mother went to the bridge to stop. He takes her burned hand in his ruined one; their last scene together this season. At Harding House he finds the jewel case empty and Jamie's photograph left behind: she took the pearls and left her son.
+- **Nathaniel learns what his mother did.** On a cellar step in the first dark night, Alice tells him Josephine killed Miriam, and that she left her alive. Hearing it, he pulls out the packet ticket he has carried since the funeral (*J. Harding — three berths*, no other names) and both realize at the exact same heartbeat that the third berth was Alice's: Miriam was coming back for her, Jamie was going with them, and that is what his mother went to the bridge to stop. He takes her burned hand in his ruined one; their last scene together this season. At Harding House past midnight he finds the jewel case empty and Jamie's photograph left behind: she took the pearls and left her son.
 - **Nixon and Marsh.** Nixon frees his uncle's body from the wheel and pockets the spectacles, mended with Ada's thread. The last Hargrave.
 - **Why Alice goes to Josephine:** Morgana leaves the Works with her child, and the Lost One walks beside her mother without looking back. (She isn't leaving Alice yet; her mother's voice fills her head. But Alice can't know that, and neither can we. The doubt is what makes the ramp land.) Alice thinks she has lost her sister twice. With nothing left to keep, she goes to the woman who took the first one.
 - **Grise's ending.** In the dark the laundry's women walk out one by one; her protection was the only thing she sold that they needed, and tonight it's worth nothing. Jennie's statement will reach the rendezvous she sold. Grise takes her purse and goes to Mayfair. After Alice has gone, she comes for Josephine: "Vykra look after their own, love. When it pays." Josephine fills a pillowcase with Harding jewels and leaves with her. They go downriver in the dark, the only road in London with no lamps to miss. Season 2: the old knife and the matriarch, loose in the world with a fortune and every secret.
@@ -73,6 +73,10 @@ Across London the Ring dies street by street. Bridges, the Parliament towers, th
 
 Morgana gathers her child out of the broken restraints. The Lost One rises and goes with her, up the stair toward the night, beside her mother. She doesn't look back. Alice calls her name, Miriam's name, and then nothing. Nathaniel holds her arm until the footsteps are gone.
 
+### 4a. The last Hargrave *(late afternoon, before dusk)*
+
+Before the Royal Engineers reach the Works at dusk, Nixon goes down alone into the quiet draw room. Marsh is still on the wheel, his arm locked through the spokes. Nixon gets him free and lays him gently on the iron plates. The spectacles have slipped. One arm is mended with thread, Ada's thread. Nixon folds them and puts them in his breast pocket, next to the Hargrave pages. He killed the one this morning and was too late for the other. He's the last of them now. He walks out into the darkening street with the Guard.
+
 ### 5. The laundry empties
 
 The Shadwell laundry in the dark. The stoves are out and the tubs are freezing. The women put on their coats one by one and go home to whoever they have. Nobody asks Grise's leave. Her protection was the only thing she sold that they needed, and tonight it's worth nothing. One of them stops at the door. "Jennie's not coming back either, Mother." Grise nods as if she'd ordered it.
@@ -87,7 +91,7 @@ Harding House by candlelight. Josephine is in the drawing room with Jamie's phot
 
 Josephine knew who she was from the first day. "I chose you so I'd have to look at you."
 
-Alice stands over her a long time. She puts the knife away. Jennie's statement is on record; the law can have her. "You don't get to die clean, Mrs Harding. You stay in this dark house and remember her." She leaves Josephine alone with the candle.
+Alice stands over her a long time. She puts the knife away. Jennie's statement is on record; the law can have her. Without another word, Alice pinches out the candle flame between her burned fingers — leaving Josephine alone in the dark with Jamie's photograph.
 
 An hour later the candle is lower and Grise is standing in the drawing-room door, snow on her shawl. "The Guard will come for you with Jennie's paper. And the paper comes to me after. Vykra look after their own, love. When it pays."
 
@@ -99,9 +103,7 @@ At dusk, as the Duke's warrant promised, the Royal Engineers come down into the 
 
 Then the dark kills, and we watch it. A family on a stair in Shadwell who burned their last chair at midnight. The children's ward at Saint Bartholomew's, on candles — *match-cut the small yellow flames directly to Jamie's forbidden candle from Ep 9's cold open* — exactly as Eldgard said. People freeze in the first night without the light because Nathaniel opened the pod. Eldgard was partly right.
 
-Through it Nixon leads the Guard with oil torches, carrying people up out of flooded cellars. For London, not for the Hardings. At one cellar mouth Nathaniel takes the other end of a stretcher, left-handed. Nixon lets him. Neither of them says Ada's name, or the map's, or Jamie's. They carry the stretcher up the steps together and go back down for the next one. Changed, not restored.
-
-Later Nixon goes down alone into the draw room. Marsh is still on the wheel, his arm through the spokes. Nixon gets him free and lays him on the plates. The spectacles have slipped. One arm is mended with thread, Ada's thread. Nixon folds them and puts them in his breast pocket, next to the Hargrave pages. He killed the one this morning and was too late for the other. He's the last of them now. He goes back up to the cellars.
+Through it Nixon leads the Guard with oil torches, carrying people up out of flooded cellars — Marsh's spectacles pressed against his ribs inside his coat. For London, not for the Hardings. At one cellar mouth Nathaniel takes the other end of a stretcher, left-handed. Nixon lets him. Neither of them says Ada's name, or the map's, or Jamie's. They carry the stretcher up the steps together and go back down for the next one. Changed, not restored.
 
 ### 7a. The gallows field
 
@@ -121,37 +123,37 @@ He doesn't say *no*. He doesn't say *she wouldn't*. He has been a Harding long e
 
 "I wanted to. I had the knife out." Alice watches the torches go by. "I left her alive. I wanted to be someone who could."
 
-He reaches into his breast pocket and takes out a packet ticket, soft from a season of carrying. Southampton, the dawn boat, three berths. *J. Harding. M. Bounds. A. Bounds.* "It was in Jamie's coat. I've had it since the funeral."
+He goes completely still — and reaches into his breast pocket for a packet ticket, soft from a week of carrying. Southampton, the dawn boat: *J. Harding — three berths.* Only now, hearing her say it, do the missing two names click into place for both of them at the exact same heartbeat.
 
-Alice reads her own name in a clerk's hand. *Tomorrow you choose where.*
+"It was in Jamie's coat. I've had it since the funeral. Three berths — no other names."
 
-"They were going," he says. "Both of them. And she'd bought you a place." That's what his mother went to the bridge to stop.
+Alice stares at the clerk's ink. *Tomorrow you choose where.*
 
-"You kept it."
+"They were going," he says, his voice breaking slightly. "Both of them. And she'd bought you a place." That's what his mother went to the bridge to stop.
 
-"I kept everything." He doesn't ask for it back.
+He folds the ticket into Alice's palm and doesn't ask for it back.
 
 He takes her burned hand in his ruined one. Neither of them can close their fingers properly. It's what he asked her for once, by one candle: her hand, with no knife in it. It's the most honest thing either of them has held all season. They sit like that until Nixon calls down the steps for the next stretcher, and then they both get up.
 
-Harding House, past midnight. The drawing room is cold. One candle has burned down to the saucer. The jewel case stands open and empty on the settee. On the floor by it lie two burned matches and an old pair of evening gloves with no knot in them.
-
-Jamie's photograph is still on the mantel. She took the pearls and left her son.
-
-Nathaniel stands in his mother's empty room for a long time. Then he goes out onto the terrace, because it's the only place in the house he can still breathe.
-
-### 9. The ship
-
-Called by the beacon, the ship comes down through the cloud near dawn, its shadow crawling slowly west from Shadwell toward Tyburn so every survivor in the dark streets sees where it lands. Its wake tears the spires off churches and brings chimneys down across Fleet Street. It settles over the old gallows field and lets down a ramp of white light. Morgana goes up it, and at the top she waits for her child.
-
-### 10. The depots
+### 9. The depots
 
 The Lambrick depots in the East End, under torches. The coal has been moving on Tamara's orders since Ep 7. Now she opens every depot to the East for nothing, under her own name. A coup, not charity. Pushing the first barrow out is a woman still wearing a faded Harding Works pass from Ep 5's shut-down shift: the workers Eldgard sent home idle are warmed under Tamara's name.
 
-The Lambrick clerks come in a body with word from Gin Lane: Mr Lambrick found in the ruins, a knife in him. The East, they say. Whose orders do they follow now? Before she can answer, Ajax does — **Tamara's dark-blue cloak from Gin Lane folded cleanly over his arm**, the way he used to carry Hector's coat. "Hers." The clerks look at her, at Ajax, at the carts already rolling, and go back to work.
+The Lambrick clerks come in a body with word from Gin Lane: Mr Lambrick found in the ruins, a knife in him. Behind them stands Silas with his yield ledger, already moved where the boilers still run. Whose orders do they follow now? Before she can answer, Ajax does — **Tamara's dark-blue cloak from Gin Lane folded cleanly over his arm**, the way he used to carry Hector's coat. "Hers." The clerks look at her, at Ajax, at the carts already rolling, and go back to work.
 
 At a cellar mouth in Shadwell, between stretchers, Nathaniel watches the first Lambrick cart stop for the family he has just carried up the steps. They're warmed by his nemesis's coal. His righteous act has handed London to the Lambricks.
 
 Across the frozen street from the depots, Nixon leads the Guard for London, wearing the coat she relined. Tamara sees him. He sees her. She holds his worst act; he doesn't know hers. Neither crosses.
+
+### 10. The empty room / The ship
+
+Harding House, past midnight. Nathaniel comes home from Shadwell at last. The drawing room is cold. One candle has burned down to the saucer. The jewel case stands open and empty on the settee. On the floor by it lie two burned matches and an old pair of evening gloves with no knot in them.
+
+Jamie's photograph is still on the mantel. She took the pearls and left her son.
+
+Nathaniel stands in his mother's empty room for a long time. Then he goes out onto the terrace, because it's the only place in the house he can still breathe — and looks up as the clouds break.
+
+Called by the beacon, the ship comes down through the cloud near dawn, its shadow crawling slowly west from Shadwell toward Tyburn so every survivor in the dark streets sees where it lands. Its wake tears the spires off churches and brings chimneys down across Fleet Street. It settles over the old gallows field and lets down a ramp of white light. Morgana goes up it, and at the top she waits for her child.
 
 ### 11. The one who lived
 
@@ -177,7 +179,7 @@ She kisses his forehead and goes out. On the landing she stands still for a mome
 
 Tyburn field in the snow. Alice comes through the drifts to the foot of the ramp. The Lost One is halfway up it. Her mother waits at the top.
 
-For the first time Alice doesn't call her Miriam. "I know you're not her. I've known since the Bounds room. I came anyway." She looks up at the face she grew up under. "I don't want my sister back. I want you."
+For the first time Alice doesn't call her Miriam. "I know you're not her. I don't want my sister back. I want you."
 
 Then the hardest thing she has ever done. Miriam's ticket is in her pocket, a berth bought so that tomorrow Alice could choose where. She leaves it there. She doesn't ask her to come down. She offers her the ship. "Go, if you want to. I'll know you chose."
 

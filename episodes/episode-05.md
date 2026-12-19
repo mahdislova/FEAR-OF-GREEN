@@ -32,7 +32,7 @@
 
 ### 2. The men on the night shift
 
-*Hard cut from Grise's door shutting to a press housing hissing.* At shift change in the Works, an apprentice reaches for the isolation lever too soon; the foreman wrenches his wrist back a hair before the green bleeds out and points at the hairline split in the old crystal housing. "On a press it costs a finger. Below Gin Lane a whole block shares one housing." Only then does the chief engineer pull out two sheets: yesterday’s hearing figure, and the lower one for actual use. A bank of workers waits behind him to start the presses. He orders them left idle and signs for the lost shift himself. The hearing was yesterday. Today people go home without wages.
+*Hard cut from Grise's door shutting to a press housing hissing.* At shift change in the Works, an apprentice reaches for the isolation lever too soon; the foreman wrenches his wrist back a hair before the green bleeds out and points at the hairline split in the old crystal housing. "On a press it costs a finger. Below Gin Lane a whole block shares one housing." Only then does Silas, the chief engineer, pull out two sheets: yesterday’s hearing figure, and the lower one for actual use. A bank of workers waits behind him to start the presses. He orders them left idle and signs for the lost shift himself. The hearing was yesterday. Today people go home without wages.
 
 ### 3. A prisoner reads the paper
 
@@ -64,7 +64,7 @@ Hector lets go of the bell. Through the open dining-room door Tamara can see Nix
 
 ### 7. The toast
 
-Tamara stands before the steward can call for quiet. Nathaniel is still chewing when she announces their engagement. Nixon looks up at the sound of her voice. She finishes looking straight at him. He turns to Nathaniel first and squeezes his shoulder exactly as he would have done if the news had made him happy. Nathaniel covers Nixon’s hand with his own, the answer Jamie taught them in the receiving line. Stay. For a moment Nixon has to stand there and let his friend be grateful. When Nathaniel turns to accept the next hand, Nixon gets a moment beside her. “Did you speak to him?”
+Tamara stands before the steward can call for quiet. Nathaniel is still chewing when she announces their engagement — **for Saturday**, both houses locking the merger fast while Westminster is rattled by yesterday's hearing. Nixon looks up at the sound of her voice. She finishes looking straight at him. Eldgard raises his glass to her alone; Nathaniel sees his father look at her the way he has never looked at him, and Nixon understands she isn't being sold — she's being chosen. Nixon turns to Nathaniel first and squeezes his shoulder exactly as he would have done if the news had made him happy. Nathaniel covers Nixon’s hand with his own, the answer Jamie taught them in the receiving line. Stay. For a moment Nixon has to stand there and let his friend be grateful. When Nathaniel turns to accept the next hand, Nixon gets a moment beside her. “Did you speak to him?”
 
 “Yes.”
 
@@ -78,11 +78,35 @@ Alone at the bench, the Lost One turns the sheet over. The reverse is blank. She
 
 ### 9. A bill for the lights
 
-The engineer brings Eldgard the idle-shift sheet for countersignature while the table is being cleared. He wants the men paid. Eldgard signs. For tomorrow he wants two estimates: the hours they can buy by stopping the Works, and the hours they can buy by cutting a residential district. The engineer must put both in writing. Outside the dining room he hears the footmen carrying in another course. He folds the signed wage sheet separately, to deliver to his men first. Alone at the cleared table, Eldgard takes out a blunt pencil and draws one calm circle around **Gin Lane** on the rough district sheet. The cut itself remains his decision in Episode 6.
+Silas brings Eldgard the idle-shift sheet for countersignature while the table is being cleared. He wants the men paid. Eldgard signs. For tomorrow he wants two estimates: the hours they can buy by stopping the Works, and the hours they can buy by cutting a residential district. Silas must put both in writing. Outside the dining room he hears the footmen carrying in another course. He folds the signed wage sheet separately, to deliver to his men first. Alone at the cleared table, Eldgard takes out a blunt pencil and draws one calm circle around **Gin Lane** on the rough district sheet. The cut itself remains his decision in Episode 6.
 
 ### 10. The assurance
 
 Hector brings up the inquiry while both families are still at table. “When Nathaniel gave his account, did he say anything in the study had been disturbed?” Nixon gives the answer Nathaniel gave him. “He said he saw nothing disturbed.” Hector accepts that and moves on. Nathaniel could correct it in front of everyone. He lets his friend’s answer stand.
+
+### 10a. The conservatory
+
+After dinner, among the potted orange trees off the dining room. Nixon finds Tamara alone by the dark glass.
+
+"You did that well."
+
+"It needed doing well."
+
+"He raised his glass to you."
+
+"Tomorrow they're letting me read the real figures. Do you know nobody's ever let me read anything I wasn't told to?"
+
+"I know."
+
+She picks a dead leaf off an orange tree without looking at him. "I'm going to be very good at it, Nix."
+
+"I know that too."
+
+Then she turns and gives him the one real gift she has left. "Your journal. The one you write in for him. Don't give it to him. Keep that one thing yours."
+
+"He's the family."
+
+She reaches up and straightens his collar, the exact way Ada does. "That's what I'm afraid of."
 
 ### 11. The mews after dinner
 

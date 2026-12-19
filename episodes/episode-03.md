@@ -16,12 +16,12 @@
 - Alice leaves the girl with Ren and goes to the laundry alone. She plays the grieving initiate and takes her first envelope: Nathaniel Harding. "Any word of my sister?" "Still gone, love." Now Alice knows Grise is lying to her face, and Grise doesn't know she knows. She says nothing. She takes the job to stay inside long enough to learn what Grise had to do with the bridge.
 - The girl slips away from Ren the way a child slips a sitter, pulled toward Alice. She finds her at the market, where Alice is stalking Nathaniel. Alice yelps, "Hey, what are you doing here?" The girl holds up her hand: "Food." At the market the girl follows a simple spoken instruction from Alice for the first time. Her first clear words come in the workshop tag.
 - Before his shift Nixon meets Tamara privately. She embraces him the moment the door closes. He wants to walk her home openly. He asks whether his pay and his place in the household make him someone she can only see here. She loves him. The engagement letter is in her glove. When he asks about walking her home openly, her fingers go to it, and stay there. She asks for time to speak to Hector herself instead. She knows about the Harding arrangement and lets Nixon leave believing the timing is still theirs to choose.
-- Lambrick's men attack Alice. The girl realises she has to protect her, and the cold breaks out of her: an ice outburst that kills several of Lambrick's men and some civilians, impaling bodies nine feet in the air. London names a Frost Killer, and blames Jamie's death on it.
+- Lambrick's men attack Alice. The girl realises she has to protect her, and the cold breaks out of her: a violent frost outburst that pins three of Lambrick's men against the iron pillars and kills two Gin Lane bystanders. London names a Frost Killer, and blames Jamie's death on it.
 - **Hector pays the widows.** At first light he stands in Gin Lane in the snow with Ajax and a strongbox and pays every family the ice touched, not only his own men's. The Hardings send no one. Tamara holds the ledger. "You're paying for the Hardings' monster." "I'm paying for the street's memory. In a month they'll need coal. They'll remember who came." "And if they ask why you came?" "Grief, my dear. It's the cheapest thing I'll ever buy."
 - **Eldgard names the monster.** Nixon reports the market killings. Eldgard drafts the Guard's public statement himself on the family's paper: "The Frost Killer." "We don't know it's the same—" "The frost in my son's study. The frost at the market. Londoners need one name for what they're afraid of, Captain, or they'll find their own. Sign it as the officer in charge." Nixon signs: the first time his name goes under something he doesn't know is true. The name London uses is Eldgard's.
 - Word reaches Grise from the street: Miriam Bounds is alive, and was at the market killing men with ice. Alice sat across from her that morning and said nothing. Grise realises Alice is playing her.
 - Nixon opens the Christmas market gates and puts the Lantern Guard overhead. Alice buys the sisters a way out under the descending paper stars. Ajax hunts too, for Lambrick, who has heard the killer leaves frost like gallowglass.
-- **The workshop door.** The sisters reach Nathaniel's door; he saw the frost go up at Leadenhall. Alice gives their name: Bounds. "Miriam" is on the ticket in his pocket, beside his brother's. "My father named the frost in my brother's room before anyone asked him. If the Guard takes her, he gets her first. I want her first." He hides them. His tech can manage her cold. He says nothing about the ticket.
+- **The workshop door.** The sisters reach Nathaniel's door as strangers; he saw the frost erupt at Leadenhall and feels the exact ice from Jamie's banister in his doorway. "My father's first question the night Jamie died wasn't who killed him — it was whether he'd opened anything. If the Guard takes her, he gets her first. I want her first." He hides them. His tech can manage her cold.
 - **The first lie to Nixon: the wrong street.** At the Guard post that night, Nixon gratefully shows Nathaniel the search map. Nathaniel reads it like an engineer and points the frost along the old drains toward Gin Lane. "That's where I'd look." Twenty men move to Gin Lane; Clerkenwell stays open. "I don't know what I'd do without you tonight." "Neither do I."
 - The only chair that does not squeak is missing a leg. Alice tries it, drops neatly into her sister’s lap and, after a beat, announces that it takes two to sit in this house. The Lost One laughs before Alice does. They spend a minute trying out the other furniture with elaborate caution. It is their first joke since the river.
 - **Spare and servant.** At the Guard post, before the wrong street, Nathaniel needles Nixon about Father's keys. Nixon: "I do what I'm told because if I don't, I sleep in the mews. You get to be an angry philosopher because your name's carved on the front gate." It makes the lie crueller, and it plants the journal in Ep 5.
@@ -70,7 +70,7 @@ Four of Lambrick's men have tracked the Narrows tip Ajax passed down, working th
 
 The girl stands up from behind the fruit stall.
 
-The cold comes out of her all at once. Frost runs across the flags in a ring. Spears of ice go up from it, and three men go up with them, nine feet in the air against the iron pillars. A woman buying holly is caught at the edge. A boy with a basket. Then silence, and then the screaming. The girl's nose is bleeding. Alice takes her hand and pulls her down behind the stall.
+The cold comes out of her all at once. Frost cracks across the flags in a blinding, low ring. Jagged spears of ice erupt from the wet stone, pinning three men against the iron pillars and shattering bone. A woman buying holly is caught at the edge. A boy with a basket. Then silence, and then the screaming. The girl's nose is bleeding. Alice takes her hand and pulls her down behind the stall.
 
 ### 7. Closing time at the covered market
 
@@ -83,17 +83,13 @@ Alice shows the lamp boy a penny. He lowers the stars. From the gallery the lamp
 
 ### 7a. The workshop door
 
-Clerkenwell, after dark. Nathaniel opens his door to two women under a lowered paper star. He was two stalls from Alice at Leadenhall when the frost went up; he saw the men on the pillars. One of the women has blood on her lip and a hand frozen into a fist. The other has a knife out.
+Clerkenwell, after dark. Nathaniel opens his door to two strangers under a lowered paper star. He was two stalls from Alice at Leadenhall when the frost went up; he saw the men pinned to the pillars. One of the women has blood on her lip and a hand frozen into a fist. The other has a knife out.
 
 The girl comes a step closer, and the air in the doorway goes the way the banister went the night Jamie died.
 
 "Call the Guard, then," Alice says.
 
-He asks her name. "Bounds." And the other? Alice doesn't look away from him. "My sister. Miriam."
-
-His hand goes to his breast pocket and stays there. *M. Bounds*, in a clerk's hand, beside his brother's name.
-
-"My father named the frost in my brother's room before anyone asked him," Nathaniel says. "If the Guard takes her, he gets her first." He steps back from the door. "I want her first."
+He looks from the frost-white knuckles to the girl's bleeding lip. "My father's first question the night Jamie died wasn't who killed him — it was whether he'd opened anything," Nathaniel says. "If the Guard takes her, he gets her first." He steps back from the door. "I want her first."
 
 ### 8. One finger
 
@@ -142,7 +138,7 @@ Nathaniel reads the map like an engineer. The sisters are three doors from his w
 
 ### 14. The widows
 
-First light in Gin Lane, snow on the frost. Hector stands beside a strongbox with Ajax and pays every family the ice touched, not only his own men's. The Hardings send no one. Tamara holds the ledger. "You're paying for the Hardings' monster." "I'm paying for the street's memory. In a month they'll need coal. They'll remember who came." "And if they ask why you came?" "Grief, my dear. It's the cheapest thing I'll ever buy." Tamara writes down every name. Two of the dead were Ajax's men. He watches her spell their names right, and ask their widows how. Hector never asked their names.
+First light in Gin Lane, snow on the frost. The holly seller and the boy with the basket were Gin Lane people, and Ajax's two dead men lived two alleys off it. Hector stands beside a strongbox with Ajax and pays every family the ice touched, not only his own men's. The Hardings send no one. Tamara holds the ledger. "You're paying for the Hardings' monster." "I'm paying for the street's memory. In a month they'll need coal. They'll remember who came." "And if they ask why you came?" "Grief, my dear. It's the cheapest thing I'll ever buy." Tamara writes down every name. Two of the dead were Ajax's men. He watches her spell their names right, and ask their widows how. Hector never asked their names.
 
 ### 15. The names
 

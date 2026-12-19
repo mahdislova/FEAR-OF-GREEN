@@ -41,7 +41,7 @@ A ten-episode gothic drama. London, November 1889. The whole city glows green, a
 - The scale and staging of the ship's damage in Episode 10: it comes down over Tyburn; its wake tears off church spires and brings chimneys down across Fleet Street.
 - The book Miriam stole from the Lambrick Narrows consignment (Ep 1): Hector's private audit proving the Gin Lane housings are fractured; Grise sells it back (Ep 4); Hector says nothing (Ep 6).
 - Whether Nathaniel knows what opening the pod will call (the beacon).
-- The chief engineer's name. (His Ep 1 tag scene is cut.)
+- The chief engineer's name: **Silas** (locked; his Ep 1 tag scene remains cut).
 - Marsh's arrest date; Nixon's mother's name.
 - The Lantern Hymn: keep it, and is it Morgana's lullaby?
 - The aura's finer rules (proximity, exposure).

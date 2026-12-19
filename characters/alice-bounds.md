@@ -1,6 +1,6 @@
 # Alice Bounds
 
-**Age:** 20. **Role:** lead. Undercity glim-runner; initiated into the Vykra in Ep 2. Gin Lane.
+**Age:** 20. **Role:** lead. Undercity runner; initiated into the Vykra in Ep 2. Gin Lane.
 **Look:** to be written.
 
 - **Wants:** first, to stand where her sister stands and be seen. Then, Miriam's killer, and to keep "Miriam."
@@ -28,4 +28,4 @@
 - **Ep 5:** in the mews after the toast, watching his door for Josephine, she works out that he knew about Tamara since the Ep 1 lunch and kept it from her.
 - **Ep 6:** he offers her a train north and "a room where you aren't holding a knife", and that's what makes her confess the contract. "Did she pay you to let me kiss you?" "Nobody's ever paid me enough for that." That night they stop circling.
 - **Ep 7:** she opens the door for the Lost One, and he can't forgive her yet. "I'd rather you went."
-- **Ep 10:** "Us. Together, Nat. Look at me. On three." Then, on a cellar step, she tells him what his mother did, and he gives her Jamie's ticket: Miriam had bought her a berth. Burned hand in ruined hand. At the ramp the ticket stays in her pocket; she offers the Lost One the ship.
+- **Ep 10:** "Us. Together, Nat. Look at me. On three." Then, on a cellar step, she tells him what his mother did, and he realizes what the three-berth ticket in his pocket (*J. Harding — three berths*) meant: Miriam had bought her a berth. Burned hand in ruined hand. At the ramp the ticket stays in her pocket; she offers the Lost One the ship.

@@ -72,7 +72,7 @@ They come apart like they've been caught. Alice has the knife in her hand before
 
 When Alice is behind the curtain he says it out loud, to nobody. "He let it out. Why?"
 
-In the morning he shows the girl the exterior drawing. Her name is on his brother's ticket. He asks whether Jamie ever showed her this. She looks at it a long time. "Time," she says. He leaves the drawing with her.
+In the morning he shows the girl the exterior drawing of the ornament. Her frost matches the ice on Jamie's banister; he asks whether she has ever seen this. She looks at it a long time. "Time," she says. He leaves the drawing with her.
 
 ### 4. The register
 
@@ -96,7 +96,7 @@ Grise knows this room. If Ajax watches it, sooner or later Alice leads him to th
 
 ### 8. The hand-sign
 
-Noon at the Shadwell laundry. Steam, lye, every woman at the tubs. Grise asks for a Vykra report and gets fragments and nonsense in Miriam's voice. Alice answers for her where she can — and out of stubborn pride, desperate to prove she's as hard as Miriam, drops one boast too many to rattle Grise: *"I lace the mistress's sleeves myself."* Grise files it away without blinking. Then Grise's hand moves on her knee: three fingers, a turn of the wrist. The real Miriam would have answered before she knew she'd seen it. The girl watches the hand with polite interest.
+Noon at the Shadwell laundry. Steam, lye, every woman at the tubs. Grise asks for a Vykra report and gets fragments and nonsense in Miriam's voice. Alice answers for her where she can — and when Grise sneers at *"that soft Harding boy,"* Alice snaps back a beat too fiercely: *"He's got more spine than the lot of you."* Grise's eyes narrow; she files the slip away without blinking. Then Grise's hand moves on her knee: three fingers, a turn of the wrist. The real Miriam would have answered before she knew she'd seen it. The girl watches the hand with polite interest.
 
 Alice doesn't know what the sign meant. Grise's eyes go to the girl's collarbone, where Miriam had a scar from fourteen, and find clean skin. She smiles. It isn't Miriam. It's worth more than anything she's ever sold. "Go home, girls. Jennie, walk them out." At the door, as the sisters step into the fog, Grise adds, for Jennie alone: "And follow them."
 
@@ -114,7 +114,7 @@ The laundry, afternoon. Grise writes a note to Lambrick House: a sighting of the
 
 ### 11. The hearing
 
-Westminster. Lamps in bronze crystal collars line the chamber. Hector lays out the smuggled figures, and on cue the lamps dim. A chamber full of faces turns up toward them.
+*Enter late, mid-sentence.* Westminster. Lamps in bronze crystal collars line the chamber, already trembling as Hector lays out the smuggled figures — and on cue the lamps dim. A chamber full of faces turns up toward them.
 
 The Duke rises for the Hardings. A fault in the lines, temporary, being mended. He says it beautifully. In the gallery Tamara slips her brother a card: *Ask the Duke how many days.*
 

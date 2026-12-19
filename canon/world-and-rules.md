@@ -49,7 +49,7 @@ Eldgard traps it in an **ornament**, a piece of the ship's containment, and mesm
 1. The offspring has no body. Starved and half-mad after sixteen years in the ornament, it ravaged Jamie when he freed it, and he died of his wounds.
 2. It can take a body at the moment of death. That is how it became the Lost One, in Miriam.
 3. It carries what the dying hold most. It left Jamie carrying his thought of Miriam at the bridge. It took Miriam as she died, and Miriam's last thought was Alice.
-4. Its cold is the cryo energy it was soaked in. It comes out when she feels too much or chooses to use it, and it kills by touch. The cold holds Miriam's body exactly as it was in the river.
+4. Its cold is the cryo energy it was soaked in. It comes out when she feels too much or chooses to use it, and it kills by touch. Taking Miriam's body at the moment of death, the cold sealed the fatal bridge wound instantly and knit her flesh smooth and pale — erasing both the knife wound and Miriam's old scars.
 5. **The cold takes a toll on Miriam's body.** After every burst she bleeds from the nose. Until she learns to control it, she is at the mercy of its consequences.
 6. Miriam's memories return to her one at a time, never in the order she'd choose, and the heaviest comes last. Glimpses of what she actually is come too: her mother's voice, a sky she has never seen.
 7. Harding technology can contain her cold. That is why Nathaniel's workshop can hide her.
@@ -62,8 +62,7 @@ Eldgard traps it in an **ornament**, a piece of the ship's containment, and mesm
 - Green trapped in a loaded branch becomes unstable after abrupt isolation. Damaged common housings put an entire block at risk. Safe draw-down takes time. The Gin Lane blast follows a deliberate decision to spend that time keeping the West lit.
 - Byron wears a Harding protection ring, issued to him as a guard of the core: a tool of the post, not a gift of love. A surge crystallizes its stone into a close shell around its wearer. The spent shell crumbles. The ring protects one person once.
 - Newgate is London's hill prison, on a great chalk hill at the city's edge, served by an upland railway. Its cell galleries are cut into the hill's face. A dropping transfer tower and a moving stair link them. Lantern patrol wings — heavy waxed canvas stretched on brass ribs over scarred leather — can drop hard down to the valley freight line; they are survival kit, not grace. Guard crystal bombs flower into temporary barriers.
-- The cleaning wheel in the Works draw room stops extraction for servicing. Reserves briefly carry the load. The captives remain in place until the pod is opened. **Dual resonance:** stopping the draw weakens the pod's suppression field, but Morgana cannot surge against the glass on a cleaning day alone. It takes **both** the draw stopped *and* her offspring physically inside the chamber (against a casing already fatigued by falling yield) to give her the strength to crack the pane.
-- Ground to dust it becomes **glim**, the undercity's drug. Users hear **the Weeping**: a woman crying under the hum. It is Morgana in the pod. *(Carried over from the old bible; re-review when scenes are written.)*
+- The cleaning wheel in the Works draw room stops extraction for servicing. Reserves briefly carry the load. The captives remain in place until the pod is opened. **Dual resonance:** stopping the draw weakens the pod's suppression field, but Morgana cannot surge against the glass on a cleaning day alone. It takes **both** the draw stopped *and* her offspring physically inside the chamber (against a casing already fatigued by falling yield) to give her the strength to crack the pane. Seeded in Ep 8 Sc 14 when the Lost One's palm spiders frost three inches across the glass.
 
 ## Factions
 
@@ -89,4 +88,4 @@ Never seen whole until the finale. Pieces of it live inside the Works machinery.
 **The beacon.** When Alistair took the wreck, he silenced its beacon. Ever since, the pod's machinery has held that signal down. **Opening the pod releases it.** That is what calls the ship in Episode 10: the ship is the consequence of Nathaniel's choice, not a miracle. Morgana does nothing to send it; the machine does. (Whether Nathaniel knows what opening the pod will call is open.)
 
 ## Cut from the old bible
-The White, the wolves, the Tithe and first snow, the Orchard and Hargrave breeding, Edric, both Marians, all 1489 lore, the lockets, the Blackwood generator and keys, Xylon, the face-veil, the Heartglass, Vane and the 1689 annex, Felix Hawke, Old Wren, Jennifer, Otty, Cole Pruett, Miriam's pregnancy.
+The White, the wolves, the Tithe and first snow, the Orchard and Hargrave breeding, Edric, both Marians, all 1489 lore, the lockets, the Blackwood generator and keys, Xylon, the face-veil, the Heartglass, Vane and the 1689 annex, Felix Hawke, Old Wren, Jennifer, Otty, Cole Pruett, Miriam's pregnancy, glim and the Weeping.

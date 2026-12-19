@@ -1,7 +1,7 @@
 # The Lost One
 
 **Role:** lead. Morgana's offspring, wearing Miriam's body.
-**Look:** Miriam as she was in the river, held exactly so by the cold. Frost at the cuffs and lips when she feels too much.
+**Look:** Miriam as she was in the river, except the cryo energy sealed the fatal bridge wound and knit her skin smooth and pale — erasing even Miriam's old scars. Frost at the cuffs and lips when she feels too much.
 
 - **Wants:** to free her mother.
 - **The lie she believes:** love is a weakness of the body she wears.
