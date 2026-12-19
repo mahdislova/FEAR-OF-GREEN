@@ -111,7 +111,7 @@ The Bounds room. Alice puts on her coat to follow Miriam and stops at the door. 
 
 The study. Jamie locks the door and brings the spanner down on the brass cage. The glass splits with a shriek. Cold light pours out of it, starved and half-mad, and goes through him on its way to the window. Frost runs up his throat. The window bursts outward over Mayfair. Jamie goes down on the frosted rug.
 
-At the Works every chandelier sinks to an ember. Under the hall floor, beneath the hum, Nathaniel hears a woman crying. Nobody else hears it. A runner reaches Eldgard. He leaves without a word.
+At the Works every chandelier sinks to an ember. Under the hall floor, beneath the hum, Nathaniel hears a woman crying. Nobody else hears it — and beneath the crying, faint enough that the audience half-wonders if it imagined it, one voice inside the floor: *My child is out.* A runner reaches Eldgard. He leaves without a word.
 
 ### 16. Blackwood Bridge
 

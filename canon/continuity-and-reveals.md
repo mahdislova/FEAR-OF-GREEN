@@ -146,6 +146,10 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Hector laughs a half-beat late as Ajax watches (Ep 7); Eldgard praises Tamara's addendum and Hector's smile dies behind the door (Ep 8) | Flat voice ordering the hit in the carriage (Ep 9); Tamara opens the depots to Ep 5's shut-down Works shift under her own name (Ep 10) |
 | Josephine pauses over the burning knot in memory and pays before Grise finishes pitching (Ep 2) | "I chose you so I'd have to look at you" (Ep 10) |
 | Marsh's 20 years of quiet cleaning days vs. **dual resonance** (draw stopped + offspring inside chamber + fatigued casing) | Morgana cracks the pod pane in Ep 9 and traps Eldgard in Ep 10 |
+| Young Jamie reads by a forbidden candle (Ep 9 cold open) | St. Bartholomew's children's ward drops to candles (Ep 10 Sc. 7) |
+| Ajax carries Hector's coat (Eps 3, 9) | Ajax carries Tamara's dark-blue cloak from Gin Lane over his arm at the depots (Ep 10 Sc. 10) |
+| Alice drops one boast too many (*"I lace the mistress's sleeves"*, Ep 4); Eldgard circles Gin Lane (Ep 5) and buys 12 minutes of optics over the steam whistle (Ep 6) | Sharpens Grise's Ep 6 leverage and makes Gin Lane's blast coldly administrative, not accidental |
+| Nathaniel demands Crown-seal Newgate custody before Eldgard sees the record (Ep 8 Sc. 3); Tamara swallows the beacon warning at Eldgard's glance (Ep 8 Sc. 10) | Eldgard's noon override betrays *both* friends; Tamara's silence brings the ship over Tyburn (Ep 10) |
 | Jennie confesses the bridge arch on her knees; "She is really, truly gone" (Ep 6) | Jennie keeps it from Alice. In the riot she has to take the hand that told her (Ep 7); she names Josephine to Alice (Ep 8) and signs (Ep 9) |
 | "The spare orange you always carried" (Ep 6) | The orange in Jennie's room at dawn (Ep 10) |
 

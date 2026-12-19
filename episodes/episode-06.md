@@ -161,7 +161,7 @@ Byron's hands keep wrapping the fork in its cloth. They're shaking. "I sat with 
 
 "Why?"
 
-"What should I have told a five-year-old boy? You were happy, building your little carts. It was the only kindness anyone in this house could give you, and it wasn't much." Then, because it's the thing he has wanted to say for sixteen years: "Your father didn't make you clever. You were always enough."
+"What should I have told a five-year-old boy? You were happy, building your little carts. It was the only kindness anyone in this house could give you, and it wasn't much." Then, his silver-polishing thumb never stopping, the uglier truth comes out: "I didn't just sit by your bed, Master Nat. I poured the brandy your father drank before he took the lantern into your room." And because it's the thing he has wanted to say for sixteen years: "Your father didn't make you clever. You were always enough."
 
 ### 15. Two books
 
@@ -181,7 +181,7 @@ Two books, two houses, and each one shut on what it knows.
 
 ### 16. Gin Lane washhouse
 
-The engineer has pencilled “fractured district housing” beside Gin Lane. Tamara asks if they can empty the branch before the cut. Yes, if Eldgard gives up another hour of West End supply. He keeps the West lit: the hospitals, the pumps and the Works are there, and the engineer's figures say the East's old housings will fail first either way. It's the defensible choice, and it's still the one that kills Gin Lane. Tamara sends word to clear the washhouse. Her runner reaches the near end of the street.
+The engineer has pencilled “fractured district housing” beside Gin Lane. Tamara asks if they can empty the branch before the cut. The engineer asks for twelve minutes to blow the steam whistle down the street so the washhouse clears before isolation. Eldgard checks his pocket watch: twelve minutes of West End dip triggers the Duke's requisition by morning. He snaps the watch lid shut. *"Twelve minutes puts the Royal Engineers in my cellar by Tuesday. Cut the branch."* He keeps the West lit — the hospitals, the pumps and the Works are there, and the engineer's figures say the East's old housings fail first either way. It's the defensible choice, bought with twelve minutes of optics, and it's still the one that kills Gin Lane. Tamara sends word to clear the washhouse. Her runner reaches the near end of the street.
 
 At the washhouse Byron helps a laundress named Nell lower the drying racks to make room for families coming in out of the cold. An old man has brought his rent tin. Nell makes Byron take it for safekeeping so the man will lie down. When the lamps die, Nell is halfway across the floor with a blanket. Green light comes back through the soles of her shoes.
 

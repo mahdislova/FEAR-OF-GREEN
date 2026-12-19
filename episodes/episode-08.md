@@ -24,7 +24,7 @@ While the girl washes, Jennie tells Alice she was on the bridge. Grise sold the 
 
 ### 3. The morning call
 
-At Harding House Nathaniel finds Nixon laying out his dress uniform. He tells him what the girl admitted about Jamie. Nixon puts his jacket down and listens to the end. When Nathaniel asks where she’ll go, Nixon says Newgate. She’ll be allowed to give her own account. He still needs an address.
+At Harding House Nathaniel finds Nixon laying out his dress uniform. He tells him what the girl admitted about Jamie. Nixon puts his jacket down and listens to the end. Nathaniel demands he swear she goes under Crown seal at Newgate *before* Eldgard sees the record. "Newgate is Crown law, Nat. Even your father can't reach into it." She’ll be allowed to give her own account. He still needs an address.
 
 ### 4. Two buttons *(08:00, Mayfair)*
 
@@ -72,7 +72,7 @@ Eldgard’s signed transfer order reaches the station while the couple sign the 
 
 Nixon writes a counterorder on the back of his place card and calls over the Guardsman at the door. The man takes it, then sees Eldgard standing behind his captain. “Whose order am I carrying, sir?” Nixon hears himself answer, “Mine.” The man stays where he is. Across the table Josephine puts down her glass. Everybody at breakfast has heard.
 
-Nathaniel asks his father what business the Works has with Jamie’s case. Eldgard doesn’t answer. He doesn’t have to: Nathaniel remembers what the girl told him about her mother’s pod. Beside him Tamara keeps her bride’s smile for the guests. She has read the instructions she translated. She says nothing, not about the pod and not about what opening it will call. Nathaniel and Alice run for the station. At noon the carriage passes through the gate. They reach the yard in time to see the lieutenant closing it.
+Nathaniel asks his father what business the Works has with Jamie’s case. Eldgard doesn’t answer. He doesn’t have to: Nathaniel remembers what the girl told him about her mother’s pod. Beside him Tamara’s gloved fingers press the folded cipher sheet hard against her ribs beneath the lace. She opens her mouth — almost tells him about the pod, and about what opening it will call. Across the table Eldgard’s eyes drop half an inch to her ink-stained thumb. The only warning he needs to give: *you're in this with me now.* She swallows the words, keeps her bride’s smile for the guests, and lets her husband run straight into the trap. Nathaniel and Alice run for the station. At noon the carriage passes through the gate. They reach the yard in time to see the lieutenant closing it.
 
 Inside the carriage the girl recognizes the Works through the slat. She asks the guard whether Alice knows where to come. He looks down at the amended order. There are two destinations on it and nobody to notify. He folds it again. She keeps watching the road until the doors close behind them.
 

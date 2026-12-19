@@ -95,7 +95,7 @@ Josephine looks at Jamie's photograph. Then she fills a pillowcase from her jewe
 
 ### 7. The first night
 
-The dark kills, and we watch it. A family on a stair in Shadwell who burned their last chair at midnight. The children's ward at Saint Bartholomew's, on candles, exactly as Eldgard said. People freeze in the first night without the light because Nathaniel opened the pod. Eldgard was partly right.
+The dark kills, and we watch it. A family on a stair in Shadwell who burned their last chair at midnight. The children's ward at Saint Bartholomew's, on candles — *match-cut the small yellow flames directly to Jamie's forbidden candle from Ep 9's cold open* — exactly as Eldgard said. People freeze in the first night without the light because Nathaniel opened the pod. Eldgard was partly right.
 
 Through it Nixon leads the Guard with oil torches, carrying people up out of flooded cellars. For London, not for the Hardings. At one cellar mouth Nathaniel takes the other end of a stretcher, left-handed. Nixon lets him. Neither of them says Ada's name, or the map's, or Jamie's. They carry the stretcher up the steps together and go back down for the next one. Changed, not restored.
 
@@ -127,13 +127,13 @@ Nathaniel stands in his mother's empty room for a long time. Then he goes out on
 
 ### 9. The ship
 
-Called by the beacon, the ship comes down through the cloud over Tyburn. The first thing anyone sees whole of it is its shadow. Its wake tears the spires off churches and brings chimneys down across Fleet Street. It settles over the old gallows field and lets down a ramp of white light. Morgana goes up it, and at the top she waits for her child.
+Called by the beacon, the ship comes down through the cloud near dawn, its shadow crawling slowly west from Shadwell toward Tyburn so every survivor in the dark streets sees where it lands. Its wake tears the spires off churches and brings chimneys down across Fleet Street. It settles over the old gallows field and lets down a ramp of white light. Morgana goes up it, and at the top she waits for her child.
 
 ### 10. The depots
 
 The Lambrick depots in the East End, under torches. The coal has been moving on Tamara's orders since Ep 7. Now she opens every depot to the East for nothing, under her own name. A coup, not charity. Pushing the first barrow out is a woman still wearing a faded Harding Works pass from Ep 5's shut-down shift: the workers Eldgard sent home idle are warmed under Tamara's name.
 
-The Lambrick clerks come in a body with word from Gin Lane: Mr Lambrick found in the ruins, a knife in him. The East, they say. Whose orders do they follow now? Before she can answer, Ajax does. "Hers." The clerks look at her, at Ajax, at the carts already rolling, and go back to work.
+The Lambrick clerks come in a body with word from Gin Lane: Mr Lambrick found in the ruins, a knife in him. The East, they say. Whose orders do they follow now? Before she can answer, Ajax does — **Tamara's dark-blue cloak from Gin Lane folded cleanly over his arm**, the way he used to carry Hector's coat. "Hers." The clerks look at her, at Ajax, at the carts already rolling, and go back to work.
 
 From the Harding terrace Nathaniel watches the Lambrick carts go by. His righteous act has handed London to the Lambricks.
 

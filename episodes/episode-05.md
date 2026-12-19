@@ -26,21 +26,21 @@
 
 ## Scenes
 
-### 1. The men on the night shift
+### 1. What Grise sold
 
-At shift change in the Works, the chief engineer hands the incoming foreman a sheet with the figures from yesterday’s hearing. A second sheet, for actual use, has a lower figure. The foreman asks which one he is supposed to spend. A bank of workers stands waiting to start the presses. The engineer orders them left idle and signs for the lost shift himself. Before the foreman isolates the press he waits for the green to bleed away. An apprentice reaches too soon. The foreman shows him the split in the old crystal housing. On a press it costs a finger. Below Gin Lane a whole block shares one housing. The hearing was yesterday. Today people go home without wages.
+*Open cold on immediate danger, not paperwork.* Steam parts in the Shadwell laundry; Ajax stands inside the door with Hector’s money already on the ironing board. Grise gives him exactly what she has: the Frost Killer came here yesterday with her sister, and Jennie walked them out and lost them in the fog. Ajax wants Jennie. Grise calls the girl over in front of the other women and tells her she may take the rest of the day off — selling her best knife across the open floor so every girl at the tubs sees what a customer’s coin buys. Outside, Ajax offers Jennie a blade-edge choice: take him to the woman, or give the Guard a signed account of where she saw her. He can use either.
 
-### 2. What Grise sold
+### 2. The men on the night shift
 
-Ajax comes to the Shadwell laundry to collect on Hector’s purchase. Grise gives him exactly what she has: the Frost Killer came here yesterday with her sister, and Jennie walked them out and lost them in the fog. Ajax wants Jennie. Grise calls the girl over in front of the other women and tells her she may take the rest of the day off. Her own girls see what a customer’s money buys. Outside, Ajax offers Jennie a choice: take him to the woman, or give the Guard a signed account of where she saw her. He can use either.
+*Hard cut from Grise's door shutting to a press housing hissing.* At shift change in the Works, an apprentice reaches for the isolation lever too soon; the foreman wrenches his wrist back a hair before the green bleeds out and points at the hairline split in the old crystal housing. "On a press it costs a finger. Below Gin Lane a whole block shares one housing." Only then does the chief engineer pull out two sheets: yesterday’s hearing figure, and the lower one for actual use. A bank of workers waits behind him to start the presses. He orders them left idle and signs for the lost shift himself. The hearing was yesterday. Today people go home without wages.
 
 ### 3. A prisoner reads the paper
 
-Before the family dinner Nixon makes the gaoler open Marsh’s cell and delivers Ada’s spectacles as promised. Marsh notices Works grit in the newspaper fold. As a boy he carried those same returns up from the draw room in a Hargrave servant’s apron. Nixon lends him the paper. With the glasses on, he can finally read yesterday’s hearing for himself. He asks Nixon to leave him the page with the district figures. Nixon does. Outside, the gaoler records the gift under Nixon’s name. A small visit has made their acquaintance a matter of record. Back at Harding House, Byron chips his ring carrying in a tray. Eldgard turns the old green stone toward Byron’s palm, the way it sat when he gave it to him. Byron wears it to finish the service.
+Before the family dinner Nixon makes the gaoler open Marsh’s cell and delivers Ada’s spectacles as promised. Marsh notices Works grit in the newspaper fold — and before unfolding it, squints straight through the bars at Nixon’s belt. *"Still wearing their keys, boy?"* As a boy he carried those same returns up from the draw room in a Hargrave servant’s apron. With the glasses on, he can finally read yesterday’s hearing for himself. He asks Nixon to leave him the page with the district figures. Nixon does. Outside, the gaoler records the gift under Nixon’s name. A small visit has made their acquaintance a matter of record. Back at Harding House, Byron chips his ring carrying in a tray. Eldgard turns the old green stone toward Byron’s palm, the way it was issued to sit for a guard of the core. Byron wears it to finish the service.
 
 ### 4. The workshop, before dinner
 
-Alice has been sent for. She is still finding things to put within her sister’s reach when the Lost One asks for an evening to herself. Alice takes the hint. Once the door closes, the Lost One moves the chair back where she likes it and spreads Nathaniel’s drawing on the bench.
+Alice has been sent for. She is still finding things to put within her sister’s reach when the Lost One asks for an evening to herself — tucking one trembling, frost-rimmed finger behind her sleeve before Alice turns around. Alice takes the hint. The Lost One listens until Alice's footsteps clear the alley stair, then locks the latch, moves the chair back where she likes it, and spreads Nathaniel’s drawing on the bench.
 
 ### 5. Jennie takes the second offer
 
@@ -78,7 +78,7 @@ Alone at the bench, the Lost One turns the sheet over. The reverse is blank. She
 
 ### 9. A bill for the lights
 
-The engineer brings Eldgard the idle-shift sheet for countersignature while the table is being cleared. He wants the men paid. Eldgard signs. For tomorrow he wants two estimates: the hours they can buy by stopping the Works, and the hours they can buy by cutting a residential district. The engineer must put both in writing. Outside the dining room he hears the footmen carrying in another course. He folds the signed wage sheet separately, to deliver to his men first. The district cut remains Eldgard’s decision in Episode 6.
+The engineer brings Eldgard the idle-shift sheet for countersignature while the table is being cleared. He wants the men paid. Eldgard signs. For tomorrow he wants two estimates: the hours they can buy by stopping the Works, and the hours they can buy by cutting a residential district. The engineer must put both in writing. Outside the dining room he hears the footmen carrying in another course. He folds the signed wage sheet separately, to deliver to his men first. Alone at the cleared table, Eldgard takes out a blunt pencil and draws one calm circle around **Gin Lane** on the rough district sheet. The cut itself remains his decision in Episode 6.
 
 ### 10. The assurance
 
@@ -94,8 +94,10 @@ Ajax returns to Shadwell with Jennie. Grise wants to know what the girl signed. 
 
 ### 13. The second statement
 
-The copy from the Guard office is on Nixon’s desk when Nathaniel produces the shard. Nixon lets him finish. Then he unfolds Jennie’s statement and asks whether the woman she named was the woman Nathaniel helped at the market. Nathaniel owns his part in her escape. He refuses to give her whereabouts. Nixon now has two people willing to put their names to seeing the woman, and neither saw her kill Jamie. He opens his journal to a clean page. “Was Jamie alive when you reached him?” Last time he asked, his pen was down. Nathaniel waits for him to finish writing.
+The copy from the Guard office is on Nixon’s desk when Nathaniel produces the shard. Nixon lets him finish. Then he unfolds Jennie’s statement and asks whether the woman she named was the woman Nathaniel helped at the market. A parish check already came back blank: Gin Lane's Bounds room has been cold for three days, and Josephine keeps Alice off the Harding staff ledger. Nathaniel owns his part in her escape. He refuses to give her whereabouts. Nixon now has two people willing to put their names to seeing the woman, and neither saw her kill Jamie. He opens his journal to a clean page. “Was Jamie alive when you reached him?” Last time he asked, his pen was down. Nathaniel waits for him to finish writing.
 
 ### 14. The empty chair
 
 Nathaniel tells Alice he is sleeping at Harding House. He has given Nixon reason to watch where he goes. Alice returns to the workshop alone. The Lost One has cleared a place on the bench for Nathaniel to sit beside her. Alice tells her why he stayed away. After a while the Lost One picks up the folded sheet and puts it back in her pocket.
+
+*Tag lead-in (upstairs landing, Harding House):* On his way to Eldgard's study with the journal, Nixon stops outside Nathaniel's locked door. Inside, his friend's boots pace the boards. Nixon raises a hand to knock — to give him one hour's head start. Then he feels the grey wool lining of Tamara's coat against his chest, remembers the toast humiliation still raw in his ribs, and walks straight past the door. Obedience isn't just fear; tonight, hurt pride pulls the trigger.

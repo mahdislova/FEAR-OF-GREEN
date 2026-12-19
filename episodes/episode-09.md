@@ -64,12 +64,12 @@ After the first prison train leaves, Jennie returns to the district Guard desk. 
 
 The stair shudders under Marsh. He lifts his foot on the familiar beat. Nixon misses it. A flight of steps folds flat and the two men slide out onto the exposed freight terrace. Above them an entire patrol clears the parapet on leap-boosters. For one glorious second the guards hang against the snow. Then the chase is on.
 
-A Lantern’s crystal bomb blooms into a cage of green facets across the terrace. A second catches the front of an empty ore wagon. Nixon takes Marsh onto the back as the boosters streak level with them. Ahead, the rails end over the chalk drop. Nixon boosts across to a patrol wing hanging in its cliff cradle. For a moment Marsh thinks his nephew has left him. Then Nixon comes back *up* beneath the falling wagon, heavy waxed canvas tearing on a rail bolt, brass ribs groaning, and Marsh drops into the harness hard enough to crack his breath against Nixon's chest. The wagon falls away. They hit the valley mud tumbling, bruised and choking on wet chalk. Seen from across the valley, Newgate is a whole hill of lit windows at the edge of London, with two men clawing up out of its shadow.
+A Lantern’s crystal bomb shatters into a jagged, smoking slag-glass barrier across the terrace, spitting rock and green sparks. A second catches the front of an empty ore wagon. Nixon takes Marsh onto the back as the boosters streak level with them. Ahead, the rails end over the chalk drop. Nixon boosts across to a patrol wing hanging in its cliff cradle. For a moment Marsh thinks his nephew has left him. Then Nixon comes back *up* beneath the falling wagon, heavy waxed canvas tearing on a rail bolt, brass ribs groaning, and Marsh drops into the harness hard enough to crack his breath against Nixon's chest. The wagon falls away. They hit the valley mud tumbling, bruised and choking on wet chalk. Seen from across the valley, Newgate is a whole hill of lit windows at the edge of London, with two men clawing up out of its shadow.
 
 
 ### 6. The warrant
 
-The Works gate, mid-morning. The Duke comes in person, with an officer of the Royal Engineers and a clerk carrying a dispatch box. He doesn't go inside. Eldgard comes out to him.
+*Enter on the Royal Engineers' iron boot hitting the Works gate; leave immediately on the runner stopping between brother and sister.* The Works gate, mid-morning. The Duke comes in person, with an officer of the Royal Engineers and a clerk carrying a dispatch box. He doesn't go inside. Eldgard comes out to him.
 
 The Duke reads the warrant where the gatemen can hear: the Harding Charter is suspended, and the Royal Engineers will enter the vaults at dusk. Eldgard looks at his oldest friend's signature for a long time before he takes it.
 
@@ -108,7 +108,9 @@ With the draw stopped, Morgana is strong enough to speak. Her voice arrives in e
 
 The Lost One looks at Alice. "Did I love you because I was made to?"
 
-Alice is sawing at the straps. "I don't care whose plan it was. You're mine." The girl watches Alice's hands, and doesn't answer.
+Alice is sawing at the straps. "I don't care whose plan it was. You're mine." The girl stops pulling against the leather. She looks past Alice to Nathaniel in the doorway — refusing to let Alice waste another second freeing her: *"Don't cut me loose until he turns the wheel. If he's going to save me, let him mean it."*
+
+*Silent seed (Works yard, one floor up):* As the reserve lamps dip, a hand in an old-fashioned guard's glove slips a brass key into the disused core guard's stair door and turns it. Byron starts down.
 
 ### 9. Yes
 
@@ -164,9 +166,7 @@ He looks past her. "Ajax— why?"
 
 Tamara crouches so her brother can see her face. She takes his wrist and does up the cuff he left undone, the way she did on her wedding morning.
 
-"When I was six you taught me to ride, and you let me win the race home so Father would see. I learned to count from your columns. I'd have stood at your shoulder for the rest of my life, Hector. I'd have found and you'd have said, and I'd have clapped. I never once asked for the chair. I asked to live in the house." Her voice doesn't rise. "And this morning, because an old man sent for a lawyer, you sent Ajax to kill me."
-
-She takes the audit out of her coat. *Gin Lane.* "You knew this street would go. You let it go so you could sell coal to whoever was left. I'm standing where you let them burn."
+"I'd have found, and you'd have said, and I'd have clapped. I never asked for the chair. I asked to live in the house." Her voice doesn't rise. She lays the open audit — *Gin Lane* — gently on his chest.
 
 He tries to speak. She waits, politely, the way he taught her to wait in a negotiation. Nothing comes.
 

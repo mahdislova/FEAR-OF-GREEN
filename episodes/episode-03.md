@@ -62,11 +62,11 @@ Instead she gives him his Guard greatcoat, relined in grey wool. "I can sew. Nob
 
 ### 5. Food
 
-The covered market at Leadenhall, near closing. Alice is two stalls behind Nathaniel while he haggles over lathe tips. Behind her somebody tugs her sleeve. "Hey, what are you doing here?" The girl has slipped Ren the way a child slips a sitter. She holds up her hand. "Food." Alice buys her a bag of chestnuts and tells her to stay low behind the fruit stall. The girl stays low. It's the first time she's done what Alice asked.
+The covered market at Leadenhall, near closing. Alice followed Nathaniel here directly off the schedule Grise slipped into her envelope; she is two stalls behind him while he haggles over lathe tips. Behind her somebody tugs her sleeve. "Hey, what are you doing here?" The girl slipped Ren by latching onto Alice's coat trail from the room. She holds up her hand. "Food." Alice buys her a bag of chestnuts and tells her to stay low behind the fruit stall. The girl stays low. It's the first time she's done what Alice asked.
 
 ### 6. The cold breaks out
 
-Four of Lambrick's men have been working the aisles with a description of a woman from the Narrows. They find Alice under the paper stars and close in with clubs. Alice gets her knife out. There are four of them.
+Four of Lambrick's men have tracked the Narrows tip Ajax passed down, working the aisles with a description of a woman last seen at the river. They find Alice under the paper stars and close in with clubs. Alice gets her knife out. There are four of them.
 
 The girl stands up from behind the fruit stall.
 
@@ -124,7 +124,7 @@ Nathaniel nudges them with a finger. "He gave you the study, Nix. Did you take t
 
 Nixon doesn't look up from the map. "I do what I'm told because if I don't, I sleep in the mews. You get to be an angry philosopher because your name's carved on the front gate." He says it mildly, the way you'd mention the weather. It's the truest thing he's ever said to Nathaniel, and he moves straight on. "Where would you put them?"
 
-Nathaniel reads the map like an engineer. The sisters are three doors from his workshop in Clerkenwell. He runs his pencil along the old storm drains, downhill, toward Gin Lane. "If she moves with the damp, she'll follow the drains. That's where I'd look." Twenty men move to Gin Lane. Clerkenwell stays open. "I don't know what I'd do without you tonight." "Neither do I."
+Nathaniel reads the map like an engineer. The sisters are three doors from his workshop in Clerkenwell — and pulling the patrol out leaves Clerkenwell exposed to Ajax's men, while flooding Alice's own old Gin Lane street with twenty armed Guardsmen. He drives the brass point of his drafting dividers straight into the Gin Lane square and runs his pencil along the old storm drains. "If she moves with the damp, she'll follow the drains. That's where I'd look." Twenty men move to Gin Lane. Clerkenwell stays open. "I don't know what I'd do without you tonight." "Neither do I." As Nixon turns back to the map, Nathaniel realizes — with a cold, sickening jolt — that he *enjoyed* how easily his friend swallowed the lie. His father's skill is already in his hands.
 
 ### 14. The widows
 

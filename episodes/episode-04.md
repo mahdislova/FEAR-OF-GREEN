@@ -96,7 +96,7 @@ Grise knows this room. If Ajax watches it, sooner or later Alice leads him to th
 
 ### 8. The hand-sign
 
-Noon at the Shadwell laundry. Steam, lye, every woman at the tubs. Grise asks for a Vykra report and gets fragments and nonsense in Miriam's voice. Alice answers for her where she can. Then Grise's hand moves on her knee: three fingers, a turn of the wrist. The real Miriam would have answered before she knew she'd seen it. The girl watches the hand with polite interest.
+Noon at the Shadwell laundry. Steam, lye, every woman at the tubs. Grise asks for a Vykra report and gets fragments and nonsense in Miriam's voice. Alice answers for her where she can — and out of stubborn pride, desperate to prove she's as hard as Miriam, drops one boast too many to rattle Grise: *"I lace the mistress's sleeves myself."* Grise files it away without blinking. Then Grise's hand moves on her knee: three fingers, a turn of the wrist. The real Miriam would have answered before she knew she'd seen it. The girl watches the hand with polite interest.
 
 Alice doesn't know what the sign meant. Grise's eyes go to the girl's collarbone, where Miriam had a scar from fourteen, and find clean skin. She smiles. It isn't Miriam. It's worth more than anything she's ever sold. "Go home, girls." When they've gone she nods to Jennie. "Follow them."
 

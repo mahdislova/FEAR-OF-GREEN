@@ -5,7 +5,7 @@
 
 - **Wants:** the Harding light dead, London back on coal, and his father's chair, which he has been told since childhood is his.
 - **The lie he believes:** the throne is his by right; anything that threatens it is theft.
-- **Arc:** the greed curve. He wants the light gone until he learns what it is; then he wants to own her, and he'd bleed her faster. Underneath, a man who has never once had to earn the thing he's sure of, watching his little sister earn it in front of their father.
+- **Arc:** the greed curve. He wants the light dead and London back on coal; he never learns Morgana exists, dying thinking it was only a coal-vs-gallowglass war. Underneath, a man who has never once had to earn the thing he's sure of, watching his little sister earn it in front of their father.
 - **With Tamara:** real affection, and real use. They work together against the Hardings, and they're good at it. He takes her moves and wears them, and she lets him, because that's how the house has always worked. He splits his breakfast with her on her wedding morning (Ep 8). It's all true, which is why the order in Ep 9 is a tragedy, not just a twist.
 - **Ep 2:** at the wake the Duke asks him privately how much coal his sister’s house east of the line will need. Hector sends the sale elsewhere and reads the hour of the question: the Duke expects the light to fail. He sends Ajax to find out what was taken at the Narrows.
 - **Ep 3, the widows:** he pays every family the ice touched on Gin Lane. "Grief, my dear. It's the cheapest thing I'll ever buy." At home, their father asks Tamara to read him the names, and she does it from memory.
