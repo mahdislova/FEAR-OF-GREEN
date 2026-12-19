@@ -6,3 +6,4 @@ Earlier drafts (Episodes 1–4 scenes, the Eps 1–4 atlas, the Episode 1 prose 
 - `season-structure-template.md`: the season mapped onto a structure template (inciting incident, pinch points, midpoint, all is lost, climax), a story-breaking toolkit, and the order of work. Proposal.
 - `season-storybook.html`: a scene-by-scene reading copy of the whole season, with flags, bridges and maps. Generated from the episode files; not canon.
 - `intern-merge-review.md`: what was kept, fixed and cut from the intern's pass, with the open calls for the writer. Review, not canon.
+- `season-episode-guide.html`: a clickable, wiki-style episode guide (cold open, plot, tag, characters introduced and present, threads), with each character in their own colour. A view of canon, not canon.

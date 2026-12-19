@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Green Gallows · Season One Episode Guide</title>
+<style>
+:root{--bg:#081110;--panel:#0f1d1a;--panel2:#142622;--ink:#e6efeb;--muted:#9fb3ab;--glow:#7fe0b0;--line:#23372f;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,"Segoe UI",sans-serif;display:grid;grid-template-columns:290px 1fr;min-height:100vh}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0}
+a{color:var(--glow)}
+/* sidebar */
+aside{position:sticky;top:0;height:100vh;overflow-y:auto;background:linear-gradient(180deg,#0d1c18,#081110);border-right:1px solid var(--line);padding:26px 18px}
+.brand .eyebrow{font-size:11px;letter-spacing:3px;color:var(--glow);text-transform:uppercase;font-weight:700}
+.brand h1{font-size:28px;margin:6px 0 4px;text-shadow:0 0 18px #2f8f6655}
+.brand p{color:var(--muted);font-size:13px;margin:0 0 18px}
+.eplist{list-style:none;margin:0;padding:0}
+.eplist button{all:unset;cursor:pointer;display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:center;width:100%;padding:9px 10px;border-radius:8px;margin-bottom:3px;box-sizing:border-box}
+.eplist button:hover{background:#13261f}
+.eplist button[aria-current="true"]{background:#173329;box-shadow:inset 3px 0 0 var(--glow)}
+.eplist .n{font-family:Georgia,serif;font-size:20px;color:var(--glow);text-align:center}
+.eplist .t{font-size:14px;line-height:1.3}
+.eplist .d{display:block;font-size:11px;color:var(--muted);letter-spacing:1px}
+.legend-h{margin:22px 4px 8px;font-size:11px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+.legend{display:flex;flex-wrap:wrap;gap:5px}
+/* main */
+main{padding:0 0 80px;min-width:0}
+.hero{padding:44px max(20px,5vw) 30px;background:radial-gradient(ellipse at 90% 0%,#1d4a39 0,transparent 55%),linear-gradient(160deg,#10221d,#081110);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero .num{font-size:12px;letter-spacing:4px;color:var(--glow);text-transform:uppercase;font-weight:700}
+.hero h2{font-size:clamp(34px,5vw,58px);margin:8px 0 12px}
+.hero .short{max-width:820px;font-size:18px;color:#d2e2db;margin:0}
+.clock{position:absolute;right:max(20px,5vw);top:40px;text-align:center;border:1px solid #2f5a49;border-radius:10px;padding:10px 16px;background:#0a1714cc;font-family:Georgia,serif}
+.clock small{display:block;font-size:10px;letter-spacing:3px;color:var(--muted);font-family:system-ui;text-transform:uppercase}
+.clock b{display:block;font-size:34px;font-weight:400;color:var(--glow);text-shadow:0 0 14px #7fe0b088;line-height:1.1}
+.clock.zero b{color:#f87171;text-shadow:0 0 14px #f8717188}
+.wrap{max-width:1180px;padding:30px max(20px,5vw) 0;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:7px 12px;font-size:13.5px}
+.fact b{color:var(--muted);font-weight:600;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;display:block}
+.cold{border-left:3px solid var(--glow);background:linear-gradient(90deg,#11281f,transparent);padding:16px 20px;border-radius:0 10px 10px 0;margin:0 0 30px}
+.cold h3,.plot h3,.side h3{font-size:13px;font-family:system-ui;letter-spacing:3px;text-transform:uppercase;color:var(--glow);font-weight:700;margin:0 0 8px}
+.cold p{margin:0;font-style:italic;color:#d8e6e0}
+.cold.none p{font-style:normal;color:var(--muted)}
+.plot p{margin:0 0 18px;max-width:780px}
+.tag{margin:26px 0 0;padding:16px 20px;border:1px dashed #3c6355;border-radius:10px;background:var(--panel)}
+.tag b{color:var(--glow);font-size:11px;letter-spacing:3px;text-transform:uppercase;display:block;margin-bottom:4px}
+.side section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{all:unset;cursor:pointer;font-size:12.5px;padding:3px 10px 3px 8px;border-radius:20px;border:1px solid var(--c);color:var(--c);display:inline-flex;align-items:center;gap:6px;background:color-mix(in srgb,var(--c) 9%,transparent)}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 6px var(--c)}
+.chip:hover,.chip:focus-visible{background:color-mix(in srgb,var(--c) 22%,transparent)}
+.empty{color:var(--muted);font-size:13px}
+.threads{list-style:none;margin:0;padding:0}
+.threads li{padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.5}
+.threads li:last-child{border:0}
+.threads b{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tc)}
+.threads .rest{color:var(--muted)}
+.ch{color:var(--c);cursor:pointer;font-weight:600;border-bottom:1px dotted color-mix(in srgb,var(--c) 55%,transparent);transition:background .15s}
+.ch:hover,.ch.hl{background:color-mix(in srgb,var(--c) 20%,transparent);border-radius:3px}
+.ch.morgana{text-shadow:0 0 10px var(--c)}
+.pager{display:flex;justify-content:space-between;gap:12px;max-width:1180px;padding:30px max(20px,5vw) 0}
+.pager button{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:10px 16px;background:var(--panel);font-size:14px}
+.pager button:hover{border-color:var(--glow)}
+.pager button[disabled]{visibility:hidden}
+/* drawer */
+.drawer{position:fixed;top:0;right:0;width:min(380px,92vw);height:100vh;background:#0c1916;border-left:1px solid #2f5a49;box-shadow:-20px 0 40px #0008;transform:translateX(105%);transition:transform .25s;padding:26px 22px;overflow-y:auto;z-index:20}
+.drawer.open{transform:none}
+.drawer .x{all:unset;cursor:pointer;position:absolute;top:14px;right:18px;font-size:22px;color:var(--muted)}
+.drawer h2{font-size:30px;color:var(--c);margin:4px 0 2px}
+.drawer .role{color:var(--muted);font-size:13px;margin-bottom:14px}
+.drawer p{font-size:14.5px}
+.drawer .eps{display:flex;flex-wrap:wrap;gap:6px}
+.drawer .eps button{all:unset;cursor:pointer;width:34px;height:34px;border-radius:7px;display:grid;place-items:center;font-family:Georgia,serif;border:1px solid var(--line);color:var(--muted)}
+.drawer .eps button.on{border-color:var(--c);color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+.drawer .eps button.first{box-shadow:0 0 0 2px var(--c)}
+.drawer small{color:var(--muted);font-size:12px}
+.note{max-width:1180px;padding:30px max(20px,5vw) 0;color:var(--muted);font-size:12.5px}
+@media(max-width:1050px){.wrap{grid-template-columns:1fr}}
+@media(max-width:760px){body{grid-template-columns:1fr}aside{position:static;height:auto}.clock{position:static;display:inline-block;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand">
+    <div class="eyebrow">Season One · Episode guide</div>
+    <h1>The Green Gallows</h1>
+    <p>London, November 1889. The whole city glows green, and the light is a living thing in a freezer.</p>
+  </div>
+  <ul class="eplist" id="eplist"></ul>
+  <div class="legend-h">Cast</div>
+  <div class="legend" id="legend"></div>
+</aside>
+<main id="main"></main>
+<div class="drawer" id="drawer" role="dialog" aria-label="Character"></div>
+
+<script>
+// ---------------- CAST ----------------
+const CAST = {
+  nathaniel:{name:"Nathaniel Harding",c:"#6ee7b7",role:"Lead · second son of House Harding, gauntlet engineer at the Works",bio:"Wants his father's respect and a seat in the work. The genius he's useful for was planted in him in 1873. He hunts his brother's killer while sheltering her, and carries Jamie's packet ticket unspoken all season."},
+  alice:{name:"Alice Bounds",c:"#fb923c",role:"Lead · Gin Lane girl, Vykra initiate (Ep 2)",bio:"Wants to stand where Miriam stood. Paid to get close to Nathaniel, then not paid. Learns her sister is dead from the thing that loves her like one, and has to let it choose."},
+  lostone:{name:"The Lost One",c:"#7dd3fc",role:"Lead · Morgana's offspring, wearing Miriam's body",bio:"Starved and half-mad when it broke free, it killed Jamie escaping and took Miriam as she drowned. Its cold kills by touch and makes her nose bleed. Miriam's memories come back one at a time, the heaviest last."},
+  miriam:{name:"Miriam Bounds",c:"#f87171",role:"Catalyst · Alice's older sister, Vykra runner, Jamie's lover",bio:"Bought three berths on the dawn packet, one of them for Alice. Dies on Blackwood Bridge in her red mittens. Her last thought is her sister."},
+  jamie:{name:"Jamie Harding",c:"#fde047",role:"Catalyst · eldest son and heir",bio:"Initiated into the secret on his twenty-fifth birthday. Frees the child in the ornament, and it kills him on its way out. Was going to run with Miriam."},
+  eldgard:{name:"Eldgard Harding",c:"#bef264",role:"Antagonist-father · Keeper of the core",bio:"Keeps the light, the secret, a Hargrave and the West. In 1873 he mesmerised his younger son. He is partly right about the dark, and he ends sealed in gallowglass, alive."},
+  josephine:{name:"Josephine Harding",c:"#e879f9",role:"Antagonist-mother · matriarch, ex-Vykra",bio:"Killed Miriam on the bridge to keep her son home, then hired Miriam's sister to watch the other one. She keeps her guilt within arm's reach on purpose."},
+  nixon:{name:"Nixon Hargrave",c:"#60a5fa",role:"Lead · youngest Lantern-Captain, Nathaniel's best friend",bio:"Raised below stairs, given the keys and the father Nathaniel wanted. Tamara's secret lover. His obedience hands Eldgard a hunt, and his hand on Ada's mouth costs him the aunt who raised him."},
+  ada:{name:"Ada Hargrave",c:"#d4a373",role:"Supporting · head housekeeper at Harding House",bio:"Polishes the lamps, feeds Nixon, mends his shirts. Her faith: our dead became the light. She dies on the servants' stair keeping the house's secret."},
+  marsh:{name:"Tobias Marsh",c:"#a3b18a",role:"Supporting · Newgate prisoner, held as a madman",bio:"Ada's brother and Nixon's uncle. As a boy he stood in the draw room on cleaning days. He dies holding the Hardings' wheel still with his own body."},
+  byron:{name:"Byron",c:"#e5e7eb",role:"Supporting · Harding butler, once a guard of the core",bio:"Believes loyalty means silence. Kept the 1873 night from Nathaniel for sixteen years, survives Gin Lane inside his ring's shell, and comes back down the old stair to talk the guard down."},
+  jennie:{name:"Jennie",c:"#f9a8d4",role:"Supporting · Grise's best knife",bio:"The warm one: buns, crumpets, the only chair. She watched Miriam go over the rail and did nothing. The Lost One saves her life, and she signs her name against Josephine."},
+  grise:{name:"Mother Grise",c:"#a78bfa",role:"Supporting · runs the Vykra from the Shadwell laundry",bio:"Sells to everyone. Lies to Alice, tests the returned Miriam, and sells the bridge, the address and the witness. Ends taking Josephine downriver, the one client who can pay for ever."},
+  tamara:{name:"Tamara Lambrick",c:"#22d3ee",role:"Major supporting · codebreaker, Hector's half-sister",bio:"Wants her dying father's chair. Breaks Alistair's cipher, marries Nathaniel for the East's coal and keeps her own name. She knows the light is alive, holds Nixon's worst act, and kills her brother in the Gin Lane crater."},
+  hector:{name:"Hector Lambrick",c:"#94a3b8",role:"Arch-nemesis · heir apparent to Lambrick coal",bio:"Wants the light dead and London on coal. He never learns what the light is. Locks the Gin Lane audit away and says nothing, and orders his sister killed when he feels the chair go."},
+  lordlambrick:{name:"Lord Lambrick",c:"#c9ada7",role:"Supporting · founder of the coal empire, dying",bio:"Every scene with him is a confrontation disguised as a conversation. He names his heir only over Hector's body: \"Don't make me regret the one who lived.\""},
+  ajax:{name:"Ajax Fink",c:"#f59e0b",role:"Supporting · Lambrick's enforcer",bio:"Carried Hector's coat for eleven years. Watched Tamara spell his dead men's names. \"Everyone has a price, sir. Sorry.\""},
+  duke:{name:"The Duke",c:"#fef3c7",role:"Supporting · Eldgard's oldest friend",bio:"Agrees to be wrong in public once, for Jamie. Broken at the hearing, he comes back with an ultimatum and then a warrant. Tragic, then terrifying."},
+  morgana:{name:"Morgana",c:"#39ff9f",role:"The light · the being in the pod",bio:"Crashed c. 1780, taught Alistair her ship's power system for his word, and was frozen and drained for over a century. Freed, she keeps Eldgard as he kept her."},
+  alistair:{name:"Alistair Harding",c:"#d6d3d1",role:"The founder · cold opens only",bio:"Found the wreck, made the deal, broke it. Froze Hargrave. Dropped the key in acid and had the ledger say she gave her life freely."},
+  engineer:{name:"The chief engineer",c:"#a1a1aa",role:"Supporting · the Works' chief engineer",bio:"Sees the yield every day: a number, where Eldgard sees a body. Sells the figures to Lambrick."},
+  ren:{name:"Ren",c:"#86efac",role:"Minor · underground healer",bio:"Patches up whoever comes to the table, and doesn't soften it: \"You'll learn to do it left-handed, or you'll learn to ask for help.\""},
+  garrow:{name:"Garrow",c:"#fb7185",role:"Minor · Grise's man",bio:"Sent to remove the bridge witness in the riot."},
+  nell:{name:"Nell",c:"#fecdd3",role:"Minor · Gin Lane laundress",bio:"Makes room at the washhouse for families coming in out of the cold."},
+};
+// Names in the plot text that turn into coloured links (longest first). Put ~ before a name to leave it plain.
+const NAMES = [
+ ["the chief engineer","engineer"],["the engineer","engineer"],["Mother Grise","grise"],["Lord Lambrick","lordlambrick"],["the Lost One","lostone"],["The Lost One","lostone"],
+ ["Mrs Hargrave","ada"],["the Duke","duke"],["The Duke","duke"],["Nathaniel","nathaniel"],["Josephine","josephine"],["Alistair","alistair"],["Eldgard","eldgard"],
+ ["Morgana","morgana"],["Miriam","miriam"],["Tamara","tamara"],["Hector","hector"],["Jennie","jennie"],["Garrow","garrow"],["Alice","alice"],["Jamie","jamie"],
+ ["Nixon","nixon"],["Byron","byron"],["Grise","grise"],["Marsh","marsh"],["Ajax","ajax"],["Nell","nell"],["Ada","ada"],["Ren","ren"],["Nat","nathaniel"]
+];
+
+// ---------------- THREADS ----------------
+const THREADS = {light:["The light","#39ff9f"],nn:["Nathaniel and Nixon","#60a5fa"],imp:["The two imprints","#6ee7b7"],sis:["The sisters","#fb923c"],killer:["The killer (Josephine)","#e879f9"],tam:["Tamara and the chair","#22d3ee"],harg:["The Hargraves","#d4a373"]};
+
+// ---------------- EPISODES ----------------
+const EPS = [
+{
+ title:"The Exhibition", days:49,
+ short:"The night the secret escapes. Nathaniel is humiliated at the Exhibition; Jamie frees the child his family has kept, and it ravages him on its way out; Miriam dies at the bridge, and something takes her body.",
+ change:"The secret gets out",
+ cold:"c. 1780. A furrow a quarter of a mile long runs through the Harding woods, still steaming, and ends at a hull the colour of a frozen pond. Alistair comes down it with a lantern while three Hargrave woodcutters hang back. The lantern finds a hand in the wreck, long-fingered and pale blue, and it moves. Alistair doesn't take it. Deeper in the hull something pulses like a heartbeat. He finds the signal and silences it under his boot heel, and the woods go quiet. Match cut to 1889: emerald streetlamps over Mayfair, and Gin Lane, where every third lamp is dark.",
+ plot:[
+`In his workshop, Nathaniel fires the armature of his gauntlet prototype and is thrown into the coal bin. The coil inside runs on a spiral he drew at three in the morning. It solves the heat bleed every engineer at the Works has fought for ten years, and he can't retrace how he got there. Byron fetches him for luncheon and picks soot out of his hair on the stairs.`,
+`At Harding House, Nathaniel sits in the empty chair at his father's right. Eldgard moves him: "That's Nixon's chair, Nat." Nixon has been sent east to see the failures for himself. Over the grouse, Josephine tells Nathaniel he is to marry Tamara Lambrick. Jamie raises his glass: "Congratulations, Nat. You've been sold." The chandelier dips for three seconds, and nobody mentions it.`,
+`In his study Eldgard pours Jamie a drink before the Exhibition speech. On the desk is the ornament, a palm-sized fist of pond-coloured glass caged in brass, humming. Jamie asks whether it knows where it is. A flashback to three nights earlier shows Jamie's twenty-fifth birthday. Eldgard leads him down to the vault under the Works, where Morgana floats in the pod, thin as a reed. "Do you feel the quiet? That means you're home." Her eyes open, and her voice arrives inside Jamie's head: *Where is my child?*`,
+`Across the river, Miriam leads a raid on a Narrows warehouse with Jennie on the rope. Alice is meant to be keeping watch and is in the rafters instead. The crates are Harding gallowglass under Lambrick seals, the Works crest chiselled off. Miriam drops a man with the one-handed throw Alice has never managed, and takes a Lambrick purse and a ledger: Hector's private audit, proving the Ring's housings under Gin Lane are fractured. At the Shadwell laundry she hands the ledger to Grise, keeps the purse, and warns her off Alice. After the sisters leave, Grise opens a letter sealed in plain black wax. Someone wants a son kept at home, and will pay to know where he is going tonight. Grise sends Jennie after Miriam.`,
+`It is Alice's birthday. Miriam tosses her an orange: "Happy birthday, Ali. Tomorrow you choose where." She won't say where she's going tonight. "Not tonight." At the Wapping packet office she buys three berths on the dawn boat to Southampton with the Lambrick gold, for herself, Jamie and Alice. Jennie watches from across the street and pays the cab driver for the address. In a coach near Blackwood Bridge, Miriam slips Jamie's ticket into his coat. He tells her the plan: there is a glass box on his father's desk with something alive in it, and he will break it, let it go, and meet her on the bridge at midnight. "I think it's a child."`,
+`At the Exhibition, Tamara is brought across to meet her future husband, and the two of them find they can be very polite for forty years. Nathaniel's gauntlet misfires in front of a visiting professor, and two hundred guests laugh. Tamara doesn't. Eldgard doesn't look at him. Josephine leaves before midnight, and Byron tells anyone who asks that the mistress went home with a headache. He suspects it's a lie, and says nothing. On the Works parapet Jamie finds his brother, turns the dead gauntlet in the light and gives it back: "Never lose the light within you." On the servants' stair at Harding House, Ada meets Jamie coming up with a spanner and watches him turn toward the study. In the Bounds room, Alice has her coat on to follow her sister. For the first time in her life she chooses to trust Miriam. She eats half the orange and leaves the other half on Miriam's pillow.`,
+`Jamie brings the spanner down on the ornament. Cold light pours out of it, starved and half-mad, and goes through him on its way out of the window. At the Works every chandelier sinks to an ember. Under the floor, Nathaniel alone hears a woman crying, and under that, faintly: *My child is out.* At Blackwood Bridge, Miriam waits in her red mittens. A carriage stops, and it isn't Jamie. Under the arch, Jennie holds her breath. There is a struggle in the dark and Miriam falls, and a figure backs away from the rail. In the river a streak of cold light reaches her too late to save her. *Go back for my sister.* The light goes into her, and her eyes open under the water.`
+ ],
+ tag:"Nathaniel comes home to a hall full of constables and a banister turned to ice. Byron: \"Sir. Don't go up.\" He goes up, and kneels by his brother, bleeding out.",
+ cast:["alistair","nathaniel","byron","eldgard","josephine","jamie","morgana","miriam","jennie","alice","grise","tamara","ada","lostone"],
+ threads:{light:"Jamie's initiation; the ornament breaks",nn:"Nixon's empty chair",imp:"The gauntlet he can't explain; the misfire",sis:"The Narrows; the orange; \"Not tonight\"",killer:"The fall; a figure; Jennie watches",tam:"The only one who doesn't laugh",harg:"Ada's lamps"}
+},
+{
+ title:"The Wake", days:43,
+ short:"Jamie's funeral. Grise lies to Alice, and Alice takes the oath her sister fought against, then finds \"~Miriam\" mute on the river steps and brings her home. Nathaniel pockets the shard and Jamie's ticket, and lies to Nixon.",
+ change:"With Miriam missing, Alice takes the oath; hours later she finds her. Nathaniel starts an investigation by lying to the friend in charge of it",
+ cold:"Five-year-old Nathaniel gets out of bed. Something slips into his room. He sees eyes as limitless as the sky. A shriek wakes him, in the carriage taking him to his brother's funeral.",
+ plot:[
+`The funeral carriage pushes through mourners holding up letters from the darkened east. A woman taps the glass: her brother's village lamps went out on Tuesday. The Guard clears the wheels before Nathaniel can get the window down. Across town, the Lost One drags herself out of the river below a quay. She is mute, and she reads a ferryman's lips a beat behind his words.`,
+`Alice has spent the days since the bridge searching the river. She comes home to find Mother Grise sitting on her bed. Grise knows Miriam is dead. She tells Alice that girls who quit the guild with a man don't come back for their sisters, and offers her the knot Miriam always kept from her: "She isn't here to object, love." At noon Alice swears the oath with her hand flat on Grise's ledger. Jennie, who knows exactly where Miriam went, watches from the tubs and says nothing.`,
+`In the vestry, Eldgard asks the Duke to tell the Lords that the eastern failures are a fault in the lines. "You're asking me to be wrong in public, so you don't have to be." "Will you?" "For Jamie. Not for the light." At the graveside the Lanterns turn their crystal collars over the coffin. When the chairs are folded, Nixon, home from the east, holds the umbrella Nathaniel once mended over him, and folds him into a hug.`,
+`In a covered passage local boys corner a soaking stranger. One of them ends up on the flags, winded, thrown one-handed. She stands exactly as Miriam stood after a throw, studies her hands, and runs. At the wake, Ajax brings Hector the broken tally from the Narrows. The Duke takes Hector aside: how many days should his sister's house east of the line lay in? Hector sends the sale to another merchant and reads the hour of the question. The Duke expects the light to fail. Tamara takes the tally from Ajax's hand and writes the time on the back. Eldgard sees her do it. "Your father has a clever daughter. Does he know?" "He knows my price." "That isn't the same thing." Hector sends Ajax to find out what was taken.`,
+`The children who saw the passage point Alice to the girl, and the winded boy swears she threw him one-handed. Alice knows whose move that is. She finds her sister behind a shutter and scolds her for disappearing. The familiar face recoils, until Alice sits down on the wet flags and waits, and the girl takes her sleeve. Over tea, Nathaniel and Nixon remember Jamie's receiving-line squeeze, and Ada puts another slice on Nixon's plate: "You're thin, love." Nixon tells Eldgard the letters outside are true. In a service yard, Tamara closes her hands over Nixon's shaking ones around a cup. At home, Alice finds the girl's skin still cold an hour after she is dry, and blames the river. Ren, an underground healer, tells Alice the girl's memory may come back in familiar company. The girl shifts along the bench to stay beside Alice.`,
+`Josephine unpins Jamie's mourning ribbon and leans her forehead on Eldgard's shoulder. Eldgard questions Nathaniel, and asks again where Jamie went, and Nathaniel walks out. Alone in the study he follows Jamie's last steps. By the skirting he finds a shard the sweep missed. In Jamie's coat, still hanging on the door, he finds a packet ticket for the dawn boat, three berths: *J. Harding. M. Bounds. A. Bounds.* Jamie was leaving, and Nathaniel never knew. He pockets both. From the study he watches his father give Nixon the house keys and the family's inquiry. When Nixon asks whether anything in the study was disturbed, Nathaniel says no, and Nixon writes it down.`,
+`That evening Josephine burns the gloves she wore on the bridge. The Vykra knot curls to ash in her grate as, across town, Grise pulls the same knot tight in Alice's new pair. Josephine comes to Grise wanting someone close enough to Nathaniel to tell her where he goes. "I've a girl. New. Hungry. Her sister ran off and left her. Bounds." Josephine goes still. Then she counts out the coins before Grise has finished selling her the idea, knowingly hiring the sister of the girl she killed. Grise sends Jennie with the gloves.`
+ ],
+ tag:"Dusk. Alice opens the door to Jennie, blue dyehouse pigment under her thumbnail. Over Alice's shoulder Jennie sees the face she last saw going over the rail. Alice reaches for the gloves. Jennie doesn't let go.",
+ cast:["nathaniel","lostone","alice","grise","jennie","eldgard","duke","nixon","ajax","hector","tamara","ada","ren","josephine"],
+ threads:{light:"Frozen villages in the east",nn:"Nixon comes home and gets the keys; the first lie",imp:"The nightmare cold open",sis:"Alice gets ~Miriam back",killer:"Josephine burns her gloves; Jennie at the door",tam:"Eldgard sees her",harg:"Ada and Nixon: \"love\""}
+},
+{
+ title:"The Frost Killer", days:41,
+ short:"The girl's cold breaks out at the market and London names a Frost Killer. Nathaniel opens his door to the sisters, and sends Nixon's search to the wrong street.",
+ change:"Nathaniel takes a side",
+ cold:"The Essex marsh, one of Nixon's nine nights in the east. Sleet off the estuary. A Guard beacon gutters and dies, and a young Guardsman's hands freeze to the iron housing. When he pulls, the skin stays. Nixon tears off his scarf and binds the boy's hands. On the horizon, where three villages should be glowing, there is nothing at all.",
+ plot:[
+`At dawn, Jennie brings buns to the Bounds room and burns her thumb on the kettle. Then she sees the girl asleep in Miriam's shift and Miriam's red mittens, and her face goes. She makes Alice promise to tell no one in Shadwell, not Grise above all, and leaves without saying why. Alice puts it together: Grise swore Miriam ran off, and Miriam is in Alice's bed. At the laundry, playing the grieving initiate, Alice takes her first envelope. The name on it is Nathaniel Harding. "Any word of my sister?" "Still gone, love."`,
+`In a rented room above a cooper's yard, Tamara has her arms round Nixon's neck before the latch clicks. He wants to walk her home on Sunday where people can see. The engagement letter is in her glove, and her fingers stay on it. Instead of telling him, she gives him his greatcoat, relined in grey wool. "I can sew. Nobody's ever asked me to." She buttons it on him. "Give me a little time."`,
+`At Leadenhall, Alice is two stalls behind Nathaniel when the girl, having slipped Ren, tugs her sleeve: "Food." Four of Lambrick's men close in with clubs. The girl stands up from behind the fruit stall, and the cold comes out of her all at once. Ice spears three men nine feet up against the iron pillars. A woman buying holly and a boy with a basket die at the edge. The girl's nose bleeds. Nixon throws open the crushed gates and his Lanterns light the aisles from the galleries. Across the glass roof he and Ajax find each other's eyes. Alice pays the lamp boy a penny to lower the paper stars, and the sisters walk out beneath them to the only door she knows: Nathaniel's.`,
+`Nathaniel was at Leadenhall and saw the frost go up. He opens his door to a girl with a frozen fist and blood on her lip, and to Alice with a knife out. The air in the doorway goes the way the banister went the night Jamie died. "Call the Guard, then." He asks their name. "Bounds. My sister, ~Miriam." His hand goes to the ticket in his breast pocket and stays there. "My father named the frost in my brother's room before anyone asked him. If the Guard takes her, he gets her first." He steps back from the door. "I want her first." His prototype cold-sink takes the cold out of her hand one finger at a time.`,
+`Later, Alice mocks his crooked waistcoat ("is that the fashion in Mayfair?"), and he drops the dustpan an inch from his toes. She taps eight silent beats on her knee to steady her hand. Behind the curtain, without looking, the girl's fingers twitch the same rhythm. The only chair that doesn't squeak is missing a leg, and Alice ends up in her sister's lap. "It takes two to sit in this house." It's their first joke since the river.`,
+`At Guard headquarters, Eldgard is already writing the public statement on the family's paper: *The Frost Killer*, with a reward. "Londoners need one name for what they're afraid of, Captain, or they'll find their own. Sign it as the officer in charge." Nixon signs his name under something he doesn't know is true. In Shadwell a laundry girl tells the tubs she saw Miriam Bounds at the market, alive and killing men with ice. Grise sets her iron down very gently. Alice has been playing her.`,
+`At the Guard post, Nathaniel nudges the Harding keys on Nixon's desk and needles him about doing what he's told. "I do what I'm told because if I don't, I sleep in the mews. You get to be an angry philosopher because your name's carved on the front gate." Then Nixon asks where he'd look. Nathaniel reads the map like an engineer, and drives his dividers into Gin Lane: "If she moves with the damp, she'll follow the drains." Twenty men go to Gin Lane, and Clerkenwell stays open. "I don't know what I'd do without you tonight." "Neither do I." With a cold jolt Nathaniel realises he enjoyed it. His father's skill is already in his hands.`,
+`At first light Hector stands in Gin Lane with Ajax and a strongbox and pays every family the ice touched. The Hardings send no one. Tamara holds the ledger and writes every name, and asks the widows of Ajax's two dead men how to spell them. "Grief, my dear. It's the cheapest thing I'll ever buy." At Lambrick House, Lord Lambrick asks Tamara to read him the names. She says them from memory. "You paid them," he tells Hector. "She remembered them. Which do you think they'll remember?"`
+ ],
+ tag:"Dawn in the workshop. The Lost One crosses the floor without a sound and studies Nathaniel's face. \"I know you.\"",
+ cast:["nixon","jennie","alice","lostone","grise","tamara","ren","ajax","nathaniel","eldgard","hector","lordlambrick"],
+ threads:{light:null,nn:"Lies both ways: the wrong street",imp:"\"I know you\"",sis:"The first kill; hiding",killer:"Jennie withholds the bridge account",tam:"The relined coat; she remembers the names",harg:null}
+},
+{
+ title:"The Hearing", days:34,
+ short:"Lambrick takes the light's failure to Parliament and breaks the Duke in public. Grise tests \"~Miriam\". Eldgard decides that when the mother dies, they use the child.",
+ change:"The light's failure goes public",
+ cold:"c. 1780. A cellar under the old Harding house, lit by one lantern. Morgana sits chained to a beam, so thin her bones show blue, drawing a coil on the frosted wall with one fingertip while Alistair copies every line into a book. She stops. \"And then you let us go. Me and my child.\" He closes the book on his pencil. \"You have my word.\" She goes back to drawing.",
+ plot:[
+`At the Lambrick breakfast table, Tamara pulls the engineer's smuggled yield sheets across the toast rack and breaks the Harding cipher in three lines. Output is down by a third and the core is running hot. Her father holds out his hand for the sheets and passes them down the table. "Your sister found them. You'll say them."`,
+`Nathaniel has worked all night on the cold-sink coil and is holding it while it blisters his forearms. Alice empties the water jug over him. "That was a calibrated solution!" "That was your skin frying like bacon. Sit down before I have to drag twelve stone of Mayfair deadweight into the alley." "I'm eleven stone." Later he lays the shard on a Works drawing of the ornament's housing, and it fits like a key. The edge was turned by a tool. Jamie opened it himself, and the Guard ruled that out on the strength of Nathaniel's own lie. Bent over the lens, their fingers meet. Her hand rises toward his collar. Then the girl cries out in her sleep and frost crackles across the window, and they come apart. "Blow out the lamp, Nat." Alone, he says it aloud: "He let it out. Why?" In the morning he shows the girl the exterior drawing. Her name is on his brother's ticket. Did Jamie ever show her this? "Time," she says. He leaves the drawing with her.`,
+`The Frost Killer is Nixon's case, and the frost at the market was green-white, like gallowglass. The Newgate register gives him one name in fifteen years: Tobias Marsh, committed for raving about frost under Tyburn. The prison train climbs the great chalk hill, and relief guards drop to the valley on heavy patrol wings. Through the bars Marsh pinches Nixon's chin and turns his face to the light. "Hargrave." In the scullery, Ada asks only whether he has his spectacles, and wraps a pair for Nixon to deliver by hand. Is he coming on Sunday? "You can cut it yourself this time."`,
+`Jennie brings Alice a caraway loaf and Grise's ultimatum: bring your sister in to report by noon, or Ajax gets your address. "I'm a good messenger. It's a terrible message." Alice sets her own terms: daylight, the laundry floor full of women, and she doesn't leave her sister's side. At noon Grise gets fragments and nonsense in ~Miriam's voice. Out of pride Alice drops one boast too many: "I lace the mistress's sleeves myself." Then Grise's hand turns on her knee, a Vykra sign the real Miriam would answer without thinking. The girl watches it with polite interest, and Miriam's scar is missing from her collarbone. It isn't Miriam, and it is worth more than anything Grise has ever sold. "Go home, girls. Jennie, walk them out." Then, for Jennie alone: "And follow them."`,
+`In a Shadwell alley four dockers step out of the fog holding the Frost Killer bulletin. Alice puts all four on the cobbles before the streetlamp has finished flickering. At the corner, Jennie has seen what Alice is, and whom she's protecting. Grise wraps a note round Hector's stolen audit, a sighting of the Frost Killer and the name of the girl who walked her out, and sells both to Lambrick House. Hector reads the audit once, locks it in his desk, and pays. At dusk Jennie tells Grise she lost them in the fog. It's the first lie she has ever told her.`,
+`At Westminster, Hector lays out the smuggled figures, and on cue the chamber lamps dim. The Duke rises for the Hardings: a fault in the lines, temporary, being mended. In the gallery Tamara slips her brother a card. "Your Grace, how many days did you tell your sister to lay in?" The Duke looks up at Eldgard, who won't meet his eyes, and he can't say a flat lie under oath. He sits down. The chamber applauds Hector, and Tamara keeps her hands in her lap. In the robing room the Duke tells Eldgard never to ask again: "Ask me when the lamps in my sister's street go out."`,
+`At Harding House, Alice reports on Nathaniel's day and leaves out the shard. She fastens the pearl buttons at Josephine's wrist. One has left a blue mark, and Alice says cold water will take it out. Jennie's stair over the old dyehouse leaks the same blue into their hems. Josephine rinses the cuff and holds her wrist out again, perfectly still, letting her victim's sister touch her. Her eyes stop moving for a moment. She has just banked the address.`
+ ],
+ tag:"Eldgard's study, night. He has the engineer's figures open; the engineer sees a yield, Eldgard reads a body. \"At this yield the mother won't see the winter out.\" He closes the sheet. \"When the mother dies, we use the child.\"",
+ cast:["morgana","alistair","tamara","lordlambrick","hector","nathaniel","alice","lostone","nixon","marsh","ada","jennie","grise","duke","eldgard","josephine"],
+ threads:{light:"The failure goes public; \"use the child\"",nn:"Nixon goes to Newgate on the Frost Killer case",imp:null,sis:"Closeness",killer:"Grise's hand-sign test; Jennie's first lie; the cuff",tam:"Her move, her brother's applause",harg:"Marsh: \"Hargrave\"; the spectacles"}
+},
+{
+ title:"The Second Statement", days:31,
+ short:"At the family dinner, Nathaniel admits to Nixon that he helped the woman at the market, and refuses to give her up. Nixon hands Eldgard the journal.",
+ change:"Nixon discovers Nathaniel has hidden the suspected Frost Killer",
+ cold:null,
+ plot:[
+`Steam parts in the Shadwell laundry. Ajax stands inside the door with Hector's money already on the ironing board. Grise tells him exactly what she has: the Frost Killer was here yesterday with her sister, and Jennie walked them out and lost them in the fog. In front of every woman at the tubs, she gives Jennie the rest of the day off. Outside, Ajax offers Jennie a choice: take him to the woman, or sign an account of where she saw her for the Guard.`,
+`At the Works, an apprentice reaches for an isolation lever too soon. The foreman wrenches his wrist back and points at the hairline split in the housing: "On a press it costs a finger. Below Gin Lane a whole block shares one housing." The chief engineer has two figures, the hearing's and the real one. He idles the presses and signs for the lost shift himself. At Newgate, Nixon delivers Ada's spectacles. Marsh squints at his belt: "Still wearing their keys, boy?" and asks to keep the page with the district figures. The gaoler records the gift under Nixon's name. At Harding House, Byron chips his ring on a tray, and Eldgard turns the old green stone back toward his palm, the way it was issued to a guard of the core.`,
+`In the workshop, the Lost One hides a frost-rimmed finger behind her sleeve and asks for an evening to herself. At the Guard office, Jennie takes Ajax's second offer and turns it on him. She dictates a true statement under her own name: *I saw Miriam Bounds.* Did she see her kill anyone? No. Her signature keeps Ajax away from the sisters tonight, and a copy goes to the Lantern-Captain at Harding House.`,
+`Before the guests sit down, Josephine receives Alice in her dressing room. Alice came up the servants' stair and will go down it, and nobody at the table will know she was in the house. Her job tonight is to wait in the mews and see where Nathaniel goes after dinner. "Have you family, Miss Bounds?" Alice gives her Grise's lie, a sister who ran off and left her, and Josephine sits and hears her own crime told back to her as an abandonment. Downstairs, Tamara strikes a bargain with Hector: she will make the announcement herself, after the toast, and in return she wants a chair at tomorrow's Works meeting.`,
+`Tamara stands before the steward can call for quiet and announces the engagement, looking straight at Nixon. Nixon squeezes Nathaniel's shoulder, and Nathaniel covers his hand with his own, Jamie's old signal: stay. "Did you speak to him?" "Yes." Hector draws a chair up beside his for her. "Congratulations, Tamara." Eldgard raises his glass to her alone. Nathaniel sees his father look at her the way he has never looked at him. Among the orange trees in the conservatory: "I'm going to be very good at it, Nix." "I know that too." Then her gift: "Your journal. The one you write in for him. Keep that one thing yours."`,
+`Alone at the bench, the Lost One turns the exterior drawing over and draws, from memory, the curve that faced her from inside the ornament. She folds it small enough to keep. In the dining room, the engineer brings Eldgard the idle-shift sheet. Eldgard signs, and asks for two estimates by tomorrow: the hours bought by stopping the Works, and the hours bought by cutting a residential district. When the room is empty, he draws one calm circle around Gin Lane. At table, Hector asks whether anything in Jamie's study was disturbed. Nixon repeats Nathaniel's answer, nothing, and Nathaniel lets it stand.`,
+`Nathaniel slips out to the mews for air and finds Alice in the cold by the carriage lamps. He thinks she has come for him. She lets him think it, and it is half true. He tells her how wretched the announcement was, and she has to ask what was announced. When did he first hear? He gives her the day, the lunch before the Exhibition. He has talked about that lunch before. She turns his collar up against the cold, then stops herself and lets go. In Shadwell, Jennie repeats her statement to Grise in front of the women who watched her being sold. Grise can't punish her without showing them how little her protection is worth. The women make room for Jennie at the tubs.`,
+`Nathaniel brings Nixon the shard, and Jamie's ticket stays in his other pocket. Nixon already has Jennie's statement and a blank parish check on the Bounds room. Was the woman she named the woman Nathaniel helped at the market? Nathaniel owns his part, and refuses to say where she is. Nixon opens his journal to a clean page and asks the question he asked with his pen down the first time: "Was Jamie alive when you reached him?" Nathaniel goes back out to the mews and tells Alice he is sleeping at Harding House tonight so as not to lead anyone to her. She walks back to the workshop alone. On his way to Eldgard's study, Nixon stops outside Nathaniel's door and raises a hand to knock. Then he feels Tamara's grey wool against his chest, remembers the toast, and walks past.`
+ ],
+ tag:"In the study where Jamie died, Eldgard reads the second statement. His son has been hiding the woman London blames for Jamie's death. Jamie died with his brother beside him, and Eldgard never asked. For the first time we see him break. Then the quiet of the house settles over him, and he closes the journal. \"Find her.\"",
+ cast:["ajax","grise","jennie","engineer","nixon","marsh","byron","eldgard","lostone","josephine","alice","tamara","hector","nathaniel"],
+ threads:{light:"The isolation fault; the circle round Gin Lane",nn:"First break: Nathaniel hid the suspected Frost Killer; the journal",imp:null,sis:"The inside of the ornament, drawn from memory",killer:"\"Have you family, Miss Bounds?\"",tam:"The toast; the conservatory",harg:"Marsh: \"Still wearing their keys, boy?\""}
+},
+{
+ title:"The Remembering", days:22,
+ short:"Nathaniel remembers 1873 and learns from Byron that the light is a woman in a pod. Alice confesses the contract. Eldgard cuts the East, and Gin Lane explodes.",
+ change:"Nathaniel learns what his father did to him",
+ cold:null,
+ plot:[
+`At the Works meeting the morning after the toast, Tamara finds the engineer's pencilled note beside Gin Lane: *fractured district housing*. "Drain that branch before you cut it, or it goes." "Next estimate," says Eldgard. In the same hour the Duke arrives unannounced. The Lords are drafting a requisition: if the light fails in the frost, the Royal Engineers go into the vaults with picks. "You asked me to be wrong in public. I won't be wrong twice." In the corridor Eldgard stops Tamara. "You were right about the branch." "Then why—" "Because being right about one street is easy." He gives her Alistair's book, in a cipher no Harding has read in a hundred years. The mother is failing faster than the yield admits, the child is loose, and he needs the old instructions. "Can you?" She takes it.`,
+`At breakfast Eldgard is warmer with Nathaniel than he has ever been. When Nathaniel goes out, Nixon goes out too, twenty yards behind. In the workshop, Jennie arrives in a laundry coat three sizes too big with squashed crumpets and Sister Martha's thimble, and toasts the crumpets on the cold-sink. The girl raps Alice's knuckles with the thimble, very gently, and three young women laugh until it hurts. Alice goes downstairs. Jennie kneels at Miriam's boots: "I was there. Under the arch. I held my breath so she wouldn't hear me, and I let you go under." The Lost One answers in Miriam's voice: "I have her memories of your laugh, Jennie. But she is not behind these eyes. I am wearing her bones. Miriam Bounds drowned in the black river. She is really, truly gone." Jennie is at the stove before Alice's foot is on the stair. When she has gone, the girl gives Alice both drawings: "Bring him back. When it's safe."`,
+`In the laundry's back room, Grise tells Josephine what her test found: the girl living with Alice isn't Miriam. Josephine works out the timing herself. The night the ornament broke was the night of the bridge. "You were the one holding the knife. And you hired her sister." There is a witness to the bridge. Josephine puts a purse on the ironing board. Past midnight she finds Ada at the scullery table mending Nixon's shirts, two women in the house with no Harding blood. "Do you ever hate this house, Ada?" "A house doesn't ask to be built, ma'am. It only asks to be swept." Josephine looks at the collar turned so the wear won't show. "No. Nor me."`,
+`Alice breaks into Grise's ledger room the Vykra way, looking for the bridge night, and can't read Grise's marks. The lamp comes up, and a heartbeat later Grise has a knife under her chin. Grise chooses cruelty: "Want to know what your sister paid to get in? Your stepfather. She was sixteen. The river." Alice lowers the knife and goes out the way she came.`,
+`Nathaniel crosses the Harding roofs the way he and Jamie did as boys. At the chimneys he checks the street, finds it empty, and goes left. Two roofs on, Nixon is already sitting on a parapet in the snow. He didn't follow. He knew. "You always went left at the chimneys."`,
+`In the workshop, the two drawings meet edge to edge. Nathaniel asks to put the gauntlet to the Lost One's wrist, and her cold answers the coil with a shriek like the ornament breaking. 1873 comes back. Eyes as limitless as the sky. The shape of a coil and the way a lock thinks, poured into a five-year-old. A machine holding a signal down like a hand over a mouth. His father in the doorway, swinging a lantern: *A dream. You had a dream.* He wakes in Alice's lap with blood in his mouth. His genius was never his.`,
+`By one candle he asks her to come north with him, her and Miriam: "I just want a room where you aren't holding a knife." She can't take the gentleness. She puts Grise's envelope on the bench, his name on the front. "Your mother paid for this." His hand goes to the ticket in his own pocket, and he doesn't take it out. "Paid. All of it?" "At first. Never after." The cruel thing comes out of him: "Did she pay you to let me kiss you?" "Nobody's ever paid me enough for that." Neither of them leaves, and that night they stop circling. Outside in the snow, Nixon looks up at the lit window for a long time, and then he decides.`,
+`At dawn Byron is laying the breakfast silver when Nathaniel asks him what is under the Works. "A woman. In a pod. That's the light, Master Nat." Byron sat by his bed in 1873 and let him believe he had dreamed it. He also poured the brandy his father drank before taking the lantern in. "Your father didn't make you clever. You were always enough." That night, in the Harding library, the first line of Alistair's cipher breaks under Tamara's lamp, and Ada sees which book is open. At Lambrick House, their father stops Hector mid-page: "Your sister had a chair at the Works this morning." "I put her in it." "Did you." A runner brings word that the East is to be cut. Hector's eyes go to the drawer with the Gin Lane audit, and he finishes the page.`,
+`The engineer asks for twelve minutes to blow the steam whistle down Gin Lane so the washhouse can clear. Eldgard checks his watch. "Twelve minutes puts the Royal Engineers in my cellar by Tuesday. Cut the branch." Tamara sends a runner. At the washhouse, Byron is helping a laundress named Nell make room for families coming in out of the cold, and an old man has given him his rent tin to mind.`
+ ],
+ tag:"The lamps die. Green light comes up through the soles of Nell's shoes, and the street lifts. In the sudden quiet a rent tin rolls across the tiles and stops against a tight green shell that has crystallised around Byron. His eyes are open inside it. Tamara's runner has nowhere left to deliver the warning.",
+ cast:["tamara","eldgard","engineer","duke","nathaniel","nixon","jennie","alice","lostone","josephine","grise","ada","byron","hector","lordlambrick","nell"],
+ threads:{light:"Byron: a woman in a pod; the East cut; Gin Lane",nn:"The tail; \"You always went left at the chimneys\"",imp:"Reveal #1: the full 1873 night",sis:"Grise: the stepfather; Jennie told \"really, truly gone\"",killer:"Josephine pays to remove the witness; Alice confesses the contract",tam:"Right about the branch, too late; Eldgard gives her the book",harg:"Ada mends Nixon's shirts: \"A house doesn't ask to be built\""}
+},
+{
+ title:"The Girl Who Isn't", days:11,
+ short:"The East freezes. The Lost One tells Alice that Miriam is dead, and confesses Jamie's death to them both. Alice saves her from Nathaniel, then sends her away.",
+ change:"Alice learns Miriam died; she and Nathaniel learn together what the Lost One did to Jamie",
+ cold:"c. 1878, the Reach. Under an iron cot, nine-year-old Alice and thirteen-year-old Miriam lie flat in the dust. Boots cross the floor and a belt buckle clinks against the boards inches from Alice's face. Miriam puts her hand over her sister's mouth and counts the fence posts from memory into her ear. \"Eight posts, Ali. At eight he's done.\" Neither of them moves. The boots stop at the bed.",
+ plot:[
+`The morning after Gin Lane, Lanterns land on the roofs opposite the workshop. Nixon followed Nathaniel there. Nathaniel gets the sisters out through the back into an East End with no lamps anywhere. On the roofs a Lantern drops between Alice and the ladder, and Miriam's one-handed throw works for her at last. He goes off the edge into a coal heap, alive, and one startled laugh escapes her. In a yard below, a Guard flash-net comes down over the Lost One and lights up. Nathaniel throws himself under it to tear it off her. Her cold bursts to save him and takes his right hand, and two fingers break like icicles. From the roof, Nixon sees the Frost Killer freeze his best friend's hand. The crowd pours in, and when it has passed she is gone.`,
+`At Ren's table what is left of the hand is bound. "You'll learn to do it left-handed, or you'll learn to ask for help." In Gin Lane, the shell around Byron flakes away. He finds Nell by her bare feet and the old man's tin against his knee, and spends the morning finding people who can name the dead. When the Harding notice goes up blaming the Frost Killer, he gives the survivors his own name as a witness: the green came up through the floor before the girl arrived. Gin Lane won't have it blamed on their street. When the mob comes looking, they send it on to the canal basin, and the Lanterns go with it.`,
+`At the frozen canal basin, the massacre repeats on a smaller scale. In the crush, Grise's man Garrow pins Jennie against the railings with a knife. The crowd has carried the Lost One clear. She looks back, stops, and comes back. Two fingers on Garrow's throat, and he goes stiff and white and falls. She holds out her hand through a fold of her coat. Jennie watched Miriam go over the rail, and now she has to take that same hand to be pulled free. She can't look at her. That night Grise crosses Garrow's name out of her ledger. For the first time, her women watch to see what she'll do, and she does nothing.`,
+`The Lost One walks home through the dark on Miriam's feet. Twice they correct a wrong turning. The Bounds stair is in the row of Gin Lane that is still standing, and it faces the crater. She has no key, because Miriam's is at the bottom of the river. She sits on the top step with her back to the door, pulls on the red mittens though she isn't cold, and puts her bleeding face on her knees. An hour later Alice finds her, climbs past, unlocks the door, and leaves it open.`,
+`Alice tells her what Grise said about their stepfather, and the Lost One confirms it from Miriam's memory. Then she tells the rest. Miriam died at the bridge, and the one in front of Alice entered her body and carries her memories. "You're not her." "Why do I love you so much?" Nathaniel is in the doorway with his hand bound, and she asks him to stay, because what she remembers of Jamie belongs to him too. She tells them how Jamie opened the ornament for her, how hungry she was, and what she did to the boy who let her out. Nathaniel waits for the part where somebody tried to help his brother, and it doesn't come. Was Jamie still calling for him? She can't say. He reaches left-handed for the device. She tells him where the Hardings will put her if he gives her up: in her mother's pod. He saw the way in as a boy. "Alice. Hold her still."`,
+`Alice opens the door instead. "This room's on their list. Jennie's isn't. Go to Jennie. Tell her I sent you." The girl picks up Alice's coat as well as her own. Alice lets her hold it for a second, then hangs it back on the peg. "I need you to go." To follow, Nathaniel would have to pull Alice out of the doorway, and he lowers his hand. "You could see what it was doing to her. Could you see what it was doing to me?" "Yes." "And you opened the door." "I did." She offers to stay a while. "I'd rather you went."`,
+`With the East freezing, Tamara brings Eldgard her family's coal and her own terms: coal to the East tonight, and the wedding on Saturday. At Lambrick House, their father makes Hector hand her the delivery orders himself. Under them, for a second, she sees an audit with the words *Gin Lane*. "Hector will have it. He's the one they'll follow. You'll be the one who keeps him alive." In the yard Hector watches the first cart leave: "Father always says we take the room we're given." "You take the room you're given, Hector. I'm measuring the foundations." He laughs half a beat too late, and on the lead cart Ajax registers the drop in temperature. In the rented room, Nixon is wearing her relined coat. He takes it off and lays it on the bed between them. "You chose this." "I chose the East getting coal tonight. The rest came with it." "The rest is me." She picks the coat up and holds it out, and he takes it, because it's freezing.`,
+`Jennie opens her door over the dyehouse expecting Alice. The girl stands there alone: "She said you'd let me in." There is only one chair. Jennie gives it to her and sits on the floor against the door. At Harding House, Nathaniel hears Tamara's terms. "Tell Tamara I'll be there. Has the first cart gone?"`
+ ],
+ tag:"Before dawn Jennie's messenger comes: the girl is bleeding from the nose and it won't stop. Alice asks whether the girl wanted her sent for. He doesn't know. She goes anyway.",
+ cast:["alice","miriam","nathaniel","lostone","nixon","ren","byron","nell","jennie","garrow","grise","tamara","eldgard","lordlambrick","hector","ajax"],
+ threads:{light:"Gin Lane's dead; Byron survives and bears witness",nn:"Nathaniel hears the confession with Alice",imp:"The pod: the way in is buried in his memory",sis:"Identity and Jamie confessed; Alice intervenes, then separates",killer:"Jennie saved from Grise's man",tam:"Writes her marriage; takes the coal; sees the audit",harg:null}
+},
+{
+ title:"The Wedding", days:6,
+ short:"Alice returns to the Lost One. Nixon arrests her for Jamie's death. At the wedding breakfast, Alice brings word that Eldgard has ordered her sent to the Works.",
+ change:"The child is taken",
+ cold:"Hargrave freezes in one night. At dawn, among the white houses, Alistair Harding wraps a surviving child in his coat.",
+ plot:[
+`06:30. Alice reaches Jennie's room above the old dyehouse. The bleeding has eased, and the Lost One sits in the only chair. Does it take two to sit here as well? The girl makes room. "Nine is the one where we get up," Alice says, and for a while neither of them does. While the girl washes, Jennie tells Alice everything. She was on the bridge. Grise sold the meeting place. She saw Josephine Harding put Miriam over the rail. "Miriam was the best of us." Josephine expects Alice to dress her for the wedding. Alice takes her own knife up to Harding House.`,
+`At Harding House, Nathaniel finds Nixon laying out his dress uniform and tells him what the girl admitted about Jamie. He makes Nixon swear she goes under Crown seal at Newgate before Eldgard sees the record. "Newgate is Crown law, Nat. Even your father can't reach into it." Nixon still needs an address.`,
+`08:00. As Alice comes in, Josephine notices the blue on her hem: "Still coming through the stair at Jennie's?" Alice catches the glance half a second too late. She sent the girl to Jennie's because it was the one address nobody had, and she gave it away herself, over a cuff. Josephine sends her for the wedding flowers. By the time she is back, a maid is on her way to Nixon with the dyehouse address on Josephine's visiting card. At the second pearl button Alice stops. This is the hand Jennie saw on the bridge. Below the window, Tamara helps Nathaniel into his coat and knocks his hat crooked, and they laugh. "You love him, don't you?" Alice lets go of the wrist. "Did Miriam see you coming?"`,
+`08:45. Nixon comes east by Guard cab, names Jamie Harding, and arrests the Lost One at the dyehouse. "Tell Alice where I'm going." Jennie rides the van's rear step west, the Vykra way. At the window, Josephine turns the knife: "I paid for the hours you had with him, Alice. He knows that now." "He knows because I told him." Alice's hand closes round her knife. Jennie arrives breathless: Nixon took her, and he said Newgate. Alice leaves the knife in her pocket, still without her answer.`,
+`09:30. At the station by the Harding chapel, Nixon writes *Newgate* in the custody book and goes to the church with an ink mark on his cuff and the ring in his pocket. Through the inquiries window the girl sees Alice, and across the glass they both smile. In the vestry, Tamara gives Nixon pages cut from Alistair's book. They tell him how Hargrave froze, what the Hardings keep under the Works, and what happened to the survivors who spoke. Outside the bridal room she does up Hector's left cuff, and he shares the heel of a loaf with her. Eldgard wants Hector's name on a coal notice for the church doors. Tamara adds the depot and where to queue with a pram. "Tighter hand than your father, Hector." When the door closes, Hector's smile is gone.`,
+`10:15. At the church door Nathaniel admits he thought she was pleased at the toast. "I was. I'd got my chair at the Works." "I'd have liked being asked." "So would I." She asks him for one vow, honesty. Nixon takes a beat to let go of the ring. She signs the register as Tamara Lambrick, and the priest's pen hovers. "The coal's in my name. It stays there."`,
+`11:30. Eldgard's transfer order reaches the station: the Works. Alice runs back to the breakfast, and Hector lowers his glass to let her through. Nixon writes a counterorder on his place card. "Whose order am I carrying, sir?" "Mine." The man looks at Eldgard behind his captain and doesn't move. Nathaniel remembers the pod. Beside him, Tamara's fingers press the cipher sheet against her ribs, and she almost tells him about the pod and what opening it will call. Eldgard's eyes drop to her ink-stained thumb, and she swallows it and keeps her bride's smile. At noon the carriage passes through the Works gate as Nathaniel and Alice reach the yard.`,
+`In the empty chapel, Tamara asks Nixon to stay. He puts the empty ring box in her hand. "I've been kept my whole life." He lays the Hargrave pages on Ada's linen table. "Forgive them? Love, I forgave them before you were born." In the empty yard he unfolds the pages on the gatepost: Marsh's old duty, beside the freight entrance. He will take the first upland prison train for Marsh at first light. Nathaniel doesn't go home. He spends his wedding night on a bench at the Tyburn terminus with the dead gauntlet in his lap. Alice sits in the one chair in Jennie's empty room.`
+ ],
+ tag:"Under the Works, the escort brings the Lost One down to the pod. From the other side of the glass her mother says, \"My child.\" The girl lays her palm against it. Beside her an attendant unfolds a second set of restraints.",
+ cast:["alistair","alice","lostone","jennie","nathaniel","nixon","josephine","tamara","hector","eldgard","lordlambrick","ada","morgana"],
+ threads:{light:"The Lost One taken to the pod",nn:"Nathaniel confirms the confession; Nixon's counterorder",imp:null,sis:"Alice returns by choice: \"Nine is the one where we get up\"",killer:"Jennie names Josephine; the blue hem; the arrest",tam:"The pages; the vow; her silence at breakfast; her name",harg:"The Hargrave pages: \"I forgave them\""}
+},
+{
+ title:"The Break-out", days:1,
+ short:"Nixon kills Ada to protect the break-out, frees Marsh from Newgate and storms the Works with Nathaniel and Alice. Eldgard makes his case, and the one question his son asks goes unanswered. Across town, the war for the Lambrick chair ends in the snow at Gin Lane.",
+ change:"The truth is spoken aloud",
+ cold:"1873, from the offspring's side. Harding House at night, seen from inside something with no body: pipes, warm walls, sleeping heartbeats. Its mother's voice, faint from far below: *The elder first.* Behind a door, nine-year-old Jamie is reading by a candle he isn't supposed to have. He looks up at the cold coming under the door, and he isn't afraid.",
+ plot:[
+`Before dawn on Sunday, Nixon checks the first departure against his transfer papers, and from the doorway Ada reads the destination upside down. He leaves without the usual word to her. She picks up her lamp. Halfway down the servants' stair he sees her light turning toward Eldgard's rooms. He catches her on the landing and puts his hand over her mouth to stop the shout. She twists, the lamp smashes, and she goes down every stair and lies still on the flags. Out of the habit of saving her a job, he rights the lamp. He had promised to carve on Sunday. Tamara is at the top of the stair, still dressed, because her husband never came home. She understands in one look, takes the lamp out of his hands, and tells the household Mrs Hargrave fell. "Go. Whatever you're doing, go now."`,
+`On the morning train, with Ada's blood on his cuff, Nixon asks Marsh whether the old freight entrance still opens. "Where do you think they brought the dirt out?" Only after Nixon opens the cell does Marsh tell him whose brother he is. The relief order sends the occupied tower dropping past the galleries. The condemned moving stair folds flat under them, and a patrol clears the parapet on leap-boosters. Crystal bombs flower into slag-glass barriers, and an ore wagon runs out over the chalk drop. Nixon comes up under it on a torn patrol wing to catch his uncle, and the two of them hit the valley mud. Back in the city, Jennie returns to the Guard desk and signs her account of Blackwood Bridge under Josephine Harding's name. Which statement does she want to withdraw? "Both happened."`,
+`Mid-morning at the Works gate, the Duke reads his warrant where the gatemen can hear. The Harding Charter is suspended, and the Royal Engineers enter the vaults at dusk. Hector has come for the Crown's emergency coal, and the Duke hands the contract past him to his sister: "Miss Lambrick has fed the East through the worst nights of the frost, on her own name." Hector laughs: he speaks for the house. "You asked me a question in front of the Lords, Lambrick. Here's mine, in front of the clerks. Whose name is on the East's carts?" Tamara signs. Before the Duke's carriage reaches the corner, a Lambrick runner arrives with a message for the air between them: Lord Lambrick has sent for his lawyer, and for Miss Tamara, tonight, alone. In the carriage Hector's voice goes flat. "She kept our name. At the altar. If she dies, her contracts come home, and home is me. Take her out. Today. Somewhere the East gets the blame." Ajax has carried his coat for eleven years. "Today."`,
+`Nixon and Marsh ride the empties in to the Tyburn terminus. Nathaniel and Alice have waited there through the morning, and this is their first real minute since the door in Ep 7. His wrapped hand can't close the strap of the dead gauntlet, so Alice cinches it for him and holds on a beat too long. "Jamie turned this the night he died. If I turn that wheel, the thing that killed him walks out free." "Then decide who you're turning it for." Marsh finds his boyhood height mark behind the weigh clerk's hatch, leads them to the draw room, and winds the cleaning wheel until the green silt settles. The draw stops, and the reserve lamps come on.`,
+`Through the silt gallery they come up into the chamber. Morgana hangs in her pod, failing. Beside it, in the second set of restraints, is the Lost One. With the draw stopped, Morgana is strong enough to speak into every head in the room, each in its own language: her child did what she was told, both boys, both seeds, the elder to resist and the younger to understand the lock. The Lost One looks at Alice. "Did I love you because I was made to?" "I don't care whose plan it was. You're mine." Then, to Nathaniel: "Don't cut me loose until he turns the wheel. If he's going to save me, let him mean it." One floor up, a gloved hand turns a brass key in the old core guard's door, and Byron starts down.`,
+`Eldgard comes in alone, the night ledger under his arm. The lock answers only the mind he put in Nathaniel, and he needs his son willing. He makes his case with numbers: the children's ward at Saint Bartholomew's on candles within four hours, the Shadwell pumps stopping. Every figure is true. Nixon steps into the light. "Did you love me, or did you keep me?" "Yes." Then Nathaniel: "Did you ever see a son? Or did you just see the lock?" Eldgard opens his mouth, and for once he looks like a man about to tell the truth. Morgana's palm hits the glass. The draw is stopped, her child is in the room and the casing is fatigued: frost leaps from the pod to the restraints. Alice has both hands on the straps, and the cold goes through the leather into her palms. She doesn't let go. A fracture runs across the pane. "Restart the draw. Now."`,
+`In the draw room, Marsh has his arm through the spokes up to the shoulder. "I've stood here before you were born, son. I'll stand here after." A quench-blade, twice. The wheel won't turn with him on it, and he dies holding the Hardings' machine still, in the spectacles Ada sent him. In the chamber Nixon goes down on the stair and Alice's knife takes a third man. The fourth is behind her when a door nobody looked at opens: the old core guard's stair. Byron, in a guard's coat thirty years out of fashion, puts the man into the wall. Half of them he trained. "Stand down, lads. I said nothing for sixteen years. I'm done saying nothing." Enough of them do. He holds his hand out to Nathaniel without looking round: "Master Nat. Finish whatever you came to do."`
+ ],
+ tag:"Lambrick House, afternoon. Ajax: \"It's done.\" Hector puts on his coat with the left cuff undone and follows him to the Gin Lane crater, to a shape under Tamara's dark-blue cloak. It's coal sacks. The blade goes in under his shoulder blade. \"Ajax— why?\" \"Everyone has a price, sir. Sorry.\" Tamara crouches, does up his cuff, and lays the Gin Lane audit on his chest. \"I would have lived in peace, brother. You brought war to my doorstep.\"",
+ cast:["jamie","morgana","nixon","ada","tamara","marsh","jennie","duke","eldgard","hector","ajax","nathaniel","alice","lostone","byron"],
+ threads:{light:"The Duke's warrant; storming the Works; the fracture",nn:"Same side, not friends",imp:"Reveal #2: Morgana sent her; \"son, or the lock?\" unanswered",sis:"Was love a plan? \"You're mine\"",killer:"Jennie signs against Josephine",tam:"Covers Ada; the Crown's coal; kills her brother",harg:"Ada's death; Marsh free; Marsh dies at the wheel"}
+},
+{
+ title:"Lights Out", days:0,
+ short:"Nathaniel and Alice open the pod. Morgana goes free, London goes dark, the ship comes, and the Lost One stays. Grise takes Josephine out of London. Tamara opens the depots over her brother's body, and their dying father names her heir.",
+ change:"The light ends",
+ cold:"c. 1780. The first vault under the Harding woods. Morgana lies in her own cryo pod, hooked to Alistair's lines. She taught him everything he asked, and she looks up through the glass, waiting for him to keep his word. He closes the lid. His mechanic asks how they are to record her consent. Alistair drops the key into a flask of acid and watches it go green. \"Write that she gave her life freely.\"",
+ plot:[
+`Minutes after the fracture, Morgana is dying and the yield needle sinks toward nothing. Eldgard orders the transfer, and two attendants wheel the Lost One's frame toward the feed. Byron and Nixon hold the gallery stair. "Turn it, Nat. The lock knows you." The planted knowledge knows every turn, to seal and to open. His ruined hand can't hold the pressure, and for half a second it trembles for another reason: Jamie. He goes down on his knees in the green water. Alice kneels beside him and laces her burned fingers through what's left of his. "Us. Together, Nat. Look at me. On three." The Lost One gets one arm free and lays her palm on the glass, and her mother's palm meets it from inside. Nathaniel and Alice turn the wheel together, the other way. Somewhere in the machine, the signal Alistair held down for a hundred years comes free and goes up out of the city.`,
+`The pod opens in a flood of green. Morgana crosses to Eldgard, who doesn't run, and lays her palm on his chest. He turns to gallowglass where he stands, alive, his eyes still moving. "Now you know." Nathaniel stands in front of the crystal. "You were going to tell me. Just then. Before she hit the glass." The eyes can't answer. Byron's hand comes onto his shoulder: "Come away, Master Nat. He's had all of you he's getting." Across London the Ring dies street by street, and the cold comes in behind it. Morgana gathers her child out of the broken restraints, and the Lost One goes up the stair beside her mother without looking back. Alice calls her by Miriam's name, and then nothing.`,
+`The Shadwell laundry goes dark, and Grise's women put on their coats and leave one by one. "Jennie's not coming back either, Mother." Word has come from the Guard desk: Jennie's statement names Josephine for Blackwood Bridge, and the rendezvous Grise sold leads straight back to this room. Grise tears the bridge-night page out of the ledger and burns it with her last match. She leaves the rest for whoever finds it and walks west.`,
+`In the Harding drawing room, by candlelight, Josephine waits with Jamie's photograph. Alice comes in with her knife drawn and asks why Josephine brought her into this house. "I chose you so I'd have to look at you." Alice puts the knife away. "You don't get to die clean, Mrs Harding. You stay in this dark house and remember her." An hour later Grise is in the doorway with snow on her shawl. "Vykra look after their own, love. When it pays." She holds out a new pair of gloves with the knot stitched inside. Josephine fills a pillowcase with the Harding pearls, and the two women go downriver in the dark, on the only road in London with no lamps to miss.`,
+`At dusk, as the warrant promised, the Royal Engineers come down into the Works with lanterns and find the pod empty and the master of the house standing beside it in green crystal. His eyes follow their lanterns. Then the dark kills, and we watch it. A family in Shadwell burns their last chair. The children's ward at Saint Bartholomew's is on candles, exactly as Eldgard said. Nixon leads the Guard with oil torches, carrying people up out of flooded cellars, for London and not the Hardings. At one cellar mouth Nathaniel takes the other end of a stretcher, left-handed, and Nixon lets him. Later Nixon frees Marsh's body from the wheel and pockets the spectacles, one arm mended with Ada's thread. He is the last Hargrave now. On Tyburn field, Morgana sits in the snow where the gallows stood, waiting for what the beacon called. Beside her, the Lost One pulls on Miriam's red mittens, though she isn't cold.`,
+`On a cellar step between stretchers, Alice tells Nathaniel that his mother killed her sister, that Jennie saw it, and that she left Josephine alive. "I wanted to be someone who could." He takes out a packet ticket gone soft from a season of carrying: *J. Harding. M. Bounds. A. Bounds.* "It was in Jamie's coat." Alice reads her own name. *Tomorrow you choose where.* Miriam was coming back for her, and Jamie was going with them. That is what his mother went to the bridge to stop. "You kept it." "I kept everything." He takes her burned hand in his ruined one, with no knife in it. At Harding House past midnight, the jewel case is open and empty. Jamie's photograph is still on the mantel. She took the pearls and left her son.`,
+`Near dawn the ship comes down through the cloud, its shadow crawling west from Shadwell toward Tyburn so that every survivor sees where it goes. Its wake tears the spires off churches and brings chimneys down across Fleet Street. It settles over the old gallows field and lets down a ramp of white light, and Morgana goes up it and waits. At the East End depots, Tamara opens every door to the East for nothing, under her own name. The Lambrick clerks come with word that Mr Lambrick has been found in the Gin Lane ruins with a knife in him. The East, they say. Whose orders now? Ajax answers, her dark-blue cloak folded over his arm the way he used to carry Hector's coat: "Hers." At a cellar mouth, Nathaniel watches the first Lambrick cart stop for the family he has just carried up the steps. Across the frozen street Nixon leads the Guard in the coat Tamara relined. She holds his worst act, and he doesn't know hers. Neither crosses.`,
+`Before dawn at Lambrick House, Tamara gives her father every depot and every cart. "And Gin Lane?" "The East had every reason, Father." He looks at her for a long time. It is the first time in her life he really has. "Your brother would have bled them. You'll feed them." He signs: *Tamara Lambrick, heir to the house.* "Don't make me regret the one who lived." She folds the paper next to the audit.`,
+`On Tyburn field Alice comes through the drifts to the foot of the ramp. The Lost One is halfway up, and her mother waits at the top. For the first time Alice doesn't call her Miriam. "I know you're not her. I came anyway. I don't want my sister back. I want you." Miriam's ticket is in her pocket, and she leaves it there. She doesn't ask her to come down. She offers her the ship. "Go, if you want to. I'll know you chose." The Lost One looks up at the ship, then back at the one person in London who wants her for what she is and is letting her go, and she comes down. "I choose the cold with you." Morgana watches her child settle beside Alice. She lets the ship depart in silence. A red-mittened hand finds Alice's in the cold.`
+ ],
+ tag:"Dawn over a colourless city, black coal smoke over the snow. In Jennie's room over the dyehouse the stove is lit with Lambrick coal, and there is still only one chair. Jennie gives it to the Lost One. Alice sits on the floor against the door, peels an orange in one long strip the way Miriam did, and gives her half.",
+ cast:["alistair","morgana","eldgard","nathaniel","alice","lostone","byron","nixon","grise","jennie","josephine","marsh","tamara","ajax","lordlambrick"],
+ threads:{light:"Morgana freed; Eldgard kept in crystal; the ship; Lambrick wins",nn:"Changed, not restored: one stretcher, two ends",imp:"The planted knowledge opens the pod; the crystal father can never answer",sis:"The ticket; offered the ship; she stays; half an orange",killer:"Alice spares Josephine and tells Nathaniel; Grise takes her downriver",tam:"The coup; named heir; across the street",harg:"Nixon keeps Marsh's spectacles: the last Hargrave"}
+}
+];
+
+// ---------------- RENDER ----------------
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const nameRe = new RegExp("(~?)\\b(" + NAMES.map(n => n[0].replace(/ /g,"\\s")).join("|") + ")\\b","g");
+const nameMap = Object.fromEntries(NAMES.map(([k,v]) => [k,v]));
+function rich(s){
+  s = esc(s).replace(/\*(.+?)\*/g,"<i>$1</i>");
+  return s.replace(nameRe,(m,tilde,name) => {
+    if (tilde) return name;
+    const id = nameMap[name]; const c = CAST[id].c;
+    return `<span class="ch ${id}" data-id="${id}" style="--c:${c}" tabindex="0">${name}</span>`;
+  });
+}
+const chip = id => `<button class="chip" data-id="${id}" style="--c:${CAST[id].c}">${CAST[id].name}</button>`;
+const firstEp = {};
+EPS.forEach((e,i) => e.cast.forEach(id => { if (!(id in firstEp)) firstEp[id] = i; }));
+
+function renderList(cur){
+  document.getElementById("eplist").innerHTML = EPS.map((e,i) =>
+    `<li><button data-ep="${i}" aria-current="${i===cur}"><span class="n">${i+1}</span><span class="t">${e.title}<span class="d">THE LIGHT HAS ${e.days} DAY${e.days===1?"":"S"}</span></span></button></li>`).join("");
+}
+function renderEp(i){
+  const e = EPS[i];
+  const intro = e.cast.filter(id => firstEp[id] === i);
+  const thr = Object.entries(THREADS).map(([k,[label,c]]) => {
+    const v = e.threads[k];
+    return `<li style="--tc:${c}"><b>${label}</b>${v ? rich(v) : '<span class="rest">Rests this week</span>'}</li>`;
+  }).join("");
+  document.getElementById("main").innerHTML = `
+  <div class="hero">
+    <div class="clock ${e.days===0?'zero':''}"><small>The light has</small><b>${e.days}</b><small>day${e.days===1?"":"s"}</small></div>
+    <div class="num">Episode ${i+1}</div>
+    <h2>${e.title}</h2>
+    <p class="short">${rich(e.short)}</p>
+  </div>
+  <div class="wrap">
+    <div>
+      <div class="facts"><div class="fact"><b>The change</b>${rich(e.change)}</div></div>
+      <div class="cold ${e.cold?'':'none'}"><h3>Cold open</h3><p>${e.cold ? rich(e.cold) : 'None. Straight in.'}</p></div>
+      <div class="plot"><h3>Plot</h3>${e.plot.map(p => `<p>${rich(p)}</p>`).join("")}
+        <div class="tag"><b>Tag</b>${rich(e.tag)}</div></div>
+    </div>
+    <div class="side">
+      <section><h3>Characters introduced</h3><div class="chips">${intro.length ? intro.map(chip).join("") : '<span class="empty">No new characters this episode</span>'}</div></section>
+      <section><h3>Characters in this episode</h3><div class="chips">${e.cast.map(chip).join("")}</div></section>
+      <section><h3>Threads</h3><ul class="threads">${thr}</ul></section>
+    </div>
+  </div>
+  <div class="pager"><button data-ep="${i-1}" ${i===0?'disabled':''}>← Ep ${i}: ${i>0?EPS[i-1].title:''}</button><button data-ep="${i+1}" ${i===EPS.length-1?'disabled':''}>Ep ${i+2}: ${i<EPS.length-1?EPS[i+1].title:''} →</button></div>
+  <p class="note">A reading guide built from the episode files in <code>episodes/</code> and <code>canon/</code>, 19 Dec 2026. It's a view, not canon: where it differs from the episode files, the files win. Click any name to see who they are and where they appear; hover to light up every mention.</p>`;
+  renderList(i);
+  window.scrollTo(0,0);
+}
+function openChar(id){
+  const ch = CAST[id];
+  const eps = EPS.map((e,i) => `<button data-ep="${i}" class="${e.cast.includes(id)?'on':''} ${firstEp[id]===i?'first':''}" title="${e.title}">${i+1}</button>`).join("");
+  const d = document.getElementById("drawer");
+  d.style.setProperty("--c", ch.c);
+  d.innerHTML = `<button class="x" aria-label="Close">×</button><h2>${ch.name}</h2><div class="role">${ch.role}</div><p>${esc(ch.bio)}</p>
+  <h3 style="font:700 12px system-ui;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:18px 0 8px">Episodes</h3><div class="eps">${eps}</div>
+  <p><small>Lit squares are episodes they appear in; the ringed one is where they're introduced.</small></p>`;
+  d.classList.add("open");
+}
+document.getElementById("legend").innerHTML = Object.keys(CAST).map(chip).join("");
+document.addEventListener("click", ev => {
+  const ep = ev.target.closest("[data-ep]");
+  if (ep && !ep.disabled) { location.hash = "ep" + (+ep.dataset.ep + 1); document.getElementById("drawer").classList.remove("open"); return; }
+  const c = ev.target.closest("[data-id]");
+  if (c) { openChar(c.dataset.id); return; }
+  if (ev.target.closest(".x") || !ev.target.closest(".drawer")) document.getElementById("drawer").classList.remove("open");
+});
+document.addEventListener("keydown", ev => {
+  if (ev.key === "Escape") document.getElementById("drawer").classList.remove("open");
+  if (ev.key === "Enter" && ev.target.classList.contains("ch")) openChar(ev.target.dataset.id);
+});
+document.addEventListener("mouseover", ev => {
+  const c = ev.target.closest(".ch"); document.querySelectorAll(".ch.hl").forEach(x => x.classList.remove("hl"));
+  if (c) document.querySelectorAll(".ch." + c.dataset.id).forEach(x => x.classList.add("hl"));
+});
+function route(){ const m = location.hash.match(/^#ep(\d+)$/); const i = m ? Math.min(Math.max(+m[1]-1,0),EPS.length-1) : 0; renderEp(i); }
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
