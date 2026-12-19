@@ -32,11 +32,13 @@
 
 ## Scenes
 
-### 1. The Works meeting — morning after the toast
+### 1. The Works meeting — morning after the toast *(intercut with Sc. 4, The Duke)*
 
 Hector has left the engineer’s figures at Tamara’s place. She reads them while Eldgard asks how many hours cutting the East will buy. The engineer gives him the number. Tamara has a finger beside the same figure on the page. “And when do they come back on?” The engineer waits for Eldgard. Eldgard asks for the next estimate. The engineer turns his page.
 
 Last night she wanted to hear what went missing from the papers. By the time the meeting ends she understands that nobody has agreed when the East will get its light back. She keeps her copy of the figures. Eldgard makes the decision at the end of the episode.
+
+*Edit cue:* braid directly with Sc. 4 (the Duke's ultimatum) so Eldgard takes the Crown's blow in the same breath as the district-cut math; play Scs. 7 → 8 → 9 as one continuous midnight movement through Shadwell and Mayfair, and cut straight from Sc. 10 (Nixon following in the snow) into Scs. 11–13 so the vice is already closed during the kiss and confession.
 
 
 ### 2. The corridor

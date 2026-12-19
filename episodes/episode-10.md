@@ -47,9 +47,9 @@ The pod chamber, minutes after the fracture. Morgana is dying; the yield needle 
 
 "Turn it, Nat," Eldgard says. "The lock knows you."
 
-Nathaniel puts his ruined hand on the wheel. The planted knowledge knows every turn of it, both ways: to seal, and to open. His hand can't hold the pressure either way. He tries left-handed and the wheel slips. He goes down on his knees in the green water and can't get up.
+Nathaniel puts his ruined hand on the wheel. The planted knowledge knows every turn of it, both ways: to seal, and to open. His hand can't hold the pressure either way — and for one half-second, staring at the Lost One in the restraints, it trembles for another reason entirely. Jamie's ghost is still in the room. He tries left-handed and the wheel slips. He goes down on his knees in the green water and can't get up.
 
-Alice doesn't lecture him. She kneels beside him in the flood and laces her burned fingers through what's left of his. Skin to skin. Scar to scar. "Us." Her forehead is almost against his. "Together, Nat. Look at me. On three." He couldn't do it without her, and neither of them is pretending otherwise.
+Alice doesn't lecture him. She sees both the wound and the hesitation. She kneels beside him in the flood and laces her burned fingers through what's left of his. Skin to skin. Scar to scar. "Us." Her forehead is almost against his. She picks a new count — no longer hiding under a bed. "Together, Nat. Look at me. On three." He couldn't do it without her, and neither of them is pretending otherwise.
 
 The Lost One has one arm free of the straps. She lays her palm on the glass. From inside, her mother's palm meets it. The lock wants both of them. Nathaniel and Alice turn the wheel together, the other way.
 
@@ -131,7 +131,7 @@ Called by the beacon, the ship comes down through the cloud over Tyburn. The fir
 
 ### 10. The depots
 
-The Lambrick depots in the East End, under torches. The coal has been moving on Tamara's orders since Ep 7. Now she opens every depot to the East for nothing, under her own name. A coup, not charity.
+The Lambrick depots in the East End, under torches. The coal has been moving on Tamara's orders since Ep 7. Now she opens every depot to the East for nothing, under her own name. A coup, not charity. Pushing the first barrow out is a woman still wearing a faded Harding Works pass from Ep 5's shut-down shift: the workers Eldgard sent home idle are warmed under Tamara's name.
 
 The Lambrick clerks come in a body with word from Gin Lane: Mr Lambrick found in the ruins, a knife in him. The East, they say. Whose orders do they follow now? Before she can answer, Ajax does. "Hers." The clerks look at her, at Ajax, at the carts already rolling, and go back to work.
 

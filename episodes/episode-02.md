@@ -130,8 +130,8 @@ Josephine goes perfectly still. “No.”
 
 “I’m selling you the only person in London who’d look for you. Better she looks at your cuffs than your past.”
 
-Josephine pays. When Josephine has gone, Grise puts the gloves in Jennie’s hands. “Take them to Alice. Tell her I want her first thing.”
+Josephine sees the Vykra knot in memory, curling to ash in her grate. For one beat she stops arguing — and counts out the coins *before* Grise finishes laying out the rest of the pitch. Grise pockets them, thinking she sold a tactic. When Josephine has gone, Grise puts the gloves in Jennie’s hands. “Take them to Alice. Tell her I want her first thing.”
 
 ### 17. Jennie at the door
 
-Dusk. Alice opens the door to Jennie. She is still explaining what Ren said when she notices Jennie hasn’t come in. Jennie holds out the gloves. From her place in the doorway we see the face she last saw going over the rail. The girl edges toward Alice. Alice reaches for the gloves. Jennie doesn’t let go.
+Dusk. Alice opens the door to Jennie. She is still explaining what Ren said when she notices Jennie hasn’t come in. Jennie holds out the gloves — blue dyehouse pigment crusted faintly under her thumbnail against the white cuff. From her place in the doorway we see the face she last saw going over the rail. The girl edges toward Alice. Alice reaches for the gloves. Jennie doesn’t let go.

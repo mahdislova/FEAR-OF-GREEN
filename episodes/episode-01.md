@@ -65,7 +65,7 @@ The Works vault, Jamie's twenty-fifth birthday. Eldgard leads him down the damp 
 
 ### 6. The Narrows raid
 
-A riverside warehouse on the Narrows, afternoon. Rain through the skylight. Crates of core-cut gallowglass, the Works crest chiselled off every one, sit under Lambrick seals. Miriam crouches on the roof glass, counting under her breath. Jennie is beside her with the rope. Alice is supposed to be at the corner, keeping watch. She isn't.
+A riverside warehouse on the Narrows, afternoon. Rain through the skylight. Crates of core-cut gallowglass, the Works crest chiselled off every one, sit under Lambrick seals. Miriam crouches on the roof glass, counting under her breath — *"Seven, eight"* — before she moves. Jennie is beside her with the rope. Alice is supposed to be at the corner, keeping watch. She isn't.
 
 Miriam drops through. Four men, then three. The fourth comes at her from behind and she throws him one-handed over her hip into the crates. Alice, in the rafters, has watched that throw her whole life and has never once made it work. In the safe: a Lambrick purse and a ledger with the Lambrick crest. Miriam takes both. When Alice asks who goes out of the window first, Miriam is already on the sill. "Me. Always me."
 

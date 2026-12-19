@@ -14,7 +14,7 @@
 
 ## Scenes
 
-### 1. One chair
+### 1. One chair *(06:30, Shadwell)*
 
 At first light Alice reaches Jennie’s room above the old dyehouse. The bleeding has eased. The Lost One sits in the only chair. Alice asks whether it takes two to sit here as well. The girl makes room. “Nine is the one where we get up,” Alice says. Neither gets up just yet. For a while they sit as badly and as comfortably as they did in Nathaniel’s workshop.
 
@@ -26,9 +26,9 @@ While the girl washes, Jennie tells Alice she was on the bridge. Grise sold the 
 
 At Harding House Nathaniel finds Nixon laying out his dress uniform. He tells him what the girl admitted about Jamie. Nixon puts his jacket down and listens to the end. When Nathaniel asks where she’ll go, Nixon says Newgate. She’ll be allowed to give her own account. He still needs an address.
 
-### 4. Two buttons
+### 4. Two buttons *(08:00, Mayfair)*
 
-As Alice comes in, Josephine notices the blue on her hem. “Still coming through the stair at Jennie’s?” Alice looks down. Josephine sends her for the wedding flowers. By the time Alice returns, a maid is on her way to Nixon with the dyehouse address on Josephine’s visiting card. Alice sets the flowers by the window and starts on the long row of pearl buttons at Josephine’s wrist. At the second one she stops. She can feel the pulse under her thumb. This is the hand Jennie saw on the bridge.
+As Alice comes in, Josephine notices the blue on her hem. “Still coming through the stair at Jennie’s?” Alice catches Josephine’s glance a half-second too late and looks down. The trap from Ep 4 just snapped shut. Josephine sends her for the wedding flowers. By the time Alice returns, a maid is on her way to Nixon with the dyehouse address on Josephine’s visiting card. Alice sets the flowers by the window and starts on the long row of pearl buttons at Josephine’s wrist. At the second one she stops. She can feel the pulse under her thumb. This is the hand Jennie saw on the bridge.
 
 Below the open window Tamara is helping Nathaniel into his coat. She pulls his good sleeve too hard and his shirt cuff disappears. He tries to shake it out and knocks her hat crooked. They both laugh. Alice smiles before she remembers where she is. Josephine catches the smile. “You love him, don’t you?” Alice lets go of her wrist. “Did Miriam see you coming?”
 
@@ -58,15 +58,15 @@ Eldgard finds them there with a notice for the church doors. It promises the Eas
 
 Eldgard puts a finger on his family name. “My son has buried his brother and is taking his place. I should like him to come out of church and find he still has something to give.” Hector hears him. He finds a clear margin beneath the family name. “Leave the boy’s name. Give her the address.”
 
-Tamara writes the depot, the hour and where to queue with a pram. She signs the dispatch herself, as agreed the night before. Eldgard gets his family announcement. Anyone who needs heat will know whose yard to go to. Hector hands the paper back to him. When the door closes he brushes a crumb from Tamara’s sleeve. “Do you want me to stay?” She takes his arm. “All the way to the front, please.”
+Tamara writes the depot, the hour and where to queue with a pram. She signs the dispatch herself, as agreed the night before. Eldgard gets his family announcement. Anyone who needs heat will know whose yard to go to. Passing out, Eldgard nods at her addendum: “Tighter hand than your father, Hector.” Hector hands the paper back to him. When the door closes he brushes a crumb from Tamara’s sleeve — and his smile is gone, thumb smoothing the cuff she just buttoned. “Do you want me to stay?” She takes his arm. “All the way to the front, please.”
 
-### 9. The vows
+### 9. The vows *(10:15, Harding chapel)*
 
 Before the procession Nathaniel asks Nixon if the girl is safe. “I signed for Newgate.” Hector gives the couple a moment alone at the church door. Nathaniel admits that when Tamara announced their engagement, he thought she was pleased. “I was,” she says. “I’d got my chair at the Works. By the time I saw your face I’d already raised my glass.” Nathaniel looks at her. “I’d have liked being asked.” “So would I.” She asks him to be honest with her. “Is that a vow?” he asks. “It’s the only one I mean.”
 
 Nathaniel goes ahead. Lord Lambrick can’t walk; from his wheeled chair at the front he watches his son walk in with his daughter. When the priest asks for his consent, Nathaniel answers, “I will.” Tamara’s answer carries to her father in his seat. The first coal carts went east last night on the strength of this marriage. The couple join hands and speak their vows. Only then does Nathaniel reach for the ring. Nixon takes a beat to let it go. Tamara sees. Nathaniel places it on her finger. After the pronouncement and blessing, she signs the register as Tamara Lambrick. In the receiving line she sees Nathaniel wince at the first handshake and quietly steps over to his injured side.
 
-### 10. The wedding breakfast
+### 10. The wedding breakfast *(11:30 → 12:00 gate)*
 
 Eldgard’s signed transfer order reaches the station while the couple sign the register. The lieutenant enters the Works beneath Newgate in the custody book. Through the inquiries window Alice can still see the prison carriage in the station yard. The lieutenant tells the driver to have her at the Works on the noon run. Alice can reach the captain before the carriage leaves. She takes the foot passage back to the chapel hall. Hector has just stood to toast his sister. He sees Alice at the door trying to catch Nixon’s eye. He lowers his glass and lets her through to him. “You told me Newgate. They’ve written the Works under your name. The carriage is still there.”
 

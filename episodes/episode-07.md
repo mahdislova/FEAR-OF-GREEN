@@ -43,7 +43,7 @@ A ladder up to the next row of roofs. Alice sends the others ahead. A Lantern dr
 
 He reaches for her. She takes his wrist. Left foot *here*. Miriam's throw, the one Alice has failed her whole life. He goes over her hip and off the edge of the roof, into the coal heap below, swearing. Alive.
 
-Alice looks at her own hand, exactly the way the girl from the river did in the passage.
+Alice looks at her own hand, exactly the way the girl from the river did in the passage. For three seconds, before the net drops below, one startled, half-wild laugh escapes her. Pure stubborn pride. She finally got it right.
 
 ### 4. The net
 
@@ -133,7 +133,7 @@ The Lambrick yard, after dark. The first carts are loading under torches. Hector
 
 Tamara watches the first cart pull out into the dark, east, on her orders. "You take the room you're given, Hector." She pulls her gloves on. "I'm measuring the foundations."
 
-He laughs, because he thinks it's a joke, and puts his arm round her shoulders to keep her warm.
+He laughs — one half-beat too late — because he thinks it's a joke, and puts his arm round her shoulders to keep her warm. On the step of the coal cart, Ajax watches the two of them and registers the drop in temperature.
 
 ### 13. The rest is me
 

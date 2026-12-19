@@ -25,7 +25,7 @@
 | 1889, Ep 1 | The Exhibition. The ornament breaks. Jamie falls. Miriam dies. The Lost One rises. |
 
 | Ep 4–6 | Nathaniel leaves the exterior drawing. Alone during dinner, the Lost One sketches the interior. After the journal scene Alice returns alone. In Ep 6 the Lost One entrusts Nathaniel with both sheets. |
-| Ep 7–8 | Alice sends her to Jennie. Alice returns there before Jennie names Josephine. Guard custody for Jamie’s death precedes Eldgard’s transfer to the Works. |
+| Ep 7–8 | Alice sends her to Jennie. Ep 8 single-day clock: `06:30` Alice returns at the dyehouse → `08:00` wedding prep / blue hem trap → `10:15` ceremony → `11:30` Works transfer signed → `12:00` noon wagon gate. Guard custody for Jamie’s death precedes Eldgard’s transfer to the Works. |
 
 Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 
@@ -109,7 +109,6 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Miriam's last thought is Alice (Ep 1) | Why the Lost One gravitates to Alice once Alice finds her (Ep 2) |
 | Nathaniel conceals the suspected Frost Killer from Nixon (Eps 3–5) | Nixon discovers the concealment (Ep 5); Nathaniel hears her account with Alice (Ep 7) and confirms it to Nixon before the raid (Ep 8) |
 | Alice stops Nathaniel restraining the Lost One, then sends her away (Ep 7) | She returns to the Lost One by choice (Ep 8); Nathaniel opposes the child's imprisonment without forgiving Jamie's death |
-| The counting game, "eight posts" (Ep 2 onward) | "Nine is the one where we get up" (Ep 8) |
 | Tamara writes the time of the Duke’s question on the back of the Narrows tally (Ep 2) | Her card at the hearing: "Ask the Duke how many days" (Ep 4) |
 | Alistair's book in cipher | Tamara cracks it (Ep 8) |
 | The chief engineer's yield figures (Ep 4) | Lambrick learns the secret |
@@ -140,7 +139,13 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Miriam's feet know the throw (Eps 1–2, 7) | They walk the Lost One home to a door she has no key for (Ep 7) |
 | Byron sealed alive in the ring's green shell (Ep 6) | Morgana keeps Eldgard in gallowglass, alive (Ep 10) |
 | The Duke's warrant: engineers at dusk (Ep 9) | They find Eldgard in crystal beside the empty pod (Ep 10) |
-| Under the bed: "Eight posts, Ali. At eight he's done." Neither sister moves (Ep 7 cold open) | "Nine is the one where we get up" (Ep 8); Alice's love as holding on: "You're mine" (Ep 9); she lets go at the ship (Ep 10) |
+| Under the bed: "Eight posts, Ali. At eight he's done." Neither sister moves (Ep 7 cold open). Seeded as Miriam's raid whisper (Ep 1) and Alice's knee-tap mirrored by the Lost One (Ep 3) | "Nine is the one where we get up" (Ep 8); Alice picks a new count, "On three," at the pod wheel (Ep 10); she lets go at the ship (Ep 10) |
+| Blue dyehouse pigment under Jennie's thumbnail (Ep 2 tag); Alice mentions the leaky stair while Josephine rinses her cuff and banks the address (Ep 4) | Alice sees Josephine notice her blue hem a half-second too late (Ep 8); Josephine sends the maid to Nixon |
+| Alistair walks past the pale blue hand in the wreck (Ep 1 cold open); Alice steadies Nathaniel's hand (Ep 4) and withdraws hers (Ep 6); Jennie must take Miriam's lethal hand (Ep 7) | Byron offers his hand (Ep 9); burned hand in ruined hand at the wheel and cellar step, mother meets child through glass, mittened hand in the snow (Ep 10) |
+| Nathaniel's dead gauntlet: Jamie turns it on the roof (Ep 1); Alice cinches its buckle left-handed for Nathaniel at the Tyburn terminus (Ep 9) | Nathaniel's half-second tremor before "Us. On three." (Ep 10): he opens the pod carrying Jamie's ghost |
+| Hector laughs a half-beat late as Ajax watches (Ep 7); Eldgard praises Tamara's addendum and Hector's smile dies behind the door (Ep 8) | Flat voice ordering the hit in the carriage (Ep 9); Tamara opens the depots to Ep 5's shut-down Works shift under her own name (Ep 10) |
+| Josephine pauses over the burning knot in memory and pays before Grise finishes pitching (Ep 2) | "I chose you so I'd have to look at you" (Ep 10) |
+| Marsh's 20 years of quiet cleaning days vs. **dual resonance** (draw stopped + offspring inside chamber + fatigued casing) | Morgana cracks the pod pane in Ep 9 and traps Eldgard in Ep 10 |
 | Jennie confesses the bridge arch on her knees; "She is really, truly gone" (Ep 6) | Jennie keeps it from Alice. In the riot she has to take the hand that told her (Ep 7); she names Josephine to Alice (Ep 8) and signs (Ep 9) |
 | "The spare orange you always carried" (Ep 6) | The orange in Jennie's room at dawn (Ep 10) |
 

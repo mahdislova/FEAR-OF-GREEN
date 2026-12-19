@@ -80,7 +80,7 @@ Guard headquarters. The Frost Killer is Nixon's case. The frost at the market wa
 
 ### 5. Newgate
 
-The prison train climbs the great chalk hill at the city's edge, the cell galleries cut into the face above the freight line. From the glazed transfer tower Nixon watches relief guards glide down to the valley on folding patrol wings. On the way to Marsh's landing the moving stair sticks. Every prisoner lifts a foot at the same instant. Nixon doesn't.
+The prison train climbs the great chalk hill at the city's edge, the cell galleries cut into the face above the freight line. From the glazed transfer tower Nixon watches relief guards drop to the valley on heavy patrol wings — waxed canvas cracking over brass ribs, scarred leather straps biting their shoulders. The lead man hits the gravel hard, skidding onto one knee and spitting chalk dust before getting back up. On the way to Marsh's landing the moving stair sticks. Every prisoner lifts a foot at the same instant. Nixon doesn't.
 
 Marsh is old and filthy and can't see past his own hands. Nixon asks about frost under Tyburn. Marsh doesn't answer. He reaches through the bars, pinches Nixon's chin between finger and thumb, and turns his face to the light. "Hargrave," he whispers. Nixon walks away not understanding.
 
@@ -128,7 +128,7 @@ Eldgard finds the Duke unpinning his chain of office. "You said it for Jamie." "
 
 ### 13. Two buttons
 
-Harding House. Alice reports on Nathaniel's day and leaves out the shard. She fastens the pearl buttons at Josephine's wrist. One has left a blue mark on the linen. Josephine rubs at it. Cold water will take it out, Alice says. Jennie keeps a room over the old dyehouse, and whenever the stair leaks they have to wash that same blue out of their hems. Josephine fetches a little water and holds her wrist out again, perfectly still, while Alice finishes the cuff.
+Harding House. Alice reports on Nathaniel's day and leaves out the shard. She fastens the pearl buttons at Josephine's wrist. One has left a blue mark on the linen. Josephine rubs at it. Cold water will take it out, Alice says. Jennie keeps a room over the old dyehouse, and whenever the stair leaks they have to wash that same blue out of their hems. Josephine fetches a little water and holds her wrist out again, perfectly still, while Alice finishes the cuff. Hold one beat too long on Josephine rinsing the stain: her eyes stop moving. She has just banked the address.
 
 ### 14. Lost them
 

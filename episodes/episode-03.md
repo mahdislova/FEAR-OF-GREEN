@@ -98,7 +98,7 @@ Later. The girl is asleep on the blankets with her hand uncurled. Nathaniel is s
 
 He drops the dustpan. It misses his toes by an inch. Neither of them says anything. Then Alice turns to the window so he won't see her mouth, and for a second the only sound in the room is the girl breathing.
 
-He re-does the waistcoat buttons when he thinks she isn't looking. She is.
+He re-does the waistcoat buttons when he thinks she isn't looking. She is. Across the room, Alice sits down against the bench and taps eight silent beats against her knee with her thumb to steady her shaking hand. On the blankets behind the curtain, without looking at her, the Lost One's fingers twitch the exact same rhythm.
 
 ### 10. The chair
 
