@@ -14,7 +14,7 @@ A ten-episode gothic drama. London, November 1889. The whole city glows green, a
 | `drafts/claude/` | Claude's new drafts and proposals. **Not canon.** (Earlier drafts are superseded and archived.) | Anything finalized |
 | `tracker/` | The season tracker HTML, generated from canon by `tracker/build_tracker.py`. A view, never a home for facts | New facts |
 | `board/` | The user's scene board and its exports: the user's own writing | Claude's text |
-| `reference/` | Craft material: the writers' room guide | Canon |
+| `reference/` | Craft material: the writers' room guide, `edit-and-sound-grammar.md` | Canon |
 | `archive/` | **Superseded. Not the story.** The old season, early reboot logs, and Claude's superseded drafts. Where it conflicts with canon, canon wins | Anything new |
 
 **One fact, one home.** If you need a fact from another file, point to it; don't copy it.
@@ -24,6 +24,7 @@ A ten-episode gothic drama. London, November 1889. The whole city glows green, a
 - Lore rebuilt and locked.
 - Season spine locked: every episode has its change, foreground, heaviest moment and tag.
 - **Canon rule:** only what the user writes or finalizes is canon. Claude's earlier scene drafts are superseded and archived.
+- **Narrative upgrade pass merged into local `main` (`e4d8ee8`, on top of `5f4f1a0`):** dual-resonance pod rule, five connective-tissue motifs, Ep 8 clock cues, action-weight grounding, Ep 6/9 edit cues, and `reference/edit-and-sound-grammar.md`. *(Pending: push to `origin/main` if desired; rebuild `tracker/green-gallows-season-tracker.html` with `python3 tracker/build_tracker.py`.)*
 - **Next:** the user writes Episode 1 on the scene board; Claude files it as written and maps the threads.
 - The season tracker (`tracker/green-gallows-season-tracker.html`) is generated from canon; rebuild it with `python3 tracker/build_tracker.py` after canon changes.
 
