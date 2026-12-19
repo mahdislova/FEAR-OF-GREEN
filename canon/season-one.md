@@ -1,6 +1,6 @@
 # Season one
 
-**Status:** the spine is provisional; Episode 1 is the episode the writer is happy with. Ideas are locked, pitched or open (see `handoff/01-READ-FIRST.md`). Open questions live in `PROJECT.md`.
+**Status:** the spine is provisional; Episode 1 is the episode the writer is happy with. Ideas are locked, pitched or open (see `PROJECT.md`). Open questions live in `PROJECT.md`.
 
 ## The promise
 
@@ -59,7 +59,7 @@ Full beats live in `episodes/`.
 
 **Jennie, the warm body.** Ep 1: the raid, then the bridge from the stair. Ep 2: the gloves at the door. Ep 3: the buns; "Don't tell Grise." Ep 4: "It's a terrible message"; she sees what Alice is in the fog and tells Grise her first lie. Ep 5: the truthful sighting. Ep 6: crumpets and Sister Martha's thimble; then on her knees at Miriam's boots, the bridge-arch confession, and "She is really, truly gone." Ep 7: Garrow; she takes the hand. Ep 8: she names Josephine. Ep 9: she signs. Ep 10: the orange.
 
-**Alice's aura moments,** each one planted. Ep 4: the bounty men in the fog. Ep 6: the knife at Grise's throat. Ep 7: Miriam's throw, landed at last (planted Ep 1).
+**Alice's edge moments,** each one planted. (Not the Harding aura, which works on Harding blood only.) Ep 4: the bounty men in the fog. Ep 6: the knife at Grise's throat. Ep 7: Miriam's throw, landed at last (planted Ep 1).
 
 **Grise, to the end.** Sells to everyone (Eps 1–6). Ep 7: Garrow dies, Jennie walks, and her girls watch her do nothing. Ep 10: she burns the bridge-night page with her last match, her laundry empties in the dark, and she takes Josephine out of London, the one client who can pay for ever. Survival was always her only loyalty.
 
@@ -75,7 +75,7 @@ Full beats live in `episodes/`.
 | Nathaniel and Nixon | Nixon's empty chair | Nixon home; the keys | Lies both ways | Nixon goes to Newgate on the Frost Killer case | First break: Nathaniel hid the suspected Frost Killer; Nixon hands Eldgard the journal | The tail; "You always went left at the chimneys" | Nathaniel hears the confession with Alice | Nathaniel confirms it to Nixon; the raid | Same side, not friends | Changed, not restored: one stretcher, two ends |
 | The imprints | The gauntlet he can't explain; the misfire | The nightmare cold open | "I know you" | — | — | Reveal #1: the full 1873 night | — | — | Reveal #2: Morgana sent her; "a son, or the lock?" goes unanswered | The planted knowledge opens the pod; the crystal father can never answer |
 | The sisters | The Narrows; the orange; "Not tonight" | Alice gets "Miriam" back | The first kill; hiding | Closeness | Incomplete Jamie memory | Grise: the stepfather | Identity and Jamie confessed; Alice intervenes, then separates | Alice returns by choice | Her crisis: was love a plan? Alice: "You're mine" | Offered the ship; she stays; half an orange |
-| The killer | The fall; a figure; Jennie watches | Josephine burns her gloves; Jennie at the door | Jennie withholds the bridge account | Grise's hand-sign test; Jennie's first lie | Alice summoned to Harding House | Josephine and Grise; the witness; Alice confesses the contract | Jennie saved | Jennie names Josephine after Alice returns; Guard arrest; transfer to Works | — | Alice spares Josephine and tells Nathaniel; Grise takes her downriver |
+| The killer | The fall; a figure; Jennie watches | Josephine burns her gloves; Jennie at the door | Jennie withholds the bridge account | Grise's hand-sign test; Jennie's first lie | Alice summoned to Harding House | Josephine and Grise; the witness; Alice confesses the contract | Jennie saved | Jennie names Josephine after Alice returns; Guard arrest; transfer to Works | Jennie signs against Josephine | Alice spares Josephine and tells Nathaniel; Grise takes her downriver |
 | Tamara | Doesn't laugh | Eldgard sees her | The coat; she writes Ajax's dead men's names | Her move, his applause | The conservatory | Eldgard gives her the book | Writes her marriage; takes the coal; sees the audit | The pages; the altar; the ask | Covers Ada; the Duke hands her the coal; kills her brother | The coup, Ajax at her side; named heir; across the street |
 | The Hargraves | Ada's lamps | Ada and Nixon: "love" | — | Marsh: "Hargrave chin" | — | — | — | The Hargrave pages; "I forgave them" | Ada's death; Nixon flies Marsh out of Newgate; Marsh stops the draw and dies holding the wheel; "Did you love me?" | Nixon keeps Marsh's spectacles, the last Hargrave; he holds the Guard for London |
 

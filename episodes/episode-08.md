@@ -28,19 +28,19 @@ At Harding House Nathaniel finds Nixon laying out his dress uniform. He tells hi
 
 ### 4. Two buttons *(08:00, Mayfair)*
 
-As Alice comes in, Josephine notices the blue on her hem. “Still coming through the stair at Jennie’s?” Alice catches Josephine’s glance a half-second too late and looks down. The trap from Ep 4 just snapped shut. Josephine sends her for the wedding flowers. By the time Alice returns, a maid is on her way to Nixon with the dyehouse address on Josephine’s visiting card. Alice sets the flowers by the window and starts on the long row of pearl buttons at Josephine’s wrist. At the second one she stops. She can feel the pulse under her thumb. This is the hand Jennie saw on the bridge.
+As Alice comes in, Josephine notices the blue on her hem. “Still coming through the stair at Jennie’s?” Alice catches Josephine’s glance a half-second too late and looks down. The trap from Ep 4 just snapped shut, and Alice set it herself. She sent the girl to Jennie's because it was the one address nobody had, and she gave it away over a cuff. Josephine sends her for the wedding flowers. By the time Alice returns, a maid is on her way to Nixon with the dyehouse address on Josephine’s visiting card. Alice sets the flowers by the window and starts on the long row of pearl buttons at Josephine’s wrist. At the second one she stops. She can feel the pulse under her thumb. This is the hand Jennie saw on the bridge.
 
 Below the open window Tamara is helping Nathaniel into his coat. She pulls his good sleeve too hard and his shirt cuff disappears. He tries to shake it out and knocks her hat crooked. They both laugh. Alice smiles before she remembers where she is. Josephine catches the smile. “You love him, don’t you?” Alice lets go of her wrist. “Did Miriam see you coming?”
 
-### 5. At the window / the dyehouse stairs
+### 5. At the window / the dyehouse stairs *(08:45, Shadwell)*
 
-At the dyehouse Nixon names Jamie Harding and tells the Lost One she is under arrest. Jennie brings her coat and helps her into the sleeve Alice usually holds. Nixon has Josephine’s card in his hand. He tells Jennie the destination is Newgate. He'll book her at the Guard station by the Harding chapel, on his way to the wedding. The girl asks Jennie for one thing: “Tell Alice where I’m going.” Jennie follows the escort west. When she sees them enter the station yard, she takes the short passage uphill to Harding House.
+Nixon comes east by Guard cab. At the dyehouse he names Jamie Harding and tells the Lost One she is under arrest. Jennie brings her coat and helps her into the sleeve Alice usually holds. Nixon has Josephine’s card in his hand. He tells Jennie the destination is Newgate. He'll book her at the Guard station by the Harding chapel, on his way to the wedding. The girl asks Jennie for one thing: “Tell Alice where I’m going.” Jennie rides the van's rear step west, the Vykra way. When she sees them enter the station yard, she takes the short passage uphill to Harding House.
 
 At the window Alice waits for Josephine to answer her question about Miriam. Josephine watches Nathaniel straighten Tamara’s hat. “He used to laugh like that with Jamie.” Alice looks out again despite herself. Josephine says, more quietly, “You thought there might be a place for you here. I paid for the hours you had with him, Alice. He knows that now.” For a moment all Alice can hear is Nathaniel asking her to leave last night. “He knows because I told him.” Josephine turns from the garden. “When?” Alice lets the question hang as long as Josephine let hers. Her hand closes around the knife in her pocket. “Did my sister see you?”
 
 Jennie arrives breathless at the open door. “Nixon took her. He said Newgate. She asked me to find you.” Alice keeps her eyes on Josephine. “She asked for me?” Jennie nods. Alice leaves the knife in her pocket. Halfway down the stairs she hears the dressing-room door close. She still hasn’t got her answer. She takes Jennie’s hand for the last few steps. They hurry to the station.
 
-### 6. The custody book
+### 6. The custody book *(09:30)*
 
 At the station Nixon writes Newgate in the destination column. The duty lieutenant signs the adjoining square and takes charge of the escort. Nixon changes into his dress jacket. He has left an ink mark on the cuff. The ring is still in his pocket. He leaves for the church.
 
@@ -64,7 +64,7 @@ Tamara writes the depot, the hour and where to queue with a pram. She signs the 
 
 Before the procession Nathaniel asks Nixon if the girl is safe. “I signed for Newgate.” Hector gives the couple a moment alone at the church door. Nathaniel admits that when Tamara announced their engagement, he thought she was pleased. “I was,” she says. “I’d got my chair at the Works. By the time I saw your face I’d already raised my glass.” Nathaniel looks at her. “I’d have liked being asked.” “So would I.” She asks him to be honest with her. “Is that a vow?” he asks. “It’s the only one I mean.”
 
-Nathaniel goes ahead. Lord Lambrick can’t walk; from his wheeled chair at the front he watches his son walk in with his daughter. When the priest asks for his consent, Nathaniel answers, “I will.” Tamara’s answer carries to her father in his seat. The first coal carts went east last night on the strength of this marriage. The couple join hands and speak their vows. Only then does Nathaniel reach for the ring. Nixon takes a beat to let it go. Tamara sees. Nathaniel places it on her finger. After the pronouncement and blessing, she signs the register as Tamara Lambrick. In the receiving line she sees Nathaniel wince at the first handshake and quietly steps over to his injured side.
+Nathaniel goes ahead. Lord Lambrick can’t walk; from his wheeled chair at the front he watches his son walk in with his daughter. When the priest asks for his consent, Nathaniel answers, “I will.” Tamara’s answer carries to her father in his seat. The first coal carts went east last night on the strength of this marriage. The couple join hands and speak their vows. Only then does Nathaniel reach for the ring. Nixon takes a beat to let it go. Tamara sees. Nathaniel places it on her finger. After the pronouncement and blessing, she signs the register as Tamara Lambrick. The priest's pen hovers. "The coal's in my name," she says. "It stays there." In the receiving line she sees Nathaniel wince at the first handshake and quietly steps over to his injured side.
 
 ### 10. The wedding breakfast *(11:30 → 12:00 gate)*
 
@@ -86,9 +86,9 @@ Nixon lays the Hargrave pages on the table where Ada folds the household linen. 
 
 ### 13. The first train
 
-Nixon finds Nathaniel and Alice at the empty yard. Alice asks where the freight goes into the Works. Nixon unfolds the Hargrave pages on the gatepost. There is Marsh’s old duty beside the freight entrance. He sends them to the terminus to meet him. He will take the first upland prison train for Marsh.
+Nixon finds Nathaniel and Alice at the empty yard. Alice asks where the freight goes into the Works. Nixon unfolds the Hargrave pages on the gatepost. There is Marsh’s old duty beside the freight entrance. He sends them to the terminus to meet him. He will take the first upland prison train for Marsh, at first light.
 
-At Harding House Nixon checks the first departure against his transfer papers. From the doorway Ada can read the destination upside down. He folds them into his coat and leaves the room without the usual word to her. She listens to his steps on the servants’ stair. Then she picks up her lamp and goes out after him, toward Eldgard’s rooms.
+Nathaniel doesn't go home. It's his wedding night. He spends it on a bench at the Tyburn terminus with the dead gauntlet in his lap, waiting for a train that won't come till morning. Alice goes back to Jennie's empty room and sits in the one chair.
 
 ### 14. Under the Works
 

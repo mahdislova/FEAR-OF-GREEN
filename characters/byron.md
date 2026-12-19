@@ -11,6 +11,7 @@
 - **Arc:** tells Nathaniel what the light is: "You were always enough." (Ep 6). Goes to help the freezing East End and survives the Gin Lane explosion inside the shield from the ring Eldgard issued him. He puts his name to what he saw against the household’s account (Eps 5–7).
 
 Old-bible history (ex-Lantern sergeant, loved Josephine thirty years ago): carried over, not re-reviewed.
+- **Ep 7, the witness:** his name on "the green came up through the floor before the girl arrived" turns Gin Lane's survivors; they send the mob on to the canal basin.
 - **Ep 9, the entrance:** he comes into the pod chamber through the old core guard's stair in his thirty-year-old guard's coat, puts a guard into the wall before his blade reaches Alice, and talks half the guard down; he trained them. "I said nothing for sixteen years. I'm done saying nothing." The butler who chose the boys over the master finishes the choice.
 - **Ep 10:** holds the gallery stair with Nixon while the pod opens. Turns Nathaniel away from his father in the crystal: "Come away, Master Nat. He's had all of you he's getting."
 - **Ep 6, the kindness:** "I sat with you after, till you slept, and let you believe you'd dreamed it."

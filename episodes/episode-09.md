@@ -38,11 +38,13 @@
 
 ### 2. The servants' stair
 
-Before dawn. Nixon is halfway down the servants' stair with the transfer papers in his coat when he sees lamplight above him, turning toward Eldgard's rooms. Ada read the destination upside down. He goes back up two at a time and catches her on the landing. He takes her arm. She turns to call up the stair toward Eldgard's rooms. He puts his hand over her mouth to stop the shout. She twists against it. The lamp smashes. She goes down the stairs, all of them, and lies still on the flags.
+Before dawn, Harding House. Nixon checks the first departure against his transfer papers. From the doorway Ada can read the destination upside down. He folds them into his coat and leaves the room without the usual word to her. She listens to his steps on the servants' stair. Then she picks up her lamp.
+
+Nixon is halfway down the servants' stair when he sees lamplight above him, turning toward Eldgard's rooms. Ada read the destination upside down. He goes back up two at a time and catches her on the landing. He takes her arm. She turns to call up the stair toward Eldgard's rooms. He puts his hand over her mouth to stop the shout. She twists against it. The lamp smashes. She goes down the stairs, all of them, and lies still on the flags.
 
 He goes down after her. Out of the habit of saving her a job, he rights the lamp. He has promised to carve on Sunday. He stands there with the lamp in his hands and her blood on his cuffs.
 
-Tamara is at the top of the stair. She understands in one look. She comes down, takes the lamp out of his hands and sends the footman away. To the household she says Mrs Hargrave fell. "Tamara—" "Go. Whatever you're doing, go now."
+Tamara is at the top of the stair, still dressed. Her husband never came home. She understands in one look. She comes down, takes the lamp out of his hands and sends the footman away. To the household she says Mrs Hargrave fell. "Tamara—" "Go. Whatever you're doing, go now."
 
 *Edit cue — grief buffer:* hold eight silent seconds at the bottom of the stair as Tamara shuts the door on Nixon leaving into predawn snow. Match-cut Ada's cooling blood on Nixon's white cuff → Nixon tightening a damp leather cuff on the rattling Newgate coal train, staring at the fogged glass without blinking.
 
@@ -87,13 +89,13 @@ The Duke's carriage hasn't reached the corner when a Lambrick runner comes up th
 
 Tamara thanks the boy. Hector gets back into his carriage without a word. Ajax climbs in after him.
 
-Inside, Hector stares at the Works going by. His voice doesn't rise — it goes completely flat. "Thirty-four years. Every morning of my life he told me whose chair it was." Then: "She's a Harding now. A dead woman's contracts come back to the house, and the house comes to me." He names a price. "Take her out. Today. Somewhere the East gets the blame."
+Inside, Hector stares at the Works going by. His voice doesn't rise — it goes completely flat. "Thirty-four years. Every morning of my life he told me whose chair it was." Then: "She kept our name. At the altar. Did you hear? If she dies, her contracts come home, and home is me." He names a price. "Take her out. Today. Somewhere the East gets the blame."
 
 Ajax has carried Hector's coat for eleven years. He watched Tamara spell his dead men's names. "Today," he says.
 
 ### 7. The boy’s door
 
-They land beside the valley freight line and ride the returning empties to Tyburn. Nathaniel and Alice are waiting at the terminus — their first minute face-to-face since Ep 7's door. Nathaniel's dead gauntlet (the one Jamie held on the Ep 1 roof) hangs unbuckled on his good left arm; his wrapped right hand can't close the strap. Without apologizing, Alice steps in, cinches the buckle tight, and holds on one beat longer than needed. He doesn't look at her. *"Jamie turned this in his hands the night he died. If I turn that wheel, the thing that killed him walks out free."* She doesn't excuse it. *"Then decide who you're turning it for."*
+They land beside the valley freight line and ride the returning empties to Tyburn. Nathaniel and Alice are waiting at the terminus. He spent his wedding night on its bench; she came at first light from Jennie's empty room, and they have waited out the morning side by side without saying much. This is their first real minute since Ep 7's door. Nathaniel's dead gauntlet (the one Jamie held on the Ep 1 roof) hangs unbuckled on his good left arm; his wrapped right hand can't close the strap. Without apologizing, Alice steps in, cinches the buckle tight, and holds on one beat longer than needed. He doesn't look at her. *"Jamie turned this in his hands the night he died. If I turn that wheel, the thing that killed him walks out free."* She doesn't excuse it. *"Then decide who you're turning it for."*
 
 Marsh finds his old height mark behind the weigh clerk’s hatch. His hand remembers the catch above it. He takes them through to the draw room and winds the cleaning wheel until the green silt settles. The extraction stops. The reserve lamps come on. They have bought time to reach the captive child. Opening Morgana’s pod still takes Nathaniel and the Lost One. The assault, imprint and Eldgard confrontation follow in this episode. 
 
@@ -130,7 +132,7 @@ Eldgard opens his mouth. For once in his life he looks like a man about to tell 
 
 Morgana's palm hits the glass.
 
-Frost leaps across the open gap between her restraints and the child's — *dual resonance*: draw stopped, child in the room, casing fatigued. The core guard on the stair flinch back; twenty years of cleaning days never did this. The sound comes through every head at once, a shriek with words folded inside it. The gallery lamps flare white and burst. A hairline fracture runs across the pane, and keeps running. Eldgard turns to the pod, and whatever he was going to say goes with him.
+Frost leaps across the open gap between the pod and the child's restraints — *dual resonance*: draw stopped, child in the room, casing fatigued. Alice has both hands on the straps when it hits. The cold goes through the leather into her palms. She doesn't let go. The core guard on the stair flinch back; twenty years of cleaning days never did this. The sound comes through every head at once, a shriek with words folded inside it. The gallery lamps flare white and burst. A hairline fracture runs across the pane, and keeps running. Eldgard turns to the pod, and whatever he was going to say goes with him.
 
 "Restart the draw. Now. Before she's strong enough to finish that."
 

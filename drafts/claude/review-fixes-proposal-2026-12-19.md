@@ -1,6 +1,16 @@
 # Fix proposals for the 19 Dec review
 
-**Not canon.** These are proposals answering `review-pass-2026-12-19.md`, and the item numbers match it. Nothing goes into `canon/`, `characters/` or `episodes/` until you approve it. Approve items one by one, or by thread.
+**Status (19 Dec): FILED on branch `claude/review-pass-2026-12-19`, not yet on `main`.** The user approved all of it. It was filed with three changes from the text below:
+
+1. **#2 was replaced by the mews version.** Nathaniel never sees Alice in his mother's house. Josephine sees her privately (she uses the servants' stair) and sends her to watch from the mews. Sc 11 and Sc 14 happen in the mews. The sewing-girl cover was dropped. Alice's Ep 6 confession is a complete surprise again.
+2. **#5: the ticket is held back until Ep 10 (showrunner move).** In Ep 6 Sc 13 Nathaniel reaches for it while Alice confesses, and keeps it. He hands it over on the cellar step in Ep 10, right after Alice tells him his mother killed Miriam. It confirms what the bridge was for (Jamie was leaving and Alice had a berth), and it pays off "Tomorrow you choose where" (Ep 1 Sc 8). At the ramp the ticket stays in Alice's pocket, and she offers the Lost One the ship instead. Holding it back also makes his keeping it part of the season's question: he "kept everything".
+3. **#10: the wedding night.** Nathaniel spends it alone at the Tyburn terminus. That's why Tamara is still dressed on the stair before dawn (Ep 9 Sc 2), and why Byron says "Master Nat hadn't come home".
+
+Also: `handoff/` was **kept and added to the map** as a newcomer digest, rather than archived, because the root README sends newcomers there. Its clock line was corrected. The tracker rebuild (#22) is still pending, because there's no Python on this machine. The VOICEPRESS files (#26) are untouched.
+
+---
+
+**Original proposal text follows.** These were proposals answering `review-pass-2026-12-19.md`, and the item numbers match it. Nothing goes into `canon/`, `characters/` or `episodes/` until you approve it. Approve items one by one, or by thread.
 
 The fixes aren't meant to be separate patches. Most of them hang on four threads the season already has. Following those threads closes several holes at once and makes the story tighter rather than just patched.
 

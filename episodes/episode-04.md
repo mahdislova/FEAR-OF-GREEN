@@ -19,12 +19,12 @@
 - **Why Nixon goes to Newgate:** the Frost Killer is his case, and the frost "like gallowglass" sends him to the Newgate register for anyone ever held over green frost. One name: Tobias Marsh, committed for raving about frost under Tyburn.
 - Nathaniel and Alice match the shard to a Works drawing. Jamie could have opened the ornament himself. The Guard discounted that possibility on the strength of Nathaniel's statement. His silence now protects his own lie. Alone, he says it aloud for the first time: Jamie let it out. Why? At the workshop Nathaniel shows Miriam the exterior drawing and asks whether Jamie showed her the ornament. She asks for time. He leaves the drawing with her. The romance warms; Alice reports to Josephine and hates it. As they talk Alice fastens the pearl buttons at Josephine's wrist. One button has left a blue mark on the linen. Josephine rubs at it. Alice says cold water will take it out. Jennie keeps a room over the old dyehouse, and whenever the stair leaks they have to wash that same blue out of their hems. Josephine fetches a little water and lets Alice finish the cuff. Josephine offers the wrist on purpose and holds perfectly still: she is letting her victim's sister touch her. A confession nobody hears.
 - **Grise tests "Miriam".** Grise knows from the street that Alice has been playing her (Ep 3), and she holds the one thing Alice can't afford to lose: the contract. Through Jennie she sends Alice an ultimatum. Bring your sister in to report, or Grise gives Ajax her address. Grise sells to everyone; Alice believes her. Walking Miriam into Grise's room, on Alice's own terms, buys time. Alice sets the terms: daylight, the laundry floor full of women, and she doesn't leave her sister's side. Grise asks for a Vykra report and gets fragments and nonsense. Then she gives a Vykra hand-sign the real Miriam would answer without thinking. The Lost One doesn't. Alice is too new to know what the sign meant. Grise smiles: it isn't Miriam, and it's worth more than anything she's ever sold. She orders Jennie to follow the sisters home. Jennie comes back and says she lost them in the fog. It's her first lie to Grise. Grise sells to Lambrick anyway: a sighting, and the girl who walked them out. The betrayal Alice should have expected from a woman who sells to everyone.
-- **The fog (Alice's first aura moment).** On the way home four bounty men, after the reward on the Frost Killer's bulletin, close on the sisters in a Shadwell alley. Alice puts all four on the cobbles in seconds. Jennie, following on Grise's orders, sees it from the corner. It's why she lies.
+- **The fog (Alice's first edge moment).** On the way home four bounty men, after the reward on the Frost Killer's bulletin, close on the sisters in a Shadwell alley. Alice puts all four on the cobbles in seconds. Jennie, following on Grise's orders, sees it from the corner. It's why she lies.
 - **The audit goes home.** With the sighting, Grise sells Hector back the audit Miriam stole in Ep 1. Hector locks it in his desk and says nothing about what it proves.
 - **Tamara's track.**
   - *Lambrick House, breakfast:* she breaks the engineer's cipher in three lines; their father hands the figures to Hector. "Your sister found them. You'll say them."
   - *Westminster, the gallery:* she slips Hector a card: *Ask the Duke how many days.* He breaks the Duke, and the chamber applauds Hector. She sits with her hands in her lap. The last time she lets him wear her move.
-- **Tag:** Eldgard to Josephine: when the mother dies, they use the child. The audience knows the stakes before the characters do.
+- **Tag:** Eldgard reads the engineer's figures (the engineer sees a yield; Eldgard reads a body) and tells Josephine: when the mother dies, they use the child. The audience knows the stakes before the characters do.
 
 ## Scenes
 
@@ -72,7 +72,7 @@ They come apart like they've been caught. Alice has the knife in her hand before
 
 When Alice is behind the curtain he says it out loud, to nobody. "He let it out. Why?"
 
-In the morning he shows the girl the exterior drawing and asks whether Jamie ever showed her this. She looks at it a long time. "Time," she says. He leaves the drawing with her.
+In the morning he shows the girl the exterior drawing. Her name is on his brother's ticket. He asks whether Jamie ever showed her this. She looks at it a long time. "Time," she says. He leaves the drawing with her.
 
 ### 4. The register
 
@@ -98,7 +98,7 @@ Grise knows this room. If Ajax watches it, sooner or later Alice leads him to th
 
 Noon at the Shadwell laundry. Steam, lye, every woman at the tubs. Grise asks for a Vykra report and gets fragments and nonsense in Miriam's voice. Alice answers for her where she can — and out of stubborn pride, desperate to prove she's as hard as Miriam, drops one boast too many to rattle Grise: *"I lace the mistress's sleeves myself."* Grise files it away without blinking. Then Grise's hand moves on her knee: three fingers, a turn of the wrist. The real Miriam would have answered before she knew she'd seen it. The girl watches the hand with polite interest.
 
-Alice doesn't know what the sign meant. Grise's eyes go to the girl's collarbone, where Miriam had a scar from fourteen, and find clean skin. She smiles. It isn't Miriam. It's worth more than anything she's ever sold. "Go home, girls." When they've gone she nods to Jennie. "Follow them."
+Alice doesn't know what the sign meant. Grise's eyes go to the girl's collarbone, where Miriam had a scar from fourteen, and find clean skin. She smiles. It isn't Miriam. It's worth more than anything she's ever sold. "Go home, girls. Jennie, walk them out." At the door, as the sisters step into the fog, Grise adds, for Jennie alone: "And follow them."
 
 ### 9. The fog
 
@@ -136,4 +136,4 @@ The laundry at dusk. Jennie comes back from the fog. Grise asks where the sister
 
 ### 15. Use the child (tag)
 
-Eldgard's study, night. Josephine stands at the cold grate. The figures are public now. Eldgard tells her what the engineer told him: the mother won't survive the winter. "When the mother dies, we use the child."
+Eldgard's study, night. Josephine stands at the cold grate. The figures are public now. Eldgard has the engineer's figures open. The engineer sees a falling yield. Eldgard reads a body. "At this yield the mother won't see the winter out." He closes the sheet. "When the mother dies, we use the child."

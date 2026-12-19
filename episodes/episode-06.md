@@ -22,7 +22,7 @@
 - Josephine follows up on Alice’s reports through Grise. Grise has tested the returned Miriam herself. Grise reminds her she's been buying her own sentence since Episode 2: "You were the one holding the knife. And you hired her sister." Josephine connects the timing to the escape from the ornament: the sister she hired is living with the face of the girl she killed. She pays to silence Jennie. Open beat: the precise detail Alice believes safe to report.
 - **Two keepers.** Past midnight, home from paying Grise, Josephine sits across the scullery table from Ada mending Nixon's shirts. "Do you ever hate this house, Ada?" "A house doesn't ask to be built, ma'am. It only asks to be swept." Two women outside the Harding blood who sold their families for protection. It makes Ada's stair in Ep 9 cut twice.
 - **Byron's kindness.** "I sat with you after, till you slept, and let you believe you'd dreamed it... It was the only kindness anyone in this house could give you." Then: "You were always enough."
-- **Alice's hunt reaches Grise.** Alice goes into Grise's ledger room the Vykra way, looking for the bridge night. Grise catches her, and finds a knife at her throat (Alice's second aura moment). Grise, out of cruelty, tells her what Miriam paid to join the Vykra: their stepfather, drowned at sixteen. Alice walks home with it.
+- **Alice's hunt reaches Grise.** Alice goes into Grise's ledger room the Vykra way, looking for the bridge night. Grise catches her, and finds a knife at her throat (Alice's second edge moment). Grise, out of cruelty, tells her what Miriam paid to join the Vykra: their stepfather, drowned at sixteen. Alice walks home with it.
 - **Hector knew.** When the cut is announced, Hector looks at the drawer where he locked the Gin Lane audit, and says nothing. The same evening his father needles him: "Your sister had a chair at the Works." "I put her in it." "Did you."
 - **Tamara's track.**
   - *The Works meeting (canon):* she argues for draining the Gin Lane branch first. Eldgard overrules her.
@@ -34,7 +34,7 @@
 
 ### 1. The Works meeting — morning after the toast *(intercut with Sc. 4, The Duke)*
 
-Hector has left the engineer’s figures at Tamara’s place. She reads them while Eldgard asks how many hours cutting the East will buy. The engineer gives him the number. Tamara has a finger beside the same figure on the page. “And when do they come back on?” The engineer waits for Eldgard. Eldgard asks for the next estimate. The engineer turns his page.
+Hector has left the engineer’s figures at Tamara’s place. She reads them while Eldgard asks how many hours cutting the East will buy. The engineer gives him the number. Tamara has a finger beside the same figure on the page, and another on the engineer's pencilled note beside Gin Lane: *fractured district housing*. “Drain that branch before you cut it, or it goes.” Eldgard: “Next estimate.” She tries once more. “And when do they come back on?” The engineer waits for Eldgard. Eldgard asks for the next estimate. The engineer turns his page.
 
 Last night she wanted to hear what went missing from the papers. By the time the meeting ends she understands that nobody has agreed when the East will get its light back. She keeps her copy of the figures. Eldgard makes the decision at the end of the episode.
 
@@ -93,7 +93,7 @@ There's a witness to the bridge. Josephine puts a purse on the ironing board. Gr
 
 Harding House, past midnight. Josephine comes in through the area door from Shadwell with Grise's receipt in her glove and finds the scullery lamp still lit. Ada is at the table mending Nixon's shirts, the way she has every Thursday for twenty years. She starts to rise. Josephine tells her to sit.
 
-Josephine doesn't go up. She sits on the other side of the table in her good coat and watches Ada's swollen fingers work the needle. Forty years under one roof, and neither of them with a drop of Harding blood. Neither of them can say what she's done tonight, or any night.
+Josephine doesn't go up. She sits on the other side of the table in her good coat and watches Ada's swollen fingers work the needle. Forty years under this roof for one of them, thirty for the other, and neither with a drop of Harding blood. Neither of them can say what she's done tonight, or any night.
 
 "Do you ever hate this house, Ada?"
 
@@ -113,7 +113,9 @@ Grise doesn't struggle. She chooses cruelty. "Want to know what your sister paid
 
 ### 10. Left at the chimneys
 
-Nathaniel goes over the Harding roofs the way he and Jamie did as boys. In the street below Nixon doesn't run. He walks. "You always went left at the chimneys." He follows.
+Nathaniel goes over the Harding roofs the way he and Jamie did as boys. At the chimneys he stops and checks the street. It's empty. He's lost the tail. He goes left.
+
+Two roofs on, Nixon is already sitting on a parapet in the snow. He didn't follow. He knew. "You always went left at the chimneys," he says, to nobody. He gets up and goes after him.
 
 ### 11. Edge to edge
 
@@ -137,7 +139,7 @@ She takes her hand back as if it's burned her. She can't take the gentleness, be
 
 "Your mother paid for this. She hired me through Grise the week Jamie was buried, to get close to you and tell her where you went."
 
-He looks at the envelope a long time. "Paid. All of it?"
+He looks at the envelope a long time. His hand goes to his own breast pocket, where Jamie's ticket has been since the funeral, her name on it in a clerk's hand. He doesn't take it out. "Paid. All of it?"
 
 "At first. Never after." Her voice holds, barely. "Before I knew who you were."
 

@@ -34,7 +34,7 @@ Cold opens tell the history in pieces: the crash (Ep 1), Nathaniel's nightmare o
   - Ep 8: Josephine supplies a lead for the arrest.
 
 ## Dartboard: pitched ideas, not committed
-- Every episode opens on a clock card: **THE LIGHT HAS 49 DAYS**, counting down.
+- Every episode opens on a clock card: **THE LIGHT HAS 49 DAYS**, falling faster than the calendar (the full countdown is in `canon/world-and-rules.md`).
 - At the Ep 1 luncheon the engagement is dropped over lunch, and the table stays calm when Jamie asks what would happen if the light went out. That calm is the aura at work. A telegram from Nixon in the east sits face down by Eldgard's plate.
 - The gauntlet misfires because Nathaniel can't fix the part of the design he doesn't understand: the first crack in the imprint.
 - The photograph in Ep 1 has a gap at Eldgard's right hand, left for Nixon.

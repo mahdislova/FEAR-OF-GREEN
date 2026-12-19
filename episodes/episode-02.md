@@ -18,7 +18,7 @@
 - Letters from the darkened east interrupt the convoy. The Duke honours Jamie; the Lanterns lower their crystal lights. Nixon returns to Nathaniel under the mended umbrella. At the wake the Duke privately asks Hector how much coal his sister’s house east of the line will need. Hector sends him to another merchant and learns from the hour of the question that the Duke expects the light to fail. Tamara writes the time on the back of the Narrows tally. Hector sends Ajax to find out what was taken.
 - Two children and a frightened gang give Alice a trail. Miriam’s fighting reflex survives in a body the Lost One is still learning to use.
 - Alice brings her home. The girl’s skin stays cold long after she is dry; Alice blames the river. Ren offers a provisional explanation for the silence and memory loss. The girl chooses Alice for company.
-- Ada feeds Nixon at the wake: “love.” Nathaniel keeps the shard. He watches Eldgard give Nixon the keys, then lies to his friend, knowing the account goes to his father. Tamara and Nixon steal a minute together at the wake.
+- Ada feeds Nixon at the wake: “love.” Nathaniel keeps the shard, and the packet ticket he finds in Jamie's coat: three berths, *J. Harding, M. Bounds, A. Bounds*. He watches Eldgard give Nixon the keys, then lies to his friend, knowing the account goes to his father. Tamara and Nixon steal a minute together at the wake.
 - Josephine burns her Vykra gloves while Grise stitches the knot into Alice’s. Josephine hires Grise to put someone close to Nathaniel. **Grise names Alice in front of her: "Bounds."** Josephine knowingly hires the sister of the girl she killed. Grise sends Jennie with the gloves. Jennie sees Miriam’s face.
 - **Tamara's track.**
   - *The wake:* she takes the Narrows tally from Ajax's hand and writes the hour of the Duke's question (canon). Across the room, Eldgard sees her do it.
@@ -76,6 +76,10 @@ Hector asks whether she still uses the old kitchen range. The Duke says yes. Hec
 
 Tamara turns the Narrows tally over and writes the time on the back. Ajax has been waiting throughout for an answer. Hector finally gives it: find out what was taken before anybody gets hurt trying to recover it.
 
+### 8a. The tea urn
+
+The wake room, a minute later. Tamara is at the urn with the tally in her glove. Eldgard comes for a cup he doesn't want. He saw her take it from Ajax's hand, and he saw her write on it. "Your father has a clever daughter. Does he know?" "He knows my price." "That isn't the same thing." He takes his tea and goes back to his guests. It's the first time a man with power has seen her and not priced her.
+
 ### 9. Alice finds her
 
 The children remember the coat and its buttons. They point Alice to the passage. The boy on the ground insists she threw him one-handed. For the first time all day Alice looks relieved. She knows whom that sounds like. She finds the girl behind a shutter and starts scolding her for disappearing. The familiar face recoils when Alice reaches for her. Alice sits down on the wet flags. After a while the girl takes her sleeve. Alice walks her home that way.
@@ -106,13 +110,13 @@ Josephine unpins the mourning ribbon she tied to Jamie’s bedroom door. It leav
 
 He begins by asking when Jamie’s behaviour changed. Nathaniel tells him Jamie came up to the Exhibition roof to see him after the gauntlet failed. Eldgard wants to know where Jamie went next. Nathaniel snaps: did he ever once ask what Jamie did on that roof? “He went to see if you were all right,” Eldgard says. “I should have gone myself.” It takes the wind out of Nathaniel. Then his father asks again where Jamie went. Even now he needs the answer. Nathaniel walks out.
 
-Back in the study Nathaniel follows Jamie’s last movements for himself. His father’s first question that night was whether Jamie had opened anything. He gets down beside the skirting and finds a shard the sweep missed. He pockets it. Out in the hall, Nixon has arrived for his promised account.
+Back in the study Nathaniel follows Jamie’s last movements for himself. His father’s first question that night was whether Jamie had opened anything. He gets down beside the skirting and finds a shard the sweep missed. He pockets it. Jamie's coat still hangs on the back of the door. In its pocket is a packet ticket for the dawn boat to Southampton, three berths in a clerk's hand: *J. Harding. M. Bounds. A. Bounds.* Jamie was leaving. Nathaniel didn't know. He doesn't know the other two names. He pockets that too. Out in the hall, Nixon has arrived for his promised account.
 
 ### 15. Eldgard’s keys / Nixon’s journal
 
 In the hall Eldgard gives Nixon the keys of the house and the authority to make inquiries for the family. Through the open study door Nathaniel watches his friend take them. Nixon slips the keys into the pocket where he keeps his journal.
 
-Alone with Nixon, Nathaniel answers when his friend asks if Jamie was alive when he reached the study. Then Nixon opens his journal. Was anything disturbed? Nathaniel feels the shard in his pocket and says he saw nothing. Nixon enters it.
+Alone with Nixon, Nathaniel answers when his friend asks if Jamie was alive when he reached the study. Then Nixon opens his journal. Was anything disturbed? Nathaniel feels the shard and the ticket in his pocket and says he saw nothing. Nixon enters it.
 
 ### 16. Josephine commissions Grise
 

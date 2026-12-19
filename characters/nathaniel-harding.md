@@ -8,6 +8,8 @@
 - **What he learns:** the genius he was useful for was never his (Ep 6), and he was always enough without it (Byron). After Ep 7 he can't build alone: two fingers of his working hand are gone, and the lock in Ep 10 takes Alice's hand on his.
 - **Secret he doesn't know he has:** the offspring imprinted him in 1873 with understanding of the ship's technology. His genius was planted. His "nightmare" is a buried memory.
 - **Season mission:** find who killed his brother.
+- **His motive for keeping her:** "My father named the frost in my brother's room before anyone asked him. If the Guard takes her, he gets her first. I want her first." (Ep 3). It runs through the refusal (Ep 5), "before Eldgard sees the record" (Ep 8) and the wheel turned the other way (Ep 10).
+- **The ticket:** Jamie's packet ticket, three berths, *J. Harding, M. Bounds, A. Bounds*, found in Jamie's coat with the shard (Ep 2). Jamie was leaving and never told him. He keeps it from Nixon (Eps 2, 5) and from Alice even at her confession (Ep 6), and gives it to her on the cellar step (Ep 10).
 
 - **Ep 3, the wrong street:** points Nixon's search away from Clerkenwell. He learns he's good at deceiving people: his father's skill.
 
