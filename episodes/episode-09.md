@@ -75,7 +75,7 @@ The Duke reads the warrant where the gatemen can hear: the Harding Charter is su
 
 Hector's carriage has drawn up behind; he has come for the Crown's emergency coal, because there is no other coal. Tamara steps down after him. The clerk opens the box. The Duke hands the contract past Hector, to his sister.
 
-"Miss Lambrick has fed the East for a week on her own name, while the rest of us were pricing it."
+"Miss Lambrick has fed the East through the worst nights of the frost, on her own name, while the rest of us were pricing it."
 
 Hector laughs. "My sister signs nothing without me. I speak for the house."
 

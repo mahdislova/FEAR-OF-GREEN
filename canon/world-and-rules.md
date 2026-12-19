@@ -8,7 +8,7 @@ The light is dying. Morgana has been drained for over a century and is failing. 
 
 **In the east it's already happening.** Nixon reports (Ep 2) village after village frozen in ice, their heat and power source faded. These are the failing light at its edges. Eldgard reads them as the beginning of the end of his power. He always knew this day would come, so he keeps up a front and tries to control the narrative.
 
-**Clock card:** every episode opens on THE LIGHT HAS 49 DAYS (counting down).
+**Clock card (accelerating failure):** every episode opens on the engineers' remaining-light estimate — starting at **THE LIGHT HAS 49 DAYS**, then plunging *faster* than the calendar as the ornament's loss, forced isolation, and Gin Lane's rupture tear the grid apart: `Ep 1: 49 → Ep 2: 43 → Ep 3: 41 → Ep 4: 34 → Ep 5: 31 → Ep 6: 22 → Ep 7: 11 → Ep 8: 6 → Ep 9: 1 → Ep 10: 0`. The accelerating drop turns the title card itself into dread.
 
 ## History
 

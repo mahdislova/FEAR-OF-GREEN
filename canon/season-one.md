@@ -38,7 +38,7 @@ Full beats live in `episodes/`.
 | 4 | The Hearing | The light's failure goes public | The hearing | Eldgard: when the mother dies, use the child |
 | 5 | The Second Statement | Nixon discovers Nathaniel hid the suspected Frost Killer | Nathaniel and Nixon break | Eldgard reads Nixon's journal: "Find her." |
 | 6 | The Remembering | Nathaniel learns what his father did to him | Nathaniel remembers 1873 | The Gin Lane block explodes |
-| 7 | The Girl Who Isn't | Alice and Nathaniel learn the Lost One's truths together; Alice stops Nathaniel | Alice and the Lost One | Alice lets the Lost One go |
+| 7 | The Girl Who Isn't | Alice and Nathaniel learn the Lost One's truths together; Alice stops Nathaniel | Alice and the Lost One | Jennie's messenger: bleeding won't stop; Alice goes anyway |
 | 8 | The Wedding | The child is taken | Nixon: the arrest and the wedding | Morgana: "My child." |
 | 9 | The Break-out | The truth is spoken aloud | Nixon: Ada, Marsh, the Works; the Duke's warrant | Tamara kills Hector in the Gin Lane crater |
 | 10 | Lights Out | The light ends | The pod opens; the light ends | The Lost One stays; half an orange at the dyehouse |
