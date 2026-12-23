@@ -123,7 +123,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <title>Green Gallows Season Tracker</title><style>{CSS}</style></head><body>
 <header><div class="eyebrow">The Green Gallows · Season one</div><h1>Season Tracker</h1>
 <div class="promise">{md(promise)}</div>
-<span class="pill">Generated from canon · {today}</span><span class="pill">Spine provisional</span><span class="pill">Only writer-finalized work is canon</span></header>
+<span class="pill">Generated from canon · {today}</span><span class="pill">Structure locked</span><span class="pill">Development branch, not main</span><span class="pill">Only writer-finalized work is canon</span></header>
 <nav><a href="#secret">The secret</a><a href="#episodes">Episodes</a><a href="#grid">Thread grid</a><a href="#threads">Threads</a><a href="#changes">Five changes</a><a href="#coldopens">Cold opens</a><a href="#cast">Cast</a><a href="#ending">Ending</a><a href="#open">Open questions</a></nav>
 <main>
 <section id="secret" class="prose"><div class="eyebrow">The secret</div><h2>The light is a living thing in a freezer.</h2>{md(section(world, "The engine"))}</section>

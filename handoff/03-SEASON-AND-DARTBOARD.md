@@ -1,64 +1,49 @@
-# The Green Gallows: Season Shape and Dartboard
+# The Green Gallows: Season, Threads and Open Questions
 
-Nothing here is locked except where marked. The season shape was approved as a working spine, but the writer has only been happy with Episode 1 so far. Treat the rest as material for steps 1–4 of the process.
+*Updated 23 December 2026. The season below is locked on the development branch. Full version: `canon/season-one.md`. Scenes: `episodes/`.*
 
-## Provisional spine (ten episodes)
-| Ep | Title | The change |
-| --- | --- | --- |
-| 1 | The Exhibition | The secret gets out: the child escapes, Jamie falls, Miriam dies |
-| 2 | The Wake | Two grieving siblings get missions; Alice takes the contract |
-| 3 | The Frost Killer | Nathaniel takes a side without knowing it; he shelters the sisters |
-| 4 | The Hearing | The light's failure goes public (Lambrick in Parliament) |
-| 5 | Open (title) | Nixon discovers Nathaniel hid the suspected Frost Killer; their first break |
-| 6 | The Remembering | A quiet aftermath. Nathaniel recovers the 1873 memory; the East End is cut off |
-| 7 | The Girl Who Isn't | Alice learns Miriam died; she and Nathaniel hear the Jamie confession together; Alice stops him, sends the Lost One away |
-| 8 | The Wedding | Alice returns by choice; Nathaniel confirms the confession to Nixon; Nixon arrests her before the wedding and Eldgard diverts her escort to the Works |
-| 9 | The Break-out | Ada's death; Nixon frees Marsh; storming the Works; imprint reveal #2 |
-| 10 | Lights Out | Morgana freed, mayhem, the ship, the Lost One stays, Lambrick wins |
+## The ten episodes
+| Ep | Title | The change | It ends on |
+| --- | --- | --- | --- |
+| 1 | The Exhibition | The secret gets out: the child escapes, Jamie falls, Miriam dies | Nathaniel kneels by Jamie |
+| 2 | The Wake | Alice brings the girl home; Nathaniel hides the shard | Jennie at the door |
+| 3 | The Frost Killer | Nathaniel takes a side without knowing it | "I know you." |
+| 4 | The Hearing | The light's failure goes public | When the mother dies, use the child |
+| 5 | The Second Statement | Nixon discovers Nathaniel hid the suspected Frost Killer | "Find her." |
+| 6 | The Remembering | Nathaniel learns what his father did to him | Gin Lane explodes |
+| 7 | The Girl Who Isn't | Alice learns Miriam is dead; she and Nathaniel hear how Jamie died | Alice goes back to the bleeding girl |
+| 8 | The Wedding | The child is taken | Morgana: "My child." |
+| 9 | The Break-out | The truth is spoken aloud | Tamara kills Hector in the crater |
+| 10 | Lights Out | The light ends | The Lost One stays; half an orange |
 
-Cold opens tell the history in pieces: the crash (Ep 1), Nathaniel's nightmare of 1873 (Ep 2), 1873 from the offspring's side (Ep 9), the deal (Ep 4), the sisters' childhood (Ep 7), the Hargrave freeze (Ep 8), the pod closing (Ep 10).
+**Cold opens:** the crash (1), Nathaniel's nightmare (2), the Essex marsh line (3), the deal (4), the Bounds girls under the bed (7), Hargrave freezing (8), the pod closing (10). Episodes 5, 6 and 9 have none.
 
-## Threads and their spacing
-- **Nathaniel and Nixon:** lies in both directions (Ep 3); the first break when Nixon discovers Nathaniel hid the suspected Frost Killer (Ep 5); Nathaniel hears her account beside Alice (Ep 7) and confirms it to Nixon before Nixon leads the raid (Ep 8); the same side but not friends (Ep 9).
-- **The imprints:** the nightmare cold open (Ep 2), Nathaniel's full memory (Ep 6), and the same night from the offspring's side, where Morgana tells the Lost One she sent her (Ep 9).
-- **The sisters:** closeness (Eps 2–6); the Lost One tells Alice who she is, Alice stops Nathaniel restraining her but sends her away (Ep 7); Alice returns by choice, "Nine is the one where we get up" (Ep 8); the choice to stay (Ep 10).
-- **The killer thread, one beat per episode.** This spacing is agreed:
-  - Ep 1: Miriam's fall, a figure in the shadows, Jennie watching.
-  - Ep 2: Josephine burns her gloves.
-  - Ep 2 tag: Jennie sees Miriam alive at Alice’s door. Ep 3: she withholds the bridge account.
-  - Ep 4: Grise forces the visit with Alice's contract, tests "Miriam" with a Vykra hand-sign, sees it fail, and sells Lambrick a sighting. Jennie lies that she lost them.
-  - Ep 5: Alice reports privately to Josephine.
-  - Ep 6: Josephine and Grise ("You were the one holding the knife"). Josephine pays to remove the witness. Grise tells Alice that Miriam drowned their stepfather.
-  - Ep 7: Grise's man comes for Jennie, the Lost One saves her. Jennie names Josephine in Ep 8 after Alice returns.
-  - Ep 6: Alice tells Nathaniel herself that his mother hired her.
-  - Ep 8: Josephine supplies a lead for the arrest.
-
-## Dartboard: pitched ideas, not committed
-- Every episode opens on a clock card: **THE LIGHT HAS 49 DAYS**, falling faster than the calendar (the full countdown is in `canon/world-and-rules.md`).
-- At the Ep 1 luncheon the engagement is dropped over lunch, and the table stays calm when Jamie asks what would happen if the light went out. That calm is the aura at work. A telegram from Nixon in the east sits face down by Eldgard's plate.
-- The gauntlet misfires because Nathaniel can't fix the part of the design he doesn't understand: the first crack in the imprint.
-- The photograph in Ep 1 has a gap at Eldgard's right hand, left for Nixon.
-- The aura is felt as "the quiet." Jamie feels nothing and lies that he does.
-- Alistair's portrait has a painted-out child, the Hargrave survivor.
-- Morgana's voice travels through the lamps; the light dims with her grief.
-- Nathaniel's workshop is a converted bell-foundry in Clerkenwell. A cold-sink at the Lost One's wrist contains her frost.
-- A Christmas crystal market set piece: the tree sings when the Lost One touches it.
-- The Lost One's first kill is one of Ajax's men attacking Alice.
-- Tamara cracks the Harding book in Ep 8 and gives Nixon the Hargrave pages.
-- Marsh: "Hargrave chin," and "Ask the woman with the keys."
-- Minor new characters: Peg the mudlark (a witness), Moss (Ajax's man).
+## The threads
+- **Nathaniel and Nixon:** lies in both directions (3); the break (5); Nathaniel confirms the confession and Nixon makes the arrest (8); they have it out at the yard (8); the same side, not friends (9); one stretcher, two ends (10).
+- **The 1873 night:** the nightmare (2); the full memory (6); Morgana says she sent the child (9).
+- **The sisters:** closeness (2 to 6); the truth, and Alice sends her away (7); Alice returns, "Nine is the one where we get up" (8); the offer and the choice (10).
+- **Alice and Nathaniel:** strangers at his door (3); the burn and the lens (4); she confesses the contract (6); she opens the door for the girl, and he goes (7); "Us" (10).
+- **Josephine and Miriam's death:** one beat an episode, from the gloves (2) to "I chose you so I'd have to look at you" (10).
+- **Hector and Tamara:** she makes the moves and he wears them (4); the Gin Lane audit in his drawer (7); breakfast on her wedding morning (8); the crater (9); the heir paper (10).
+- **The Hargraves:** Marsh's whisper (4); the pages (8); Ada, then Marsh (9); the spectacles (10).
 
 ## Open questions
-- **Ep 3:** the cold open remains open.
-- Ep 5 is titled **The Second Statement**. Byron's secret is dropped.
-- **The writer's plot twist**, mentioned but never given. Ask for it.
-- The tag at the end of Ep 9.
-- Josephine's fate after the finale.
-- The scale and staging of the ship's damage.
-- The chief engineer's name ("Pike" was used in drafts, not agreed).
-- Marsh's arrest date; Nixon's mother's name.
+These are the writer's to answer. Don't fill them in.
+- Does Nathaniel know what opening the pod will call?
+- Marsh's arrest date, and Nixon's mother's name.
 - The Lantern Hymn: keep it, and is it Morgana's lullaby?
-- How the aura's finer rules work.
+- What almost everyone looks like. Most dossiers say "to be written".
+
+## Dartboard: old pitches, never agreed
+None of these is in the season. They're kept so nobody mistakes them for canon.
+- A telegram from Nixon lying face down by Eldgard's plate at the Episode 1 lunch.
+- A family photograph with a gap at Eldgard's right hand.
+- Alistair's portrait with a painted-out child.
+- Morgana's voice travelling through the lamps.
+- Nathaniel's workshop as a converted bell-foundry.
+- A Christmas tree that sings when the Lost One touches it.
+- Marsh: "Ask the woman with the keys."
+- Peg the mudlark and Moss, Ajax's man.
 
 ## Next step
-Step 1 of the process: the season in one sentence and one paragraph, in the writer's words.
+Write scenes. The first is Episode 1, Scene 11: `drafts/claude/episode-01-scene-11-preparation.md`.
