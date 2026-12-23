@@ -34,7 +34,9 @@ It goes into the existing scene after "they have waited out the morning side by 
 
 Nobody mentions the pod, the raid or the light going out.
 
-**Structure and dramatic intention approved by the writer, 23 December 2026.** The wording locks once they accept the changed line about the grates.
+**Structure and dramatic intention approved by the writer, 23 December 2026.** **Wording locked by the writer the same day. No further additions.** It becomes canon only when they file it.
+
+**The writer's qualification:** Nathaniel chooses the rescue. He does not knowingly accept the hospitals' deaths. He understands there's a risk, and the script shouldn't exaggerate what he can foresee.
 
 ### The three fixes
 
@@ -86,7 +88,7 @@ That the hospitals have old grates is still an INFERENCE. The line in this beat 
 - That Lambrick coal is loaded at Tyburn. It's plausible, since Nixon takes the dawn train from that terminus (8.13) and it carries coal (9.2). It's still an addition.
 - That the terminus is a short walk from the gate. The boy's door leads from the weigh clerk's hatch into the draw room (9.7), so it must be close.
 - That the hospitals have grates and no coal. It follows from canon, but nobody has said it before.
-- **The carter, recommended ruling for Stage 4: no consequence.** "It'll keep" means there's no message, so he delivers his tally and nothing else. Tamara never learns that Nathaniel asked. Only he and Alice know there was a chance.
+- **The carter: no consequence (the writer's ruling).** "It'll keep" means there's no message, so he delivers his tally and nothing else. Tamara never learns that Nathaniel asked. Only he and Alice were there, and what she made of it is never stated.
 - **Timing.** The carter must have left the gate before the Duke read the warrant. Otherwise he'd be talking about nothing else, and Nathaniel would know the engineers are due at dusk. So the beat overlaps the start of 9.6, although we see it afterwards. If that small step back in time confuses a reader, the beat should be cut into 9.6 as the carriages arrive.
 
 **The weak point is coincidence:** the right man turns up at the right moment. It's bearable because he's doing his ordinary job in the place that job is done, and because it makes things worse for Nathaniel, not easier.
