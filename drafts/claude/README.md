@@ -9,3 +9,4 @@ Earlier drafts (Episodes 1–4 scenes, the Eps 1–4 atlas, the Episode 1 prose 
 - `season-episode-guide.html`: a clickable, wiki-style episode guide (cold open, plot, tag, characters introduced and present, threads), with each character in their own colour. A view of canon, not canon.
 - `story-verdict.md`: full evaluation of the season (22 Dec 2026): cold-read log, verdict, canon-versus-page gaps, a grade for every scene, root causes and the route to scripts. Review, not canon.
 - `story-verdict-second-read.md`: a second, separately written answer to the same evaluation brief (22 Dec 2026), with a comparison of the two. Review, not canon.
+- `story-verdict-final.md`: **start here.** Settles the two verdicts above into one answer: one fault, seven moves, a cut list, and five questions for the writer (23 Dec 2026). Review, not canon.
