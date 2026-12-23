@@ -67,8 +67,8 @@ These are yours. Anything you decide here is new, and becomes canon only when yo
 
 | Question | What canon gives you |
 |---|---|
-| **Does Tamara already know about the engagement?** | The scene calls him "her future husband" and has them polite "for forty years", which reads as if both know. The continuity file only says she knows *by* Ep 3. **I'd say she knows.** If she doesn't, it's a different scene: he has to tell her, or hide it. |
-| Who brings her across? | Not said. Hector isn't in this episode. Josephine is the hostess. |
+| ~~Does Tamara already know about the engagement?~~ | **Ruled by the writer, 23 Dec: yes.** Nathaniel knows that she knows. Neither can say so in public. Knowing isn't consenting: 8.9 stays the first time either admits they'd have liked to be asked. No romantic intimacy yet. |
+| ~~Who brings her across?~~ | **Ruled by the writer, 23 Dec: Josephine,** as hostess. |
 | Who says the "forty years" idea, if anyone? | It's narration, not a line. It could be spoken, or simply be how they talk. |
 | What is Jamie's speech? | Only that he gives it smiling. Miriam is the only person we see him tell what's coming. |
 | Who is the professor? | Unnamed. Nathaniel wants to impress them. |

@@ -21,3 +21,4 @@ Earlier drafts (Episodes 1–4 scenes, the Eps 1–4 atlas, the Episode 1 prose 
 - `revised-episodes/`: the change log for the revised episodes, `CHANGES.md`, and the copies they were filed from. Filed in `episodes/` on the branch on 23 Dec 2026, so work from there.
 - `episode-07-scenes-09-11-screenplay.md`: screenplay draft of 7.9 to 7.11 (23 Dec 2026). Not canon.
 - `episode-01-scene-11-preparation.md`: what canon fixes and leaves open in 1.11, with a page to write on (23 Dec 2026). No new dialogue or story. Not canon.
+- `episode-01-scene-11-screenplay.md`: first draft of 1.11, Beat A only, with every new fact listed (23 Dec 2026). Not canon.
