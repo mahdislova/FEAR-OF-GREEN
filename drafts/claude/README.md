@@ -16,3 +16,4 @@ Earlier drafts (Episodes 1–4 scenes, the Eps 1–4 atlas, the Episode 1 prose 
 - `development-evidence-audit.md`: evidence and causality audit of the three transformative changes (23 Dec 2026): what canon supports, what is inference, what is proposed, and which Stage 1 to 3 claims are withdrawn. Where it disagrees with Stages 1 to 3, use the audit. Not canon.
 - `development-beat-9-7.md`: proposed decision beat for Ep 9 Sc 7 (Nathaniel chooses not to risk the rescue), its logic test, and which Stage 3 additions are dropped (23 Dec 2026). Supersedes Stage 3 and the audit where they disagree. Not canon.
 - `development-stage-4-architecture.md`: Stage 4, the revised ten-episode architecture with its change log and the approvals it needs (23 Dec 2026). Not canon.
+- `development-stage-5-audit.md`: Stage 5, the causality and continuity audit of the patched Stage 4, with four rulings needed (23 Dec 2026). Not canon.

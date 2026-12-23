@@ -2,6 +2,8 @@
 
 **Not canon.** 23 December 2026. No canon, character or episode file was changed. "7.9" means Episode 7, Scene 9, using the current numbering throughout.
 
+**Locked 23 December 2026,** with the six proposals and two readings approved, and patched the same day after an outside review. Two lines added in that patch still need the writer's yes: 6.3 and 10.2. Later findings are in `development-stage-5-audit.md`.
+
 This is the season as it stands, with only the changes that survived the audit. **There are no new scenes.** Two promised cold opens get staged, and eight scenes are folded into others.
 
 **Labels**
@@ -93,7 +95,8 @@ You've said this is the episode you're happy with, so I've stopped at two.
 | Change | Label |
 |---|---|
 | Fold 3.5 into the opening of 3.6 | FOLD |
-| 3.7a: Alice goes to that door because his address is in her envelope. The paper star stays at the market. | REPAIR |
+| 3.3: the envelope also says whom she reports to: Mrs Harding, by the servants' stair. That explains 4.13. She has no job in the house, and 5.13 depends on that. | REPAIR |
+| 3.7a: Alice knows that door because she has followed him from it since the morning. **The address can't be in the envelope,** because where he goes is what Josephine is paying to find out. The paper star stays at the market. | REPAIR |
 | 3.13: "three doors from his workshop" becomes "in his workshop" | REPAIR |
 
 **The market dead.** Every review says nobody reacts to them. But 3.9 already has Alice tapping out eight beats "to steady her shaking hand". Play that as what it is, and leave the comedy where it stands.
@@ -109,7 +112,8 @@ You've said this is the episode you're happy with, so I've stopped at two.
 | Change | Label |
 |---|---|
 | Fold 4.4 into 4.5 | FOLD |
-| 4.13: play the report that's now summarised. She says a little too much about him. Josephine's eyes stopping on the address stays the last beat. | PROPOSED |
+| 4.9: the fight costs her something. She comes out of it with her knuckles split, which gives 6.13's rag a source. She still wins, because Jennie has to see what she is. | REPAIR |
+| 4.13: play the report that's now summarised. She leaves out the workshop as well as the shard. She says a little too much about him. Josephine's eyes stopping on the address stays the last beat. | PROPOSED |
 
 Leave 4.10 and 4.14 in their present order. Grise had Jennie's name before Jennie came back.
 
@@ -141,12 +145,18 @@ Leave 4.10 and 4.14 in their present order. Grise had Jennie's name before Jenni
 |---|---|
 | Fold 6.6 into 6.7 | FOLD |
 | 6.5: **protect the last paragraph.** "Bring him back. When it's safe." It's the clearest sign the girl wants something for herself. | |
+| 6.3: Eldgard asks Nixon where Nathaniel goes. Nixon says "The Works, mostly." He doesn't mention Clerkenwell. See below. | PROPOSED |
+| 6.11: she's looking for the night Miriam went missing. She can't be looking for a bridge, because nobody has told her about one. | REPAIR |
 | 6.13: leave it as it is. The line saying he's told Alice nothing has to be visible in how he answers her. | |
 | 6.14: word of the cut reaches Tamara in the library too, and she goes to the Works. That gets her to 6.15. | REPAIR |
 
 **A repair I'm withdrawing.** Nathaniel's Thursday isn't broken. He reaches the workshop while Nixon's shift changes (6.6), goes home because only Byron can tell him the truth (6.8), and comes back over the roofs because the tail is on him again (6.12).
 
-**Why doesn't Nixon simply search the workshop?** He knows where it is. In 6.12 "He didn't follow. He knew." **The simplest reading is that he spends Thursday hoping he won't have to say so,** and in 6.13 "he decides". That needs no new scene. It needs your agreement that this is what's happening.
+**Why does nobody search the workshop?** Because his parents don't know he has one. Josephine is paying Alice to find out "where he goes" (2.16), and she's still asking on Wednesday (5.6). Nixon does know. In 6.12 "He didn't follow. He knew." So all Thursday he's keeping it from Eldgard, and hoping he won't have to say so. In 6.13 "he decides".
+
+At present nothing on screen tells us that Eldgard doesn't know. The one exchange in 6.3 does it.
+
+**Two fixes offered for this, and why neither is used.** Byron can't come first (6.8 before 6.6), because Nathaniel asks him about 1873, and he only gets that night back in 6.7. And cutting the rooftop loses "You always went left at the chimneys", which is the friendship in one line.
 
 ### Episode 7: The Girl Who Isn't
 - **Dramatic question:** can Alice love her once she knows who she is?
@@ -158,10 +168,13 @@ Leave 4.10 and 4.14 in their present order. Grise had Jennie's name before Jenni
 
 | Change | Label |
 |---|---|
+| 7.2: Nathaniel takes the cold-sink off the bench as they run. It's what has kept her hand from closing since 3.8. That puts it in his coat for 7.9. | REPAIR |
 | 7.9: put her dossier line on screen. "She never once moved. I would have moved." **It's the plainest statement that she's somebody else.** | RESTORE |
 | 7.11: it's Alice's home, so **Nathaniel is the one who goes.** She's left with the chair she pulled out for him, and the messenger can find her there. 8.5 needs a small change to match. | REPAIR |
 | 7.12: Silas's new figure is on Eldgard's desk. **The cut has cost him half of what was left.** Tamara sees it. He agrees to her terms before she's finished. | PROPOSED |
 | 7.12: two locations. The yard exchange moves to the front steps of Lambrick House. | FOLD |
+
+**Keep the device in 7.9.** Cutting it would break 7.10, which is built on it: "The first time he used the device, he waited for the girl to offer one finger." And he needs no line about how he found the flat. Nixon named "Gin Lane's Bounds room" to his face in 5.13.
 
 **Keep 7.14's cart line,** which the verdict wanted cut. "Has the first cart gone?" is where we learn he thinks about heat. 9.7 depends on it.
 
@@ -211,6 +224,7 @@ This replaces the exchange I'd put in 9.7. **It also explains two things already
 | **9.7: the carter and the pencil** | **LOCKED** |
 | 9.8: the gallery is empty until Eldgard arrives. He leaves the core guard on the stair and comes in alone, as 9.9 already has it. Nobody armed stands watching Alice cut the straps. | REPAIR |
 | 9.8: cut "And the woman on the bridge?" Morgana had nothing to do with Miriam's death. | REPAIR |
+| 9.8: cut "The elder to resist, the younger to understand the lock." With no aura, there's nothing for Jamie to have been made to resist. Morgana says only that her child went to both boys, and left the lock in the younger. 9.1 stays as it is. | REPAIR |
 | 9.9: change who planted the lock, in Eldgard's opening speech only. He found what the child had left in Nathaniel, and buried it. **From "Did you love me, or did you keep me?" onward, nothing moves.** | REPAIR |
 
 **What Nathaniel knows when he gives the pencil back**
@@ -240,7 +254,9 @@ This replaces the exchange I'd put in 9.7. **It also explains two things already
 
 **10.7 completes the consequence. It isn't a punishment.** Empty grates, small yellow flames, people being carried. He works. Nobody accuses him, nobody asks him anything, and the camera doesn't linger on his face to check that he's sorry.
 
-**10.2 stays as written.** So does 10.4: Alice can't know whether the girl has left her, "and neither can we".
+**10.2 changes by one sentence (PROPOSED).** I'd said it should stay as written, and that was wrong. In 9.8 the girl says "If he's going to save me, let him mean it." At present his hand fails before we see that he does. So he falters, he looks at her, and then he sets his left hand to the wheel to open it. *Then* it slips, and Alice says "Us." **The cost:** "the other way" is revealed a few lines earlier. It's worth it, because the decision is then his and the strength is theirs.
+
+**10.4 stays as written:** Alice can't know whether the girl has left her, "and neither can we".
 
 ---
 
@@ -250,7 +266,7 @@ This replaces the exchange I'd put in 9.7. **It also explains two things already
 |---|---|---|
 | Leads | Alice and Nathaniel, equally | Settled by you |
 | 1873 | The child planted the lock. Eldgard found it, was afraid, and buried it. | Working assumption |
-| The aura | Out. "The elder to resist" can stay, meaning he could say no to his father. | Working assumption |
+| The aura | Out, and "The elder to resist" goes with it | Working assumption |
 | The countdown | In, one card per episode. It drops because of what people do, and 7.12 is where we see one of them find out. | Working assumption |
 | Josephine's crime | He learns it in 10.8. Alice tells him in 8.13 that there's something to come. | Working assumption, moved from 9.7 |
 | Alice's suspicion | She's uneasy (3.2) and never asks. **She doesn't know until 7.9.** | Corrected by the audit |
@@ -283,16 +299,20 @@ This replaces the exchange I'd put in 9.7. **It also explains two things already
 | Label | How many | Where |
 |---|---|---|
 | LOCKED | 2 | 9.7, 10.7 (in principle) |
-| REPAIR | 15 | 1.7, 2.12, 3.7a, 3.13, 5.3, 6.14, 7.11, 8.7 (two), 8.11, 9.8 (two), 9.9, 10.6, 10.8 to 10.12 |
+| REPAIR | 20 | 1.7, 2.12, 3.3, 3.7a, 3.13, 4.9, 5.3, 6.11, 6.14, 7.2, 7.11, 8.7 (two), 8.11, 9.8 (three), 9.9, 10.6, 10.8 to 10.12 |
 | RESTORE | 6 | 1.10, Episode 2 opening, 5.13, 7.9, Episode 8 opening, 9.2 |
 | FOLD | 8 | Episodes 2 to 7 |
-| PROPOSED | 6 | 4.13, 7.12, 8.1, 8.13, 9.3 with 9.5, 10.10 |
+| PROPOSED | 8 | Approved: 4.13, 7.12, 8.1, 8.13, 9.3 with 9.5, 10.10. Waiting: 6.3, 10.2. |
+
+**Housekeeping:** take the notes to the reader out of 3.8, 5.9, 8.4, 8.10 and 9.7. Nothing in the story changes.
 
 **Knock-on edits when the files are opened:** the continuity row that says Eldgard put the lock's mind in Nathaniel, the aura rules, "kills by touch" (the market contradicts it), and the line in 8.5 about Nathaniel asking Alice to leave.
 
 ---
 
-## 6. What needs your approval
+## 6. What needed your approval
+
+**All eight items below are approved.** What's waiting now is 6.3 and 10.2.
 
 **The six PROPOSED changes, most important first**
 1. **8.13, the reckoning at the yard.** It's the only change that rebuilds a scene.
