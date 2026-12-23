@@ -1,8 +1,8 @@
 # Revised episodes: change log
 
-**Not canon.** 23 December 2026. These are complete copies of `episodes/` with every approved change made. The originals haven't been touched. Anything not listed here is word for word the same. Scene numbers are unchanged, so a gap in the numbers is a folded scene.
+**Filed in `episodes/` on the development branch, on the writer's instruction, 23 December 2026.** `main` still has the old versions. This is the record of what changed. Work from `episodes/` now, not from the copies in this folder. Anything not listed here is word for word the same as before. Scene numbers are unchanged, so a gap in the numbers is a folded scene.
 
-**Marked \*:** the wording is new and mine, so please read those most carefully. The rest are cuts, moves, corrections, or lines from your own dossiers.
+**Marked \*:** the wording was new and Claude's. The writer read and approved all 14. The rest are cuts, moves, corrections, or lines from your own dossiers.
 
 ## Episode 1
 - 1.7: the ledger can be read. It's Gin Lane, and the housings are fractured. *
@@ -82,8 +82,8 @@
 ## Changed in canon itself
 **Only `canon/season-one.md`, and only "The promise",** as you asked, on this branch. It no longer promises an investigation or a hunt for Jamie's killer.
 
-## Waiting for when you file these as canon
-These still describe the old version. I haven't touched them.
+## Other files that still describe the old version
+The episodes are filed, but these haven't been updated yet.
 - `season-one.md`: "hunts his brother's killer" in the Jamie's death thread, the two imprints thread, the cold-open table (Episodes 5 and 9), and the "Nixon flies Marsh out of Newgate" cell in the grid.
 - `nathaniel-harding.md`: "Season mission: find who killed his brother", "I'd rather you went", and the aura line.
 - `jamie-harding.md`, `eldgard-harding.md`, `alistair-harding.md`, `josephine-harding.md`, `chief-engineer.md`: the aura.

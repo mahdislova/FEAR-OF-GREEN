@@ -12,7 +12,7 @@
 
 **Not in this episode:** Morgana.
 
-- At the Works, declining output costs a shift. Getting the men paid forces the engineer to take the loss to Eldgard, who requests district-cut estimates for tomorrow.
+- At the Works, declining output costs a shift. Getting the men paid forces the engineer to take the loss to Eldgard (Ep 6).
 - Grise's sale brings Ajax to Shadwell. Jennie signs a truthful sighting at the Guard office to protect the sisters’ refuge. Nixon receives her account after delivering Ada’s spectacles to Marsh at Newgate.
 - Josephine summons Alice up the servants' stair, privately, then sends her to watch from the mews and report where Nathaniel goes after dinner. Nathaniel never sees her in the house. The Lost One asks for the workshop to herself. Alice agrees. Tamara offers to announce the engagement before Hector raises Jamie’s study. In return she gets a seat at the next morning’s Works meeting. Nixon hears her make the toast herself. Nathaniel, unaware of Nixon and Tamara’s relationship, finds Alice in the mews afterwards, thinks she came for him, and tells her.
 - Alone, the Lost One sketches the inside of the object from Nathaniel’s exterior drawing. She folds her sketch away. She still cannot account for Jamie’s death.
@@ -28,7 +28,11 @@
 
 ### 1. What Grise sold
 
-*Open cold on immediate danger, not paperwork.* Steam parts in the Shadwell laundry; Ajax stands inside the door with Hector’s money already on the ironing board. Grise gives him exactly what she has: the Frost Killer came here yesterday with her sister, and Jennie walked them out and lost them in the fog. Ajax wants Jennie. Grise calls the girl over in front of the other women and tells her she may take the rest of the day off — selling her best knife across the open floor so every girl at the tubs sees what a customer’s coin buys. Outside, Ajax offers Jennie a blade-edge choice: take him to the woman, or give the Guard a signed account of where she saw her. He can use either.
+*Open cold on immediate danger, not paperwork.* Steam parts in the Shadwell laundry; Ajax stands inside the door with Hector’s money already on the ironing board. Grise gives him exactly what she has: the Frost Killer came here yesterday with her sister, and Jennie walked them out and lost them in the fog. Ajax wants Jennie. Grise calls the girl over in front of the other women and tells her she may take the rest of the day off — selling her best knife across the open floor so every girl at the tubs sees what a customer’s coin buys. Outside, Ajax offers Jennie a blade-edge choice: take him to the woman, or give the Guard a signed account of where she saw her. He can use either. He expects a Vykra to be frightened of the Guard.
+
+At the Guard office he has to wait while she dictates. She gives her own name, the laundry, the day, and the words 'I saw Miriam Bounds.' The desk officer asks if she saw the woman kill anyone. No. She signs. It keeps him away from the sisters tonight, and leaves a record Josephine would pay to bury. The officer sends a copy to the Lantern-Captain at Harding House.
+
+Grise wants to know what the girl signed. Jennie repeats it in front of the women who saw Grise hand her over. Grise sends her back to work. At the wash tubs the other women make room for her.
 
 ### 2. The men on the night shift
 
@@ -36,15 +40,13 @@
 
 ### 3. A prisoner reads the paper
 
-Before the family dinner Nixon makes the gaoler open Marsh’s cell and delivers Ada’s spectacles as promised. Marsh notices Works grit in the newspaper fold — and before unfolding it, squints straight through the bars at Nixon’s belt. *"Still wearing their keys, boy?"* As a boy he carried those same returns up from the draw room in a Hargrave servant’s apron. With the glasses on, he can finally read yesterday’s hearing for himself. He asks Nixon to leave him the page with the district figures. Nixon does. Outside, the gaoler records the gift under Nixon’s name. A small visit has made their acquaintance a matter of record. Back at Harding House, Byron chips his ring carrying in a tray. Eldgard turns the old green stone toward Byron’s palm, the way it was issued to sit for a guard of the core. Byron wears it to finish the service.
+Before the family dinner Nixon makes the gaoler open Marsh’s cell and delivers Ada’s spectacles as promised. Marsh notices Works grit in the newspaper fold — and before unfolding it, squints straight through the bars at Nixon’s belt. *"Still wearing their keys, boy?"* He nods at the returns. “I carried those up from the draw room as a boy. Hargrave apron and all.” With the glasses on, he can finally read yesterday’s hearing for himself. He asks Nixon to leave him the page with the district figures. Nixon does. Outside, the gaoler records the gift under Nixon’s name. A small visit has made their acquaintance a matter of record. Back at Harding House, Byron chips his ring carrying in a tray. Eldgard turns the old green stone toward Byron’s palm, the way it was issued to sit for a guard of the core. “It’ll close round you once, Byron. Don’t waste it on a tea tray.” Byron wears it to finish the service.
 
 ### 4. The workshop, before dinner
 
 Alice has been sent for. She is still finding things to put within her sister’s reach when the Lost One asks for an evening to herself — tucking one trembling, frost-rimmed finger behind her sleeve before Alice turns around. Alice takes the hint. The Lost One listens until Alice's footsteps clear the alley stair, then locks the latch, moves the chair back where she likes it, and spreads Nathaniel’s drawing on the bench.
 
-### 5. Jennie takes the second offer
-
-At the Guard office, Ajax waits while Jennie dictates a statement. She gives her own name, the laundry, the day, and the words 'I saw Miriam Bounds.' The desk officer asks if she saw the woman kill anyone. No. Ajax thought the choice of going to the Guard would frighten a Vykra into leading him to the girl. Jennie has chosen a public room where he has to accept the terms he offered. Her signature keeps him away from the sisters tonight and leaves a record Josephine would pay to bury. The officer sends a copy to the Lantern-Captain at Harding House.
+She turns the sheet over. The reverse is blank. She takes a fresh sheet, lays it alongside and draws the curve she remembers facing her. Side by side, the sheets show opposite surfaces of the same wall. She folds hers small enough to keep. The exterior drawing stays in plain view.
 
 ### 6. The dressing room
 
@@ -71,14 +73,6 @@ Tamara stands before the steward can call for quiet. Nathaniel is still chewing 
 Hector draws a chair up beside his for the conversation about the Works. Nixon sees him do it. “Congratulations, Tamara.”
 
 She takes the chair.
-
-### 8. Two drawings
-
-Alone at the bench, the Lost One turns the sheet over. The reverse is blank. She takes a fresh sheet, lays it alongside and draws the curve she remembers facing her. Side by side, the sheets show opposite surfaces of the same wall. She folds hers small enough to keep. The exterior drawing stays in plain view.
-
-### 9. A bill for the lights
-
-Silas brings Eldgard the idle-shift sheet for countersignature while the table is being cleared. He wants the men paid. Eldgard signs. For tomorrow he wants two estimates: the hours they can buy by stopping the Works, and the hours they can buy by cutting a residential district. Silas must put both in writing. Outside the dining room he hears the footmen carrying in another course. He folds the signed wage sheet separately, to deliver to his men first. Alone at the cleared table, Eldgard takes out a blunt pencil and draws one calm circle around **Gin Lane** on the rough district sheet. The cut itself remains his decision in Episode 6.
 
 ### 10. The assurance
 
@@ -112,13 +106,9 @@ She reaches up and straightens his collar, the exact way Ada does. "That's what 
 
 Nathaniel comes out into the mews for air and finds Alice in the cold by the carriage lamps. He thinks she has come for him. She lets him think it, and it is half true. He starts telling her how wretched the announcement was. She has to ask what was announced. He tells her about Tamara. Alice asks when he first heard. He could say the families have only just made it public. Instead he gives her the day: lunch, before the Exhibition. She has been listening to him talk about Jamie for days, and that lunch has come up before. She turns his collar up against the cold, then stops herself and lets go of it. He asks her to wait while he finds Nixon.
 
-### 12. A witness for sale
-
-Ajax returns to Shadwell with Jennie. Grise wants to know what the girl signed. Jennie repeats her statement in front of the women who saw Grise hand her over. Grise cannot punish her for telling the customer precisely what he paid to learn without showing them all how little her protection is worth. She sends Jennie back to work. At the wash tubs the other women make room for her. Ajax leaves with a name to give Hector and no address.
-
 ### 13. The second statement
 
-The copy from the Guard office is on Nixon’s desk when Nathaniel produces the shard. Jamie's ticket stays in his other pocket. Nixon lets him finish. Then he unfolds Jennie’s statement and asks whether the woman she named was the woman Nathaniel helped at the market. A parish check already came back blank: Gin Lane's Bounds room has been cold for three days, and Josephine keeps Alice off the Harding staff ledger. Nathaniel owns his part in her escape. He refuses to give her whereabouts. Nixon now has two people willing to put their names to seeing the woman, and neither saw her kill Jamie. He opens his journal to a clean page. “Was Jamie alive when you reached him?” Last time he asked, his pen was down. Nathaniel waits for him to finish writing.
+The copy from the Guard office is on Nixon’s desk when Nathaniel produces the shard. Jamie's ticket stays in his other pocket. Nixon lets him finish. Then he unfolds Jennie’s statement and asks whether the woman she named was the woman Nathaniel helped at the market. A parish check already came back blank: Gin Lane's Bounds room has been cold for three days, and Josephine keeps Alice off the Harding staff ledger. Nixon takes the search map out from under the statement and turns it round. The pencil line still runs along the old drains to Gin Lane. “That’s where you’d look,” he says. Twenty men. Nathaniel owns his part in her escape. He refuses to give her whereabouts. Nixon now has two people willing to put their names to seeing the woman, and neither saw her kill Jamie. He opens his journal to a clean page. “Was Jamie alive when you reached him?” Last time he asked, his pen was down. Nathaniel waits for him to finish writing.
 
 ### 14. The empty chair
 

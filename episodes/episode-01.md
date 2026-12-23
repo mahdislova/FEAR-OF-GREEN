@@ -71,7 +71,7 @@ Miriam drops through. Four men, then three. The fourth comes at her from behind 
 
 ### 7. The laundry
 
-The Shadwell laundry. Miriam hands Grise the ledger and keeps the purse. Grise turns the ledger's pages and smiles at what she reads. Then she looks at Alice the way she looks at good linen. "Your sister's quick." Miriam steps between them. "Keep your hands off her."
+The Shadwell laundry. Miriam hands Grise the ledger and keeps the purse. Grise turns the ledger's pages. It's a private audit: the Ring under Gin Lane, housing by housing, and beside one after another the word *fractured*. She smiles at what she reads. Then she looks at Alice the way she looks at good linen. "Your sister's quick." Miriam steps between them. "Keep your hands off her."
 
 After they've gone, Grise opens a letter sealed in plain black wax. Someone wants a son kept at home and will pay to know where he's going tonight. Grise calls Jennie over from the tubs. "Follow Miriam."
 
@@ -86,6 +86,8 @@ The Wapping packet office, dusk. Miriam pays for three berths on the dawn boat t
 ### 10. A child in a box
 
 A hired coach near Blackwood Bridge. Jamie climbs in out of the rain. Miriam shows him the tickets and puts his in his coat pocket herself. He tells her what he's going to do. The house will be empty during the Exhibition. On his father's desk there is a glass box with something alive inside it. He's going to break it, let it go, and meet her on the bridge at midnight. She asks what it is. "A child," he says. "I think it's a child."
+
+She asks if it's the only one. He takes a while to answer. "There's the mother. Under the Works. I can't, Miriam. The whole of London would go dark."
 
 ### 11. The Exhibition
 
@@ -123,6 +125,6 @@ We see a struggle in the dark, and then only Miriam's fall. A figure in the shad
 
 Under the Thames, Miriam sinks, blood rising from her side. A streak of cold light comes down through the black water and finds her too late to save her. Her lips move: *Go back for my sister.* The light goes into her. Her eyes open in the dark water.
 
-Harding House. Nathaniel comes in with his gauntlet case and finds the hall full of constables. He puts his bare palm on the banister. It's ice. Byron comes down from the landing. "Sir. Don't go up." Nathaniel goes up. The study door is open. Jamie is on the rug, still breathing.
+Harding House. Nathaniel comes in with his gauntlet case and finds the hall full of constables, putting their notebooks away. They believe Jamie is gone. He puts his bare palm on the banister. It's ice. Byron comes down from the landing. "Sir. Don't go up." Nathaniel goes up. The study door is open. Jamie is on the rug, uncovered, where they left him. He is still breathing.
 
 Cut between them: Miriam turning in the river, Nathaniel crossing the study. He kneels by his brother, bleeding out.

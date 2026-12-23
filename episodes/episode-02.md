@@ -16,7 +16,7 @@
 - Grise, who knows Miriam is dead, tells Alice her sister ran off and left her, and offers her the knot. Jennie watches Alice swear at the laundry. Grise tells Alice to collect her gloves in the morning.
 - **The Duke's word.** Before the service, in the vestry, Eldgard asks his old friend to tell the Lords the eastern failures are a fault in the lines, temporary, being mended. "You're asking me to be wrong in public, so you don't have to be." "Will you?" "For Jamie. Not for the light." Two hours later the same Duke privately asks Hector about coal: we know what Hector doesn't yet.
 - Letters from the darkened east interrupt the convoy. The Duke honours Jamie; the Lanterns lower their crystal lights. Nixon returns to Nathaniel under the mended umbrella. At the wake the Duke privately asks Hector how much coal his sister’s house east of the line will need. Hector sends him to another merchant and learns from the hour of the question that the Duke expects the light to fail. Tamara writes the time on the back of the Narrows tally. Hector sends Ajax to find out what was taken.
-- Two children and a frightened gang give Alice a trail. Miriam’s fighting reflex survives in a body the Lost One is still learning to use.
+- Two children and a frightened gang give Alice a trail. Miriam’s fighting reflex survives in a body the Lost One is still learning to use, and Alice is there to see it.
 - Alice brings her home. The girl’s skin stays cold long after she is dry; Alice blames the river. Ren offers a provisional explanation for the silence and memory loss. The girl chooses Alice for company.
 - Ada feeds Nixon at the wake: “love.” Nathaniel keeps the shard, and the packet ticket he finds in Jamie's coat: *J. Harding — three berths* (no other names; Jamie was leaving with two people and never told him). He watches Eldgard give Nixon the keys, then lies to his friend, knowing the account goes to his father. Tamara and Nixon steal a minute together at the wake.
 - Josephine burns her Vykra gloves while Grise stitches the knot into Alice’s. Josephine hires Grise to put someone close to Nathaniel. **Grise names Alice in front of her: "Bounds."** Josephine knowingly hires the sister of the girl she killed. Grise sends Jennie with the gloves. Jennie sees Miriam’s face.
@@ -27,6 +27,14 @@
 - **Tag:** Alice reaches for her gloves. Jennie doesn’t let go.
 
 ## Scenes
+
+### 0. The shadow (cold open)
+
+A nursery at night. A boy of five gets out of bed for the cart he has left on the rug. He made it himself, out of cotton reels. He's on his knees with it when the water in the glass by his bed goes white and stops moving.
+
+Something has slipped into the room. It has no shape he can find the edge of. He sees eyes as limitless as the sky.
+
+A shriek.
 
 ### 1. Funeral convoy / river steps
 
@@ -70,10 +78,6 @@ At the graveside the Lanterns uncover their crystal cores. Each turns a cut coll
 
 Nathaniel stays while the chairs are folded. Rain stops hitting his collar. Over his head one rib of the umbrella is bound with white thread where he mended it himself. He shifts sideways to give Nixon his share of the cover before he even looks up. They stand there. When Nathaniel finally turns, Nixon folds him into a hug and gets them both wet.
 
-### 7. The covered passage
-
-Local boys see a soaking woman who cannot tell them whose coat she is wearing. One blocks the passage. Another catches her sleeve. Before she has found a word he is on the flags, winded, and she is standing exactly as Miriam would stand after a throw. She studies her hands. His friends start toward her. She runs. No frost; everyone gets back up.
-
 ### 8. Hector and the Duke
 
 The Harding radiators have barely warmed the wake room. During the reception, Ajax brings Hector the broken tally from the Narrows. He wants permission to take his men down there tonight. Tamara sees the Duke crossing the room toward her brother and quietly takes the tally from Ajax. To anybody watching, the Duke is coming to offer condolences to another family friend.
@@ -90,9 +94,17 @@ Tamara turns the Narrows tally over and writes the time on the back. Ajax has be
 
 The wake room, a minute later. Tamara is at the urn with the tally in her glove. Eldgard comes for a cup he doesn't want. He saw her take it from Ajax's hand, and he saw her write on it. "Your father has a clever daughter. Does he know?" "He knows my price." "That isn't the same thing." He takes his tea and goes back to his guests. It's the first time a man with power has seen her and not priced her.
 
-### 9. Alice finds her
+### 9. The covered passage
 
-The children remember the coat and its buttons. They point Alice to the passage. The boy on the ground insists she threw him one-handed. For the first time all day Alice looks relieved. She knows whom that sounds like. She finds the girl behind a shutter and starts scolding her for disappearing. The familiar face recoils when Alice reaches for her. Alice sits down on the wet flags. After a while the girl takes her sleeve. Alice walks her home that way.
+The children remember the coat and its buttons. They point Alice to the covered passage, and she gets to the mouth of it as it happens.
+
+Local boys have found a soaking woman who cannot tell them whose coat she is wearing. One blocks the passage. Another catches her sleeve. Before she has found a word he is on the flags, winded, and she is standing exactly as Miriam would stand after a throw.
+
+For the first time all day Alice looks relieved.
+
+The girl studies her hands. The boy's friends start toward her. She runs. No frost; everyone gets back up.
+
+Alice finds her behind a shutter and starts scolding her for disappearing. The familiar face recoils when Alice reaches for her. Alice sits down on the wet flags. After a while the girl takes her sleeve. Alice walks her home that way.
 
 ### 10. Tea after the burial
 
@@ -104,15 +116,13 @@ Nixon asks if, before he goes, Nathaniel will take him through the night Jamie d
 
 ### 11. The Bounds room, afternoon
 
-Dry clothes, a towel, too many questions. Alice first takes the silence for Miriam’s usual refusal to explain herself. Then she offers two shifts and asks which scratches. The girl patiently watches Alice’s mouth even after Alice has finished asking. Alice remembers the shift on the pillow. She helps her into it. Her thumb brushes Miriam's collarbone where the old scar from fourteen should sit — and finds pale, unbroken skin, no mark at all, no wound in her side either. For half a second Alice blinks in the dim lamplight, then blames her own tired eyes. The skin under her hands is still cold, though the girl has been dry for an hour. Alice chafes her arms and blames the river. Then she fetches a coat and takes her straight to Ren.
+Dry clothes, a towel, too many questions. Alice first takes the silence for Miriam’s usual refusal to explain herself. Then she offers two shifts and asks which scratches. The girl patiently watches Alice’s mouth even after Alice has finished asking. Alice remembers the shift on the pillow. She helps her into it. Her thumb brushes Miriam's collarbone where the old scar from fourteen should sit — and finds pale, unbroken skin, no mark at all, no wound in her side either. For half a second Alice blinks in the dim lamplight, then blames her own tired eyes. The skin under her hands is still cold, though the girl has been dry for an hour. Alice chafes her arms and blames the river. Then she sends down the street for Ren.
+
+Ren, an underground healer, lets Alice do the talking until the girl reaches past her for a dry towel. Ren slides it within reach and waits for her to take it. A knock or fright could account for lost speech and missing memories, Ren says; pieces may come back in familiar company. Alice wants to know if Miriam recognizes her. When Alice stands to pay, the girl shifts along the bed to stay beside her. “She wants you here,” Ren says.
 
 ### 12. Nixon and Tamara, service yard
 
-Tamara is writing on the back of the Narrows tally. Nixon sets his cold tea beside it. She turns the tally face down. She has noticed his hands shaking since he came in from the east. She pours him a fresh cup, closes her fingers over his around it and waits until he can hold it steady. He asks if she’ll be here tomorrow. She gives him a time before his shift. At the sound of her father’s voice in the passage she lets go. “Your tea, Captain.”
-
-### 13. Ren’s rooms
-
-Ren, an underground healer, lets Alice do the talking until the girl reaches past her for a dry towel. Ren slides it within reach and waits for her to take it. A knock or fright could account for lost speech and missing memories, Ren says; pieces may come back in familiar company. Alice wants to know if Miriam recognizes her. When Alice stands to pay, the girl shifts along the bench to stay beside her. “She wants you here,” Ren says. Alice takes her home.
+Tamara is writing on the back of the Narrows tally. Nixon sets his cold tea beside it. She turns the tally face down. She has noticed his hands shaking since he came in from the east. She pours him a fresh cup, closes her fingers over his around it and waits until he can hold it steady. He asks if she’ll be here tomorrow. She gives him a time before his shift. At the sound of her brother’s voice in the passage she lets go. “Your tea, Captain.”
 
 ### 14. The parents / the study
 
@@ -120,7 +130,9 @@ Josephine unpins the mourning ribbon she tied to Jamie’s bedroom door. It leav
 
 He begins by asking when Jamie’s behaviour changed. Nathaniel tells him Jamie came up to the Exhibition roof to see him after the gauntlet failed. Eldgard wants to know where Jamie went next. Nathaniel snaps: did he ever once ask what Jamie did on that roof? “He went to see if you were all right,” Eldgard says. “I should have gone myself.” It takes the wind out of Nathaniel. Then his father asks again where Jamie went. Even now he needs the answer. Nathaniel walks out.
 
-Back in the study Nathaniel follows Jamie’s last movements for himself. His father’s first question that night was whether Jamie had opened anything. He gets down beside the skirting and finds a shard the sweep missed. He pockets it. Jamie's coat still hangs on the back of the door. In its pocket is a packet ticket for the dawn boat to Southampton, in a clerk's hand: *J. Harding — three berths.* No other names. Jamie was leaving with two people and never told his brother. He pockets that too. Out in the hall, Nixon has arrived for his promised account.
+He goes into Jamie's room and shuts the door behind him. Jamie's coat still hangs on the back of it. In its pocket is a packet ticket for the dawn boat to Southampton, in a clerk's hand: *J. Harding — three berths.* No other names. Jamie was leaving with two people and never told his brother. He pockets it.
+
+In the study Nathaniel follows Jamie’s last movements for himself. His father’s first question that night was whether Jamie had opened anything. He gets down beside the skirting and finds a shard the sweep missed. He pockets that too. Out in the hall, Nixon has arrived for his promised account.
 
 ### 15. Eldgard’s keys / Nixon’s journal
 
@@ -148,4 +160,4 @@ Josephine sees the Vykra knot in memory, curling to ash in her grate. For one be
 
 ### 17. Jennie at the door
 
-Dusk. Alice opens the door to Jennie. She is still explaining what Ren said when she notices Jennie hasn’t come in. Jennie holds out the gloves — blue dyehouse pigment crusted faintly under her thumbnail against the white cuff. From her place in the doorway we see the face she last saw going over the rail. The girl edges toward Alice. Alice reaches for the gloves. Jennie doesn’t let go.
+After dark. Alice opens the door to Jennie. She is still explaining what Ren said when she notices Jennie hasn’t come in. Jennie holds out the gloves — blue dyehouse pigment crusted faintly under her thumbnail against the white cuff. From her place in the doorway we see the face she last saw going over the rail. The girl edges toward Alice. Alice reaches for the gloves. Jennie doesn’t let go.

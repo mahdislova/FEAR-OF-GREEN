@@ -1,6 +1,6 @@
 # Episode 9 — The Break-out
 
-**Cold open:** 1873, the offspring's side. Jamie's room first.
+**Cold open:** None. Straight in, on Ada and the transfer papers.
 
 **In short:** Nixon kills Ada to protect the break-out, frees Marsh from Newgate and storms the Works with Nathaniel and Alice. Eldgard makes his case, and the one question his son asks goes unanswered. Across town the war for the Lambrick chair ends in the snow at Gin Lane.
 
@@ -21,8 +21,8 @@
 - **Opening:** the servants' stair. Ada is on her way to report Nixon. The lamp smashes. After Ada dies, Nixon rights the lamp out of the habit of saving her a job. He has promised to carve on Sunday.
 - At Newgate Marsh tells Nixon he is his uncle. He can get them into the Works by freight and stop the draw. Nixon breaks him out with Ada's blood on his cuffs.
 - **The Duke's warrant, in person:** the Charter suspended; Royal Engineers in the vaults at dusk. The Crown's coal goes to Tamara in front of her brother. "Whose name is on the East's carts?" (Ep 4's question, returned.) Their father's runner reaches the gate before the Duke's carriage has left it: Lord Lambrick has sent for his lawyer, and for Tamara, tonight. Hector orders the hit before he's home.
-- **Imprint reveal #2:** Morgana tells the Lost One she did what she was told: both boys, both seeds. "Did I love you because I was made to?" Alice answers the old way: "You're mine." (Ep 10 corrects it.)
-- **Eldgard's case, with numbers.** He comes alone because the lock answers only the mind he put in Nathaniel; he needs his son willing. "Did you love me, or did you keep me?" "Yes." Then Nathaniel: "A son, or the lock?" Morgana's palm hits the glass before the answer.
+- **Imprint reveal #2:** Morgana tells the Lost One she did what she was told: she went to both boys, and left the lock in the younger. "Did I love you because I was made to?" Alice answers the old way: "You're mine." (Ep 10 corrects it.)
+- **Eldgard's case, with numbers.** He comes alone because the lock answers only what the child left in Nathaniel; he needs his son willing. "Did you love me, or did you keep me?" "Yes." Then Nathaniel: "A son, or the lock?" Morgana's palm hits the glass before the answer.
 - **Marsh dies at the wheel,** unseen, and jams it with his body. **Byron comes back** through the core guard's stair and talks half the guard down.
 - **Tamara's track.**
   - *The servants' stair:* she finds Nixon over Ada and takes the lamp. "Go. Whatever you're doing, go now." Love: she saves him. Power: she holds his worst act for ever.
@@ -32,15 +32,11 @@
 
 ## Scenes
 
-### 1. The elder first (cold open)
-
-1873, the offspring's side. Harding House at night, seen from inside something with no body: pipes, warm walls, sleeping heartbeats. Its mother's voice is in it, faint, from far below the city. *The elder first.* A door with a nine-year-old behind it. Jamie Harding is awake, reading by a candle he isn't supposed to have. He looks up at the cold coming under the door, and he isn't afraid.
-
 ### 2. The servants' stair
 
 Before dawn, Harding House. Nixon checks the first departure against his transfer papers. From the doorway Ada can read the destination upside down. He folds them into his coat and leaves the room without the usual word to her. She listens to his steps on the servants' stair. Then she picks up her lamp.
 
-Nixon is halfway down the servants' stair when he sees lamplight above him, turning toward Eldgard's rooms. Ada read the destination upside down. He goes back up two at a time and catches her on the landing. He takes her arm. She turns to call up the stair toward Eldgard's rooms. He puts his hand over her mouth to stop the shout. She twists against it. The lamp smashes. She goes down the stairs, all of them, and lies still on the flags.
+Nixon is halfway down the servants' stair when he sees lamplight above him, turning toward Eldgard's rooms. Ada read the destination upside down. He goes back up two at a time and catches her on the landing. He takes her arm. He asks her for one night. She touches his cheek. “I’m saving you, love. We’re not them. We were never going to be them. We’re Hargraves.” She turns to call up the stair toward Eldgard's rooms. He puts his hand over her mouth to stop the shout. She twists against it. The lamp smashes. She goes down the stairs, all of them, and lies still on the flags.
 
 He goes down after her. At the bottom she draws one last ragged breath. Hearing footsteps on the upper landing — knowing the only train leaves at dawn — Nixon checks the transfer papers in his coat instead of calling a doctor. By the time Tamara reaches the flags, Ada is still. Out of the habit of saving her a job, he rights the lamp. He has promised to carve on Sunday. He stands there with the lamp in his hands and her blood on his cuffs.
 
@@ -48,11 +44,11 @@ Tamara is at the top of the stair, still dressed. Her husband never came home. S
 
 *Edit cue — grief buffer:* hold eight silent seconds at the bottom of the stair as Tamara shuts the door on Nixon leaving into predawn snow. Match-cut Ada's cooling blood on Nixon's white cuff → Nixon tightening a damp leather cuff on the rattling Newgate coal train, staring at the fogged glass without blinking.
 
-### 3. The tower drops
+### 3. Whose brother
 
 Nixon reaches Marsh by the morning train. Through the cell door he asks if the old freight entrance still opens. “Where do you think they brought the dirt out?” Marsh used to go in with the empty wagons. Each cleaning day he stood ankle-deep in green silt waiting for the wheel that stopped the draw. Nathaniel asked for a way in. Here is a man who can also stop the machine. Only after Nixon opens the door does Marsh tell him whose brother he is.
 
-The relief order catches them in the glazed transfer tower. The gaoler sends the entire occupied tower dropping past the galleries to its lock bay. Through the glass Nixon sees a different tier of astonished faces at every floor. He throws a tether around a falling orderly and hauls him inside. That costs them the landing. They come out at the bottom on the condemned moving stair.
+The relief order catches them on the landing. A bell starts, and the gaoler shuts the gate to the transfer tower. That leaves the condemned moving stair.
 
 
 ### 4. Jennie gives her name again
@@ -64,9 +60,9 @@ After the first prison train leaves, Jennie returns to the district Guard desk. 
 
 ### 5. The hill face
 
-The stair shudders under Marsh. He lifts his foot on the familiar beat. Nixon misses it. A flight of steps folds flat and the two men slide out onto the exposed freight terrace. Above them an entire patrol clears the parapet on leap-boosters. For one glorious second the guards hang against the snow. Then the chase is on.
+The stair shudders under Marsh. He lifts his foot on the familiar beat. Nixon misses it. A flight of steps folds flat and the two men slide out onto the exposed freight terrace. Above them lamps are coming on along the parapet, and men are shouting down for a light.
 
-A Lantern’s crystal bomb shatters into a jagged, smoking slag-glass barrier across the terrace, spitting rock and green sparks. A second catches the front of an empty ore wagon. Nixon takes Marsh onto the back as the boosters streak level with them. Ahead, the rails end over the chalk drop. Nixon boosts across to a patrol wing hanging in its cliff cradle. For a moment Marsh thinks his nephew has left him. Then Nixon comes back *up* beneath the falling wagon, heavy waxed canvas tearing on a rail bolt, brass ribs groaning, and Marsh drops into the harness hard enough to crack his breath against Nixon's chest. The wagon falls away. They hit the valley mud tumbling, bruised and choking on wet chalk. Seen from across the valley, Newgate is a whole hill of lit windows at the edge of London, with two men clawing up out of its shadow.
+An empty ore wagon stands on the incline. Nixon lifts Marsh over the side, gets in after him and kicks out the chock. There is no brake on it worth the name. It goes down through the cutting, iron screaming, with the old man’s head held down against Nixon’s chest, and where the rails turn at the bottom it doesn’t. They crawl out of the valley mud bruised and choking on wet chalk. It is all over Nixon’s hands. It hasn’t covered the cuffs. Seen from across the valley, Newgate is a whole hill of lit windows at the edge of London, with two men clawing up out of its shadow.
 
 
 ### 6. The warrant
@@ -95,18 +91,40 @@ Ajax has carried Hector's coat for eleven years. He watched Tamara spell his dea
 
 ### 7. The boy’s door
 
-They land beside the valley freight line and ride the returning empties to Tyburn. Nathaniel and Alice are waiting at the terminus. He spent his wedding night on its bench; she came at first light from Jennie's empty room, and they have waited out the morning side by side without saying much. When Nixon steps off the wagon, the two friends hold one four-second silence: Nathaniel sees the faint rust-brown smear on Nixon's cuff and doesn't ask; Nixon sees Nathaniel's bound two-fingered hand and doesn't apologize. Then, as Marsh checks the weigh clerk's hatch, Alice and Nathaniel have their first real minute since Ep 7's door. Nathaniel's dead gauntlet (the one Jamie held on the Ep 1 roof) hangs unbuckled on his good left arm; his wrapped right hand can't close the strap. Without apologizing, Alice steps in, cinches the buckle tight, and holds on one beat longer than needed. He doesn't look at her. *"Jamie turned this in his hands the night he died. If I turn that wheel, the thing that killed him walks out free."* She doesn't excuse it. *"Then decide who you're turning it for."*
+They walk to the valley freight line and ride the returning empties to Tyburn. Nathaniel and Alice are waiting at the terminus. He spent his wedding night on its bench; she came at first light from Jennie's empty room, and they have waited out the morning side by side without saying much.
 
-Marsh finds his old height mark behind the weigh clerk’s hatch. His hand remembers the catch above it. He takes them through to the draw room and winds the cleaning wheel until the green silt settles. The extraction stops. The reserve lamps come on. They have bought time to reach the captive child. Opening Morgana’s pod still takes Nathaniel and the Lost One. The assault, imprint and Eldgard confrontation follow in this episode. 
+On the next siding a Lambrick carter is filling sacks from a coal wagon. He sees the wedding coat and touches his cap to Miss Lambrick's husband.
+
+"Where's that going?" Nathaniel asks.
+
+"East, sir. All of it."
+
+"None for the hospitals?"
+
+"They heat off the light, sir. Those grates haven't seen coal in years."
+
+Nathaniel looks up at the green lamp over the platform. "Could she send them some?"
+
+"If you ask her. She'd have it there by dark." The carter totals his tally and holds out the pencil. "This goes to her own hand. She's only round at the gate. With your father."
+
+Nathaniel has already taken the pencil, left-handed. He looks along the wall towards the gate. Then he gives it back.
+
+"It'll keep."
+
+The carter shoulders his sack and goes. Alice has watched all of it. Nathaniel doesn't look at her.
+
+When Nixon steps off the wagon, the two friends hold one four-second silence: Nathaniel sees the faint rust-brown smear on Nixon's cuff and doesn't ask; Nixon sees Nathaniel's bound two-fingered hand and doesn't apologize. Then, as Marsh checks the weigh clerk's hatch, Alice and Nathaniel have their first real minute since the door of her flat. Nathaniel's dead gauntlet (the one Jamie held on the roof) hangs unbuckled on his good left arm; his wrapped right hand can't close the strap. Without apologizing, Alice steps in, cinches the buckle tight, and holds on one beat longer than needed. He doesn't look at her. *"Jamie turned this in his hands the night he died. If I turn that wheel, the thing that killed him walks out free."* She doesn't excuse it. *"Then decide who you're turning it for."*
+
+Marsh finds his old height mark behind the weigh clerk’s hatch. His hand remembers the catch above it. He takes them through to the draw room and winds the cleaning wheel until the green silt settles. The extraction stops. The reserve lamps come on. They have bought time to reach the captive child. Opening Morgana’s pod still takes Nathaniel and the Lost One. 
 
 
-### 8. Both boys, both seeds
+### 8. Both boys
 
 The silt gallery runs under the draw-room floor toward the pod. Marsh knows it in the dark; he cleaned it as a boy. At the grate he stops and goes back to hold the wheel: if it turns again, the draw starts. The others come up into the chamber.
 
-Morgana hangs in her pod, failing. Beside it, in the second set of restraints, is the Lost One. The core guard line the gallery above. Nixon puts himself between them and the others.
+Morgana hangs in her pod, failing. Beside it, in the second set of restraints, is the Lost One. The gallery above is empty. Nixon doesn't like it. He puts himself at the foot of the stair.
 
-With the draw stopped, Morgana is strong enough to speak. Her voice arrives in every head in the room, each in its own language. Her child did what she was told: both boys, both seeds. The elder to resist, the younger to understand the lock. And the woman on the bridge?
+With the draw stopped, Morgana is strong enough to speak. Her voice arrives in every head in the room, each in its own language. Her child did what she was told. She went to both boys, and in the younger she left the lock.
 
 The Lost One looks at Alice. "Did I love you because I was made to?"
 
@@ -116,9 +134,9 @@ Alice is sawing at the straps. "I don't care whose plan it was. You're mine." Th
 
 ### 9. Yes
 
-The gallery door opens. Eldgard comes in alone and unarmed, the night ledger under his arm. He tells the guard to stay where they are. He hasn't come to take his son. He's come to ask him.
+The gallery door opens. Eldgard comes in alone and unarmed, the night ledger under his arm. He tells the core guard to stay on the stair. He hasn't come to take his son. He's come to ask him.
 
-"Alistair dissolved the manual key in acid a hundred years ago — Tamara's page proved it last night. He built the lock to answer one mind, and I put that mind in you, Nat. I'm sorry for how. The transfer needs the lock turned, and only you can turn it." Then he makes his case with numbers: how many die in one winter without the light, and which go first. The children's ward at Saint Bartholomew's on candles inside four hours. The Shadwell pumps stopping, and the river cellars flooding. Every figure is true. It should sound right, because it partly is.
+"Alistair dissolved the manual key in acid a hundred years ago. I learned that last night, from Tamara's page. So the lock answers one mind, and it's yours, Nat. That child left it in you when you were five. I found it there, and I was afraid of it, and I buried it. I'm sorry for how. The transfer needs the lock turned, and only you can turn it." Then he makes his case with numbers: how many die in one winter without the light, and which go first. The children's ward at Saint Bartholomew's on candles inside four hours. The Shadwell pumps stopping, and the river cellars flooding. Every figure is true. It should sound right, because it partly is.
 
 Nixon steps into the light with Ada's blood on his cuffs. "Did you love me, or did you keep me?"
 
@@ -168,7 +186,7 @@ He looks past her. "Ajax— why?"
 
 Tamara crouches so her brother can see her face. She takes his wrist and does up the cuff he left undone, the way she did on her wedding morning.
 
-"I'd have found, and you'd have said, and I'd have clapped. I never asked for the chair. I asked to live in the house." Her voice doesn't rise. She lays the open audit — *Gin Lane* — gently on his chest.
+"I'd have found, and you'd have said, and I'd have clapped. I never asked for the chair. I asked to live in the house." Her voice doesn't rise. She holds the open audit where he can see it — *Gin Lane* — until she is sure he has. Then she puts it inside her coat.
 
 He tries to speak. She waits, politely, the way he taught her to wait in a negotiation. Nothing comes.
 

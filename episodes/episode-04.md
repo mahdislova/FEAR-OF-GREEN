@@ -74,11 +74,9 @@ When Alice is behind the curtain he says it out loud, to nobody. "He let it out.
 
 In the morning he shows the girl the exterior drawing of the ornament. Her frost matches the ice on Jamie's banister; he asks whether she has ever seen this. She looks at it a long time. "Time," she says. He leaves the drawing with her.
 
-### 4. The register
-
-Guard headquarters. The Frost Killer is Nixon's case. The frost at the market was green-white, "like gallowglass", and Nixon goes to the Newgate register for anyone ever held over green frost. One name in fifteen years: Tobias Marsh, committed for raving about frost under Tyburn.
-
 ### 5. Newgate
+
+The Frost Killer is Nixon's case. The frost at the market was green-white, "like gallowglass", and the Newgate register has one name in fifteen years held over green frost: Tobias Marsh, committed for raving about frost under Tyburn.
 
 The prison train climbs the great chalk hill at the city's edge, the cell galleries cut into the face above the freight line. From the glazed transfer tower Nixon watches relief guards drop to the valley on heavy patrol wings — waxed canvas cracking over brass ribs, scarred leather straps biting their shoulders. The lead man hits the gravel hard, skidding onto one knee and spitting chalk dust before getting back up. On the way to Marsh's landing the moving stair sticks. Every prisoner lifts a foot at the same instant. Nixon doesn't.
 
@@ -104,7 +102,7 @@ Alice doesn't know what the sign meant. Grise's eyes go to the girl's collarbone
 
 A Shadwell alley, fog off the river. Four dockers step out of a doorway. One holds up the Guard's bulletin with the Frost Killer's description and the reward. They want the girl.
 
-Alice puts her sister behind her. The first man reaches. She breaks his wrist. The second swings a cosh and she's inside it; his knee goes. The third gets a hand in her collar and goes face-first into the wall. The fourth runs. It's over before the streetlamp has finished flickering.
+Alice puts her sister behind her. The first man reaches. She breaks his wrist. The second swings a cosh and she's inside it; his knee goes. The third gets a hand in her collar and goes face-first into the wall. The fourth runs. It's over before the streetlamp has finished flickering. The skin has split across her knuckles. She winds a rag round them.
 
 At the corner Jennie stands with her back to the bricks. She has seen what Alice is. She has seen who Alice is protecting.
 
@@ -128,7 +126,21 @@ Eldgard finds the Duke unpinning his chain of office. "You said it for Jamie." "
 
 ### 13. Two buttons
 
-Harding House. Alice reports on Nathaniel's day and leaves out the shard. She fastens the pearl buttons at Josephine's wrist. One has left a blue mark on the linen. Josephine rubs at it. Cold water will take it out, Alice says. Jennie keeps a room over the old dyehouse, and whenever the stair leaks they have to wash that same blue out of their hems. Josephine fetches a little water and holds her wrist out again, perfectly still, while Alice finishes the cuff. Hold one beat too long on Josephine rinsing the stain: her eyes stop moving. She has just banked the address.
+Harding House. Alice reports while she fastens the pearl buttons at Josephine's wrist.
+
+"He doesn't sleep. He doesn't eat unless it's put in front of him. He's burned both his arms on one of his machines, and he wouldn't let go of it."
+
+"You were close enough to see his arms."
+
+"It's what you're paying for, ma'am."
+
+"I'm paying to know where he goes."
+
+"He walks. I'm still learning it."
+
+She has left out the shard. She has left out the workshop.
+
+She goes on with the buttons. One has left a blue mark on the linen. Josephine rubs at it. Cold water will take it out, Alice says. Jennie keeps a room over the old dyehouse, and whenever the stair leaks they have to wash that same blue out of their hems. Josephine fetches a little water and holds her wrist out again, perfectly still, while Alice finishes the cuff. Hold one beat too long on Josephine rinsing the stain: her eyes stop moving. She has just banked the address.
 
 ### 14. Lost them
 

@@ -8,15 +8,27 @@
 
 **Foreground:** Nixon keeps his word to Jamie’s brother, carries the ring at Tamara’s wedding, and discovers what his signature has allowed Eldgard to do.
 
-**Background:** Jennie tells Alice who killed Miriam. Josephine uses Alice’s confidence. Tamara secures the East’s coal and decides how much of Alistair’s book each man gets to see.
+**Background:** Hargrave, as the cold open. Jennie tells Alice who killed Miriam. Josephine uses Alice’s confidence. Tamara secures the East’s coal and decides how much of Alistair’s book each man gets to see.
 
 **Not in this episode:** Ajax, Grise, Byron, the chief engineer.
 
 ## Scenes
 
+### 0. Hargrave (cold open)
+
+c. 1780. The village of Hargrave, before dawn. No wind. A dog stops barking. In one house after another the fire goes down, and nobody gets up to see to it.
+
+First light. Alistair Harding comes along the street with his lantern, though he doesn't need it now, and tries the doors. Frost has sealed most of them. The last one opens. Among the blankets a child is sitting up, awake, with its hand on somebody's sleeve.
+
+He looks at it for some time. Then he takes off his coat, wraps the child in it, and carries it out past the other houses.
+
 ### 1. One chair *(06:30, Shadwell)*
 
-At first light Alice reaches Jennie’s room above the old dyehouse. The bleeding has eased. The Lost One sits in the only chair. Alice asks whether it takes two to sit here as well. The girl makes room. “Nine is the one where we get up,” Alice says. Neither gets up just yet. For a while they sit as badly and as comfortably as they did in Nathaniel’s workshop.
+At first light Alice reaches Jennie’s room above the old dyehouse. The bleeding has eased. The Lost One sits in the only chair. Alice asks whether it takes two to sit here as well. The girl makes room. “Was she alone?” Alice says. The girl didn't get to answer, last night.
+
+“She said, go back for my sister.” The girl looks down at her hands. “There were hands, on the rail. I can't see whose.”
+
+“Nine is the one where we get up,” Alice says, after a while. Neither gets up just yet. For a while they sit as badly and as comfortably as they did in Nathaniel’s workshop.
 
 ### 2. Jennie at the basin
 
@@ -28,7 +40,7 @@ At Harding House Nathaniel finds Nixon laying out his dress uniform. He tells hi
 
 ### 4. The blue hem *(08:00, Mayfair)*
 
-As Alice comes in, Josephine notices the blue on her hem. “Still coming through the stair at Jennie’s?” Alice catches Josephine’s glance a half-second too late and looks down. The trap from Ep 4 just snapped shut, and Alice set it herself. She sent the girl to Jennie's because it was the one address nobody had, and she gave it away over a cuff. Josephine calmly sends her downstairs to press the veil and fetch the wedding flowers. By the time Alice is on the stairs, a maid is already on her way to Nixon with the dyehouse address on Josephine’s visiting card.
+As Alice comes in, Josephine notices the blue on her hem. “Still coming through the stair at Jennie’s?” Alice catches Josephine’s glance a half-second too late and looks down. The trap has just snapped shut, and Alice set it herself. She sent the girl to Jennie's because it was the one address nobody had, and she gave it away over a cuff. Josephine calmly sends her downstairs to press the veil and fetch the wedding flowers. By the time Alice is on the stairs, a maid is already on her way to Nixon with the dyehouse address on Josephine’s visiting card.
 
 ### 5. The dyehouse stairs / Two buttons *(08:45 Shadwell → 09:20 Mayfair)*
 
@@ -38,7 +50,7 @@ As Alice comes in, Josephine notices the blue on her hem. “Still coming throug
 
 Below the open window, heading out toward the chapel, Tamara is helping Nathaniel into his coat. She pulls his good sleeve too hard and his shirt cuff disappears. He tries to shake it out and knocks her hat crooked. They both laugh. Alice smiles before she remembers where she is. Josephine catches the smile. “You love him, don’t you?” Alice lets go of her wrist. “Did Miriam see you coming?”
 
-Josephine watches Nathaniel straighten Tamara’s hat. “He used to laugh like that with Jamie.” Alice looks out again despite herself. Josephine says, more quietly, “You thought there might be a place for you here. I paid for the hours you had with him, Alice. He knows that now.” For a moment all Alice can hear is Nathaniel asking her to leave last night. “He knows because I told him.” Josephine turns from the garden. “When?” Alice lets the question hang as long as Josephine let hers. Her hand closes around the knife in her pocket. “Did my sister see you?”
+Josephine watches Nathaniel straighten Tamara’s hat. “He used to laugh like that with Jamie.” Alice looks out again despite herself. Josephine says, more quietly, “You thought there might be a place for you here. I paid for the hours you had with him, Alice. He knows that now.” For a moment all Alice can hear is Nathaniel going down her stair last night. “He knows because I told him.” Josephine turns from the garden. “When?” Alice lets the question hang as long as Josephine let hers. Her hand closes around the knife in her pocket. “Did my sister see you?”
 
 `09:30` — Jennie arrives breathless at the open door. “Nixon took her. He said Newgate. She asked me to find you.” Alice keeps her eyes on Josephine. “She asked for me?” Jennie nods. Alice leaves the knife in her pocket. Halfway down the stairs she hears the dressing-room door close. She still hasn’t got her answer. She takes Jennie’s hand for the last few steps. They hurry to the station.
 
@@ -50,7 +62,7 @@ Jennie points out the carriage in the yard. From the inquiries window the girl c
 
 ### 7. The vestry
 
-Tamara gives Nixon several pages cut from Alistair’s book. She tells him they concern his family. When she leaves to find Hector, he reads how Hargrave froze, what the Hardings keep under the Works, and what happened to the survivors who spoke. He finds a reference to Marsh’s boyhood work in the draw room. He folds the pages into his coat.
+Tamara gives Nixon several pages cut from Alistair’s book. She tells him they concern his family. She leaves to find Hector. Somebody is calling for the ring. He folds the pages into his coat unread.
 
 ### 8. Before the bells
 
@@ -74,13 +86,17 @@ Eldgard’s signed transfer order reaches the station while the couple sign the 
 
 Nixon writes a counterorder on the back of his place card and calls over the Guardsman at the door. The man takes it, then sees Eldgard standing behind his captain. “Whose order am I carrying, sir?” Nixon hears himself answer, “Mine.” The man stays where he is. Across the table Josephine puts down her glass. Everybody at breakfast has heard.
 
-Nathaniel asks his father what business the Works has with Jamie’s case. Eldgard doesn’t answer. He doesn’t have to: Nathaniel remembers what the girl told him about her mother’s pod. Beside him Tamara’s gloved fingers press the folded cipher sheet hard against her ribs beneath the lace. She opens her mouth — almost tells him about the pod, and about what opening it will call. Across the table Eldgard’s eyes drop half an inch to the faint ink smudge on the white thumb of her bridal glove. The only warning he needs to give: *you're in this with me now.* She swallows the words, keeps her bride’s smile for the guests — and for half a second her eyes lock straight with Alice's across the breakfast hall as Alice bolts for the station, neither woman speaking, a Season 2 war already signed in silence. Nathaniel and Alice run for the station. At noon the carriage passes through the gate. They reach the yard in time to see the lieutenant closing it.
+Nathaniel asks his father what business the Works has with Jamie’s case. Eldgard doesn’t answer. He doesn’t have to: Nathaniel remembers what the girl told him about her mother’s pod. Beside him Tamara’s gloved fingers press the folded cipher sheet hard against her ribs beneath the lace. She opens her mouth — almost tells him about the pod, and about what opening it will call. Across the table Eldgard’s eyes drop half an inch to the faint ink smudge on the white thumb of her bridal glove. The only warning he needs to give: *you're in this with me now.* She swallows the words, keeps her bride’s smile for the guests — and for half a second her eyes lock straight with Alice's across the breakfast hall as Alice bolts for the station, neither woman speaking. Nathaniel and Alice run for the station. At noon the carriage passes through the gate. They reach the yard in time to see the lieutenant closing it.
 
 Inside the carriage the girl recognizes the Works through the slat. She asks the guard whether Alice knows where to come. He looks down at the amended order. There are two destinations on it and nobody to notify. He folds it again. She keeps watching the road until the doors close behind them.
 
 ### 11. The empty ring box
 
-Nixon starts after them. In the empty chapel Tamara catches his sleeve. She asks him to stay. For years they have found a room and an hour somewhere. She still wants that hour. Nixon puts the empty ring box into her hand. She lets go of his sleeve. “I’ve been kept my whole life,” he says. He takes the Hargrave pages to Ada.
+Nixon starts after them. In the empty chapel Tamara catches his sleeve. She asks him to stay. For years they have found a room and an hour somewhere. She still wants that hour. Nixon puts the empty ring box into her hand. She lets go of his sleeve. “I’ve been kept my whole life,” he says.
+
+When she has gone he sits down in the front pew and takes out the pages. He reads how Hargrave froze, what the Hardings keep under the Works, and what happened to the survivors who spoke. The last sheet is a drawing, in Alistair’s hand: a freight entrance, and the way in from it to the draw room. An old man in Newgate carried returns up from there as a boy.
+
+He takes the pages to Ada.
 
 ### 12. Ada’s Sunday boy
 
@@ -88,7 +104,25 @@ Nixon lays the Hargrave pages on the table where Ada folds the household linen. 
 
 ### 13. The first train
 
-Nixon finds Nathaniel and Alice at the empty yard. Alice asks where the freight goes into the Works. Nixon unfolds the Hargrave pages on the gatepost. There is Marsh’s old duty beside the freight entrance. The upland prison railway runs only one guarded relief train a day — at first light — and the chalk valley roads are iced shut after dark. He sends them to the terminus to meet him; he will take the dawn train for Marsh.
+Nixon finds Nathaniel and Alice at the empty yard. He is still in his dress jacket.
+
+“You told me to get her to Newgate before your father saw the record,” he says to Nathaniel. “You knew why.”
+
+“Yes.”
+
+“You didn’t say.”
+
+Alice is looking at Nathaniel. “It was you told him about Jamie.”
+
+“I told him what she told us.” He turns on Nixon, because it’s easier. “Nobody had that address. How did you find her?”
+
+“Your mother sent me her card.”
+
+“I gave it her,” Alice says. “On Tuesday. I was doing up her cuff. I didn’t know I’d done it.” She makes herself go on. “There’s something else, about your mother. I’ll tell you when we’ve got the girl out.”
+
+He wants to ask. They can all see it. “When we’ve got her out,” he says.
+
+Nobody apologizes. Alice asks where the freight goes into the Works. Nixon unfolds the Hargrave pages on the gatepost and puts his finger on the entrance. Marsh went in and out of it as a boy. The upland prison railway runs only one guarded relief train a day — at first light — and the chalk valley roads are iced shut after dark. He sends them to the terminus to meet him; he will take the dawn train for Marsh.
 
 Nathaniel doesn't go home. It's his wedding night. He spends it on a bench at the Tyburn terminus with the dead gauntlet in his lap, waiting for a train that won't come till morning. Alice goes back to Jennie's empty room and sits in the one chair.
 

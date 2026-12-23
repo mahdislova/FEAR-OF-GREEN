@@ -17,12 +17,12 @@
 - **Act One.** The East End is freezing. At Gin Lane bodies lie in the torn-open houses, across the road and on the washhouse racks. The shell around Byron flakes away. He recognizes Nell by her bare feet and finds the old man’s tin against his knee. A relief clerk asks him for the names of the dead. The Harding butler knows just one. He spends the morning finding people who can give him the others. When the Hardings blame the Frost Killer, he gives the survivors his own name as a witness: the green came up through the floor before the girl arrived. The Hardings blame the Frost Killer; mobs form. The massacre repeats, smaller. In the riot, Grise's man comes for Jennie. The crowd carries the Lost One clear of the danger. She looks back and sees Jennie pinned where the crowd has left her. Stay with Jennie long enough for her to see the girl reach safety, stop, and come back for her. Jennie watched Miriam go over the rail. Now she has to take that same hand through a fold of coat and let herself be pulled free. Jennie can't look at her.
 - **The middle: the shared reveal.** Alice brings home what Grise told her about their stepfather. The Lost One confirms it from Miriam's memory, then tells Alice the truth: Miriam died at the bridge; the person before her entered Miriam's body and carries her memories. "You're not her." "Why do I love you so much?" Alice asks whether Miriam was alone at the end. The girl starts to answer, then sees Nathaniel in the doorway. She asks him to stay. What she can remember of Jamie belongs to him too. She tells them how he opened the ornament for her, how hungry she was, and what she did to the boy who let her out. Nathaniel waits for the part where somebody tried to help his brother. She has reached the end. Nathaniel asks whether Jamie was still calling for him when she left. She cannot tell him. When he reaches for the device, the girl tells him where the Hardings will put her if he gives her up: in her mother’s pod. He saw the way in as a boy in 1873. He remembers enough to be frightened of believing her. “Alice. Hold her still.”
 - **The door.** The first time he used the device, he waited for the girl to offer one finger. This time Alice opens the door. “This room’s on their list. Jennie’s isn’t. Go to Jennie. Tell her I sent you.” The girl picks up Alice’s coat as well as her own. For a second Alice lets her hold it. Then she takes it out of her hands and hangs it back on the peg. “I need you to go.” She goes alone. Nathaniel gets as far as Alice. To follow he would have to pull her out of the doorway. He hears the last footstep downstairs and lowers his hand.
-- **After she goes.** “You could see what it was doing to her,” Nathaniel says. “Could you see what it was doing to me?” Alice says yes. “And you opened the door.” “I did.” Alice draws up a chair. “I can stay a bit.” He looks at the coat on the peg. She stayed for him, and right now he can’t bear to be grateful for it. “I’d rather you went.” She takes her coat. After she’s gone, he sits in the chair she pulled out.
+- **After she goes.** “You could see what it was doing to her,” Nathaniel says. “Could you see what it was doing to me?” Alice says yes. “And you opened the door.” “I did.” Alice draws up a chair for him. “Stay a bit.” He looks at the coat on the peg. She stayed for him, and right now he can’t bear to be grateful for it. “I’d rather go.” He goes. Alice is left in Miriam’s room, alone.
 - **That night.** Jennie opens her door expecting Alice. The girl stands there alone. “She said you’d let me in.” Jennie takes the wet coat. There’s only one chair. She gives it to the girl and sits on the floor against the door. At Harding House Nathaniel hears Tamara’s terms: the marriage on Saturday will secure coal for the East. “Tell Tamara I’ll be there. Has the first cart gone?” He waits for an answer about the cart before he goes upstairs.
 - **The overnight step.** Before dawn Jennie sends word: the girl is bleeding from the nose and won't stop. It's the cost of the cold she used to save Jennie, and to save Nathaniel. Alice asks the messenger whether the girl wanted her sent for. He doesn’t know. She goes anyway.
 - **Tamara's track.**
   - *Eldgard's study, then the sickroom:* the East is freezing. She comes with her family's coal and her own terms: coal to the East tonight, the wedding Saturday. Eldgard agrees. At Lambrick House their dying father makes Hector hand her the delivery orders himself: "Your terms. Your carts." She glimpses the Gin Lane audit in his drawer. Then, alone, her father: "Hector will have it. He's the one they'll follow. You'll be the one who keeps him alive." From tonight the East's coal moves on her orders.
-  - *The yard:* Hector, seeing the carts off: "You'll have Mayfair, and I'll have the pits... we take the room we're given." Tamara: "You take the room you're given, Hector. I'm measuring the foundations." He laughs, and puts his arm round her.
+  - *The front steps:* Hector, seeing the carts off: "You'll have Mayfair, and I'll have the pits... we take the room we're given." Tamara: "You take the room you're given, Hector. I'm measuring the foundations." He laughs, and puts his arm round her.
   - *The rented room, the fight:* "You chose this." "I chose the East getting coal tonight. The rest came with it." "The rest is me." He has laid the coat she relined on the bed between them. She doesn't answer. She holds it out. He takes it, because it's freezing.
 
 ## Scenes
@@ -35,7 +35,7 @@ c. 1878, the Reach. Under an iron cot, nine-year-old Alice and thirteen-year-old
 
 The workshop, the morning after Gin Lane. Sleet on the glass. Nathaniel has hardly slept; the 1873 night is still in his hands. Alice is at the window. A Lantern lands on the roof opposite. Then another. Nixon followed Nathaniel here.
 
-Nathaniel gets the sisters out through the back, into the frozen East End. No lamps anywhere. The Lanterns move along the roofs above them.
+Nathaniel takes the cold-sink off the bench and gets it into his coat. He gets the sisters out through the back, into the frozen East End. No lamps anywhere. The Lanterns move along the roofs above them.
 
 ### 3. The throw
 
@@ -83,11 +83,13 @@ She walks home through an East End with no lamps, holding her sleeve to her nose
 
 She has no key. Miriam's key is at the bottom of the river. So she sits down on the top step with her back to the door, facing the place where the washhouse was, the way a child waits for a sister who is late. She pulls Miriam's red mittens on, though she isn't cold, and puts her bleeding face on her knees.
 
-That's where Alice finds her an hour later, coming home from Ren's with what Grise told her still in her mouth. Alice stands on the landing below and looks at her for a long time. Then she climbs past her, unlocks the door and leaves it open. After a while the girl gets up and comes in.
+That's where Alice finds her an hour later, coming home from Ren's with what Grise told her still in her mouth. In the street she stopped once and looked at the place where the washhouse was. Then she came in. Alice stands on the landing below and looks at her for a long time. Then she climbs past her, unlocks the door and leaves it open. After a while the girl gets up and comes in.
 
 ### 9. You're not her
 
-The Bounds room. Alice tells her what Grise told her about their stepfather. The Lost One confirms it from Miriam's memory, then tells Alice the truth: Miriam died at the bridge; the one before her entered Miriam's body and carries her memories.
+The Bounds room. Alice tells her what Grise told her about their stepfather. The Lost One confirms it from Miriam's memory. "Eight posts, Alice. She counted them with you. She never once moved. I would have moved."
+
+Then she tells Alice the truth: Miriam died at the bridge; the one before her entered Miriam's body and carries her memories.
 
 "You're not her."
 
@@ -107,11 +109,17 @@ She goes alone. Nathaniel gets as far as Alice. To follow he would have to pull 
 
 ### 11. After she goes
 
-"You could see what it was doing to her," Nathaniel says. "Could you see what it was doing to me?" Alice says yes. "And you opened the door." "I did." Alice draws up a chair. "I can stay a bit." He looks at the coat on the peg. She stayed for him, and right now he can't bear to be grateful for it. "I'd rather you went." She takes her coat. After she's gone, he sits in the chair she pulled out.
+"You could see what it was doing to her," Nathaniel says. "Could you see what it was doing to me?" Alice says yes. "And you opened the door." "I did." Alice draws up a chair for him. "Stay a bit." He looks at the coat on the peg. She stayed for him, and right now he can't bear to be grateful for it. "I'd rather go."
+
+He goes. She hears him on the stair, slow, with the wrong hand on the rail.
+
+The chair is where she put it. Alice stands beside it, in Miriam's room, and nobody else is there. Hold on her.
 
 ### 12. Her terms
 
-Eldgard's study. The East is freezing. Saturday's wedding is already set on the chapel calendar; Tamara holds it hostage with her own terms: Lambrick coal rolls east *tonight*, on her signature, or she doesn't walk down the aisle tomorrow. Eldgard agrees.
+Eldgard's study. Silas's new figure is on the desk, and beside it Eldgard has done the sum twice. The cut was meant to buy time. It has cost him half of what was left. Tamara reads it upside down.
+
+The East is freezing. Saturday's wedding is already set on the chapel calendar; Tamara holds it hostage with her own terms: Lambrick coal rolls east *tonight*, on her signature, or she doesn't walk down the aisle tomorrow. Eldgard agrees before she has finished.
 
 Lambrick House, the sickroom. Lord Lambrick has had himself propped up to hear it. Hector stands at the foot of the bed; he expected to make this deal himself. Their father listens to Tamara's terms without interrupting, then turns his head on the pillow.
 
@@ -129,7 +137,7 @@ Hector goes down to see the carts off. Their father keeps hold of Tamara's wrist
 
 He lets go. She tucks the blanket round his knees, the way the nurse never does it properly, and goes out with the orders under her arm.
 
-The Lambrick yard, after dark. The first carts are loading under torches. Hector is at the gate in his good coat, watching Ajax climb up onto the lead cart. He hears his sister come down the steps and doesn't turn round.
+The front steps of Lambrick House, after dark. The first carts are drawn up in the street under torches. Hector is at the bottom in his good coat, watching Ajax climb up onto the lead cart. He hears his sister come down the steps and doesn't turn round.
 
 "He's a Harding, Tam. A second son with ink on his cuffs." He sounds almost kind. "But you'll have Mayfair, and I'll have the pits. That's a fair split. Father always says we take the room we're given."
 
