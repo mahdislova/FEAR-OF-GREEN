@@ -4,11 +4,11 @@
 
 ## The promise
 
-**We follow Nathaniel Harding as he hunts his brother's killer, choosing the people in front of him over the family that made him, until he must decide whether London's light is worth a child in a freezer.**
+**We follow Nathaniel Harding as he discovers what his family has built. Without knowing it, he is sheltering what his brother died setting free. He chooses the people in front of him over the family that made him, until he must decide whether London's light is worth a child in a freezer.**
 
-Under it: **Alice Bounds learns her sister is dead from the thing that loves her like one, until she must let it choose.**
+Under it: **Alice Bounds tries to recover a sister who is no longer there. She hears the truth from the one who wears her sister's face and loves her like one, and in the end she must let her choose.**
 
-The audience's pleasure: an investigation, a forbidden intimacy, and dread that keeps climbing.
+The audience's pleasure: knowing what he is sheltering before he does, a forbidden intimacy, and dread that keeps climbing.
 
 **The season's question:** *is keeping someone the same as loving them?* The pod keeps Morgana to drain her; the ornament kept her child; Nathaniel's cold-sink keeps the Lost One's cold in. The Hardings keep the light, a Hargrave, the West. Alice holds on; Nixon was kept; Josephine killed to keep her son home. The ending answers it: the Lost One stays because she was free to leave.
 

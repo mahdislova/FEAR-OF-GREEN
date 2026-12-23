@@ -18,3 +18,5 @@ Earlier drafts (Episodes 1–4 scenes, the Eps 1–4 atlas, the Episode 1 prose 
 - `development-stage-4-architecture.md`: Stage 4, the revised ten-episode architecture with its change log and the approvals it needs (23 Dec 2026). Not canon.
 - `development-stage-5-audit.md`: Stage 5, the causality and continuity audit of the patched Stage 4, with four rulings needed (23 Dec 2026). Not canon.
 - `development-stage-6-final-assessment.md`: Stage 6, the final assessment: what is still weak, what to cut, and five proposals to decide (23 Dec 2026). Not canon.
+- `revised-episodes/`: complete revised copies of all ten episodes with every approved change made; start with `CHANGES.md` (23 Dec 2026). Not canon until the writer files them.
+- `episode-07-scenes-09-11-screenplay.md`: screenplay draft of 7.9 to 7.11 (23 Dec 2026). Not canon.
