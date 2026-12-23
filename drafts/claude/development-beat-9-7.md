@@ -18,7 +18,7 @@ It goes into the existing scene after "they have waited out the morning side by 
 >
 > "None for the hospitals?"
 >
-> "They heat off the light, sir. They've no use for coal."
+> "They heat off the light, sir. Those grates haven't seen coal in years."
 >
 > Nathaniel looks up at the green lamp over the platform. "Could she send them some?"
 >
@@ -34,13 +34,26 @@ It goes into the existing scene after "they have waited out the morning side by 
 
 Nobody mentions the pod, the raid or the light going out.
 
-**Approved in principle by the writer, 23 December 2026,** subject to the two fixes below. The final wording is still theirs to approve.
+**Structure and dramatic intention approved by the writer, 23 December 2026.** The wording locks once they accept the changed line about the grates.
 
-### The two fixes
+### The three fixes
 
 **1. What the warning would say.** He'd ask Tamara to send coal to the hospitals today. That's the whole message. It needs no reason and gives away no secret. The carter's answer, "She'd have it there by dark", tells us it would have worked. It's also the exact thing the wards lack in 10.7.
 
-**2. What the hospitals run on.** "They've got yours" meant *your family's light*, and nobody should have to work that out. Now the carter says it plainly: they're heated by the light, so they keep no coal. Canon already has gallowglass burning "in lamps and furnaces" and giving "steady heat" (`world-and-rules.md`). When Nathaniel looks up at the lamp, we know what he's thinking about.
+**2. What the hospitals run on.** "They've got yours" meant *your family's light*, and nobody should have to work that out. Now the carter says it plainly: they're heated by the light, so they have no coal in. Canon already has gallowglass burning "in lamps and furnaces" and giving "steady heat" (`world-and-rules.md`). When Nathaniel looks up at the lamp, we know what he's thinking about.
+
+**3. Why the hospitals can't simply switch to coal.** It's supply. They have the grates. They have nothing to burn in them, because nobody arranged it.
+
+| Question | Answer from canon |
+|---|---|
+| Can an old building still burn coal? | Yes. Harding House has a grate that stands cold (4.15) and still burns Josephine's gloves (2.16). The Duke's sister can use coal because she kept "the old kitchen range" (2.8). |
+| Why hadn't the hospitals stocked up? | They were the protected ones. Eldgard cut the East to keep "the hospitals, the pumps and the Works" lit (6.15). INFERENCE: nobody thought they'd need it. |
+| Why can't they get it once the light goes? | "There is no other coal" (9.6). The Lambricks have it, and the carter has just said that all of it is going east. |
+| Would a delivery have worked? | Yes, for the wards it reached. It needed a cart and an afternoon. |
+
+An earlier version had the carter say "They've no use for coal." That suggested they couldn't burn it, which would have made the warning useless.
+
+That the hospitals have old grates is still an INFERENCE. The line in this beat establishes it.
 
 ---
 
@@ -72,8 +85,8 @@ Nobody mentions the pod, the raid or the light going out.
 **What isn't established on the page:**
 - That Lambrick coal is loaded at Tyburn. It's plausible, since Nixon takes the dawn train from that terminus (8.13) and it carries coal (9.2). It's still an addition.
 - That the terminus is a short walk from the gate. The boy's door leads from the weigh clerk's hatch into the draw room (9.7), so it must be close.
-- That the hospitals keep no coal at all. It follows from canon, but nobody has said it before.
-- **The carter could mention it.** He may tell Tamara her husband asked about the hospitals. Nothing should come of it this season, but it's a loose thread to know about.
+- That the hospitals have grates and no coal. It follows from canon, but nobody has said it before.
+- **The carter, recommended ruling for Stage 4: no consequence.** "It'll keep" means there's no message, so he delivers his tally and nothing else. Tamara never learns that Nathaniel asked. Only he and Alice know there was a chance.
 - **Timing.** The carter must have left the gate before the Duke read the warrant. Otherwise he'd be talking about nothing else, and Nathaniel would know the engineers are due at dusk. So the beat overlaps the start of 9.6, although we see it afterwards. If that small step back in time confuses a reader, the beat should be cut into 9.6 as the carriages arrive.
 
 **The weak point is coincidence:** the right man turns up at the right moment. It's bearable because he's doing his ordinary job in the place that job is done, and because it makes things worse for Nathaniel, not easier.
