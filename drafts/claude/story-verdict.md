@@ -1,593 +1,638 @@
-# Story verdict: season one
+# Story Verdict: *The Green Gallows* — Season One
 
-**Not canon.** Claude's evaluation of the ten episode treatments on `main` at `fa56a62`, 22 December 2026. No canon file was changed. Anything invented here is marked [PITCH].
+**Status:** Independent five-stage showrunner evaluation (not canon). `canon/`, `characters/`, and `episodes/` were left completely untouched. Every invented repair or suggestion is marked `[PITCH]`. Scene citations use `Episode.Scene` (`7.9` = Episode 7, Scene 9).
 
-**How to read the references.** 7.9 means Episode 7, Scene 9.
-
-**How cold the cold read was.** Not fully. Before starting I had already read `PROJECT.md`, `season-one.md`, part of `continuity-and-reveals.md`, the top of Episode 1 and the openings of three earlier audits. I logged each episode before opening the next, and recorded only what its scenes give a viewer. But I knew the big turns, so I can't tell you honestly how much a first-time viewer would guess, or how hard the reveals would hit. Someone who has read nothing should still read the scenes for you.
-
-**What was judged.** Treatments, about 31,000 words with their beat lists. Where a scene lives or dies on dialogue that isn't written, it's marked *unproven*.
+**Method & Purity Note:** Stage 1 was read strictly from each episode file's `Cold open` line and `## Scenes` section in sequential order (`episode-01.md` through `episode-10.md`), skipping all top-of-file summaries/beat lists and without opening `PROJECT.md`, `canon/`, `characters/`, or `drafts/`. Stage 2 was written strictly from the Stage 1 log before opening canon. `drafts/claude/` was opened only after Stage 5 was completed in full.
 
 ---
 
-## The verdict: WORKS WITH A STRUCTURAL FAULT
+## Stage 1 — Cold-Read Viewer Log
 
-The story works. Its premise creates its conflicts, nearly every major turn comes from somebody protecting someone in the wrong way, and it ends on an act of love that nobody in the story could have managed at the start. The fault is in the middle of it. Nathaniel learns in 6.8 that the light is a woman in a pod, and from then on the season's biggest question is his: is London's light worth her, and then her child? He never carries that question on screen. He doesn't tell Alice (6.13). He doesn't tell Nixon, when telling him might have changed the whole of Episode 8 (8.3). He doesn't answer his father's numbers (9.9). At the wheel, his hand fails, Alice takes it, and the pod opens (10.2). We see him *able* to do it. We never see him *decide* to. Alice's story is complete and his isn't, and he is the one the season says we're following.
+*(Logged episode-by-episode before opening the next episode, and left unrevised afterward so wrong guesses and confusion points stand as raw viewer evidence.)*
 
-**The strongest argument against this verdict.** Nathaniel's silence could be the design. He mends things instead of saying them. He can't act alone, so the decision is made by two damaged hands, and "Us" is the answer. On that reading Alice is the real lead and nothing is missing. I don't accept it, because 10.2 names the hesitation ("Jamie's ghost is still in the room") and then moves past it, and because people freeze to death as a result of this choice. A viewer needs to know he knew that and chose it. But if you do intend Alice as the lead, the fault shrinks a lot, and it's the season's promise that should change. That's question 1 at the end.
+### Episode 1 — The Exhibition
+- **What I believe is going on, and what I'm confused about:**
+  - In 1780, Alistair Harding found a crashed non-human craft in the woods, ignored a living blue hand inside, and stomped out a distress beacon (`1.1`). By 1889, the Harding family powers London's emerald lamps by keeping that pale being ("Morgana") alive in a tank under their Works (`1.5`), while her bodiless "child" has been trapped inside a humming glass ornament on Eldgard's desk (`1.4`).
+  - Eldest son Jamie was horrified after his 25th-birthday vault initiation (`1.5`) and planned to run away to Southampton with Miriam Bounds (a street thief/operative) and her little sister Alice, freeing the trapped child on his way out (`1.9–1.10`). Instead, freeing the starved thing mortally wounded Jamie (`1.15`), someone in a carriage (likely Josephine, who left the Exhibition early with a fake headache in `1.11` after receiving a black-wax letter in `1.7` to "keep a son at home") stabbed Miriam off Blackwood Bridge (`1.16`), and the escaped light entered Miriam's dying body in the Thames (`1.17`).
+  - **What confuses me as a cold viewer:**
+    1. In `1.9`, narration suddenly says *"Vykra habit: she never gives a dock clerk her own name"* — the word **Vykra** was never introduced in `1.6` or `1.7` (we only saw a riverside raid and a Shadwell laundry run by Grise). Is Vykra a gang, a nationality, a guild?
+    2. Who is **Nixon** (`1.3`)? Another brother, a cousin, an adopted ward, a Guard officer? He sits at Eldgard's right hand ahead of Nathaniel and was sent east to inspect "failures."
+    3. Why do the **Lambricks** have crates of stolen Harding gallowglass with the Works crest chiselled off (`1.6`) on the exact afternoon the Hardings announce a settled marriage alliance with Tamara Lambrick (`1.3`)?
+    4. Why does Nathaniel's gauntlet throw him into a coal bin in `1.2` (yet narration says it *"solves the heat bleed"*) and then merely *"cough"* and fail in `1.11`?
+    5. Why did the escaped streak of cold light fly straight from Mayfair into the Thames right where Miriam was drowning (`1.15–1.17`)? Coincidence, or did it pick up something from Jamie?
+- **Who I care about, and the moment that caused it:**
+  - **Alice** — `1.14` (*The pillow*): putting her coat on to follow Miriam, stopping herself to trust her sister for once, peeling the orange in one strip, and leaving half on Miriam's pillow. Knowing she stayed home out of trust on the night Miriam died hurts immediately.
+  - **Nathaniel** — `1.3` (*"That's Nixon's chair, Nat"*) paired with `1.11` (200 guests laughing while Tamara doesn't and his father won't look at him).
+  - **Jamie** — `1.12` (*The roof*): sitting quietly with Nathaniel after his humiliation before going off to do something brave and fatal.
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* I want Jamie to tell Nathaniel one sentence before he dies, and I want whatever just opened Miriam's eyes underwater to actually go back for Alice (`1.17`). Also intrigued to see Tamara and Nathaniel interact again since she didn't laugh (`1.11`).
+  - *Afraid:* Alice will wake up to that uneaten half-orange thinking Miriam abandoned her; Eldgard will cover up Jamie's death; Jennie (who saw the bridge murder in `1.16`) will be hunted to keep it quiet.
+- **Where my attention dropped, by scene number:**
+  - `1.13` (*The servants' stair*): Ada appears out of nowhere for four lines just to watch Jamie carry a spanner toward the study. Functional plant, low immediate tension.
+  - `1.11` (*"They find they can be very polite for forty years"*): summarizes Nathaniel and Tamara's first conversation instead of staging an exchange (*unproven*).
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes, immediately.** The double catastrophe in `1.15–1.17` (the thing Jamie tried to save tearing through him, while resurrecting his murdered lover underwater with *"Go back for my sister"*) is a killer pilot hook.
+
+### Episode 2 — The Wake
+- **What I believe is going on, and what I'm confused about:**
+  - Days have passed; Jamie is buried (`2.1, 2.6`). The green light is failing across eastern villages (`2.1, 2.10`), and Eldgard convinces his friend the Duke to publicly call it a temporary line fault (`2.3a`) — though the Duke secretly asks coal rival Hector Lambrick how much coal his sister's house east of the line will need (`2.8`), tipping off Hector and his sharp sister Tamara that the light is dying.
+  - Grise lies to Alice that Miriam ran off with a man, tricking Alice into swearing into the Vykra guild (`2.2–2.3`). Hours later, Miriam's body climbs out of the Thames (`2.1`), mute, cold-skinned, scarless (`2.11`), still possessing Miriam's one-handed fighting throw (`2.7`), and Alice brings her home thinking she suffered shock (`2.9–2.13`).
+  - Nixon is a Guard Captain raised close to Harding House (`2.6, 2.10, 2.15`) and secretly intimate with Tamara (`2.12`) — who is promised to Nathaniel. Nathaniel finds a missed shard of the broken ornament and Jamie's three-berth Southampton ticket (`2.14`), watches Eldgard hand Nixon the house keys, and lies to Nixon that nothing in the study was disturbed (`2.15`).
+  - Josephine burns Vykra-knotted gloves (`2.16`) — confirming *she* is an ex-Vykra and *she* killed Miriam on the bridge — then knowingly pays Grise to hire Miriam's little sister Alice to spy on Nathaniel (`2.16`).
+  - **What confuses me as a cold viewer:**
+    1. Why is Episode 2's **cold open** (*Five-year-old Nathaniel... eyes as limitless as the sky*) only a 2-line header note and **not written as a scene** under `## Scenes` the way Episode 1's cold open was?
+    2. Was Miriam's body underwater at the bottom of the Thames for **several days** (`2.2` mentions *"another night of looking"*) before hauling herself out on the funeral day (`2.1`)?
+    3. Who are **Hector** and **Ajax** when they suddenly appear in `2.8`? Their entrance assumes I already know them.
+    4. In `2.12`, Tamara drops Nixon's hand *"at the sound of her father's voice in the passage"* — so Lord Lambrick is walking around a Harding service passage?
+- **Who I care about, and the moment that caused it:**
+  - **Nathaniel & Nixon** — `2.6` (Nathaniel shifting his white-thread-mended umbrella over Nixon before looking up; Nixon hugging him in the rain) and `2.10` (the childhood shoulder squeeze). Makes Nathaniel's lie in `2.15` sting immediately.
+  - **Jamie (posthumously) & the Duke** — `2.4` (young Jamie eating food off the widowed Duke's plate for three Thursdays so nobody would fuss over him).
+  - **Josephine & Eldgard** — `2.14` (the pin-hole left in Jamie's door paint; thinking Nat's laugh downstairs was Jamie; Eldgard saying *"I should have gone myself"* before ruining it by asking where Jamie went next).
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Five seconds after `2.17` when Jennie is staring straight at the "dead" girl she watched fall off the bridge; Alice and Nathaniel crossing paths on her Vykra job.
+  - *Afraid:* Jennie will panic and report "Miriam" to Grise; Tamara's secret affair with Nixon will blow up the friendship with Nathaniel.
+- **Where my attention dropped, by scene number:**
+  - `2.9 → 2.13`: `2.5` (*Buttons*), `2.7` (*Covered passage*), `2.9` (*Alice finds her*), `2.11` (*Bounds room*), and `2.13` (*Ren's rooms*) spend five scenes establishing that the river girl is mute, cold, harmless, and attached to Alice. By `2.13`, Ren's diagnosis feels redundant with `2.11`.
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes.** `2.16` (Josephine hiring her victim's sister) slammed straight into `2.17` (Jennie frozen on the threshold refusing to let go of the gloves) is top-shelf suspense.
+
+### Episode 3 — The Frost Killer
+- **What I believe is going on, and what I'm confused about:**
+  - Jennie warns Alice not to let Grise know Miriam is back (`3.2`), so Alice feigns grief and takes her first Vykra spying envelope — Nathaniel Harding (`3.3`). Tamara is secretly in love with Nixon while hiding her Harding engagement letter in her glove (`3.4`).
+  - At Leadenhall Market, Lambrick thugs corner Alice; the river girl erupts in lethal ice spears killing five people (including two bystanders) and gets a nosebleed (`3.6`). Nathaniel hides both women in his Clerkenwell workshop, absorbs frost from the girl's finger with his crystal prototype (`3.8`), flirts awkwardly with Alice (`3.9`), and deliberately misdirects Nixon's Guard search toward Gin Lane (`3.13`). Eldgard forces Nixon to sign a statement naming *"The Frost Killer"* and blaming Jamie's death on it (`3.11`), Grise learns Miriam is alive (`3.12`), Hector buys Gin Lane's loyalty while Tamara memorizes every widow's name (`3.14–3.15`), and at dawn the river girl tells Nathaniel `"I know you."` (`3.16`).
+  - **What confuses me as a cold viewer:**
+    1. **Geography/staging teleport in `3.7 → 3.7a`:** The paper-star canopy is inside **Leadenhall covered market** (`3.7`). Yet `3.7a` says *"Clerkenwell, after dark. Nathaniel opens his door to two strangers **under a lowered paper star**."* Clerkenwell is 1.5 miles from Leadenhall — how is Leadenhall's canopy outside Nathaniel's Clerkenwell door? And *why* did Alice walk her fugitive sister to her surveillance target's door, with Nathaniel already home ahead of them?
+    2. **Contradiction in `3.13`:** States *"The sisters are **three doors from his workshop** in Clerkenwell"* — when `3.8, 3.9, 3.10,` and `3.16` stage them **inside** his workshop.
+    3. **Missing beat before `3.5`:** `3.5` says *"The girl slipped Ren"* — nothing in `3.2–3.4` showed Alice leaving her with Ren.
+    4. **Clumsy time-rewind in `3.7`:** `3.6` ends on screaming after the massacre, then `3.7` rewinds (*"Before the killing, Alice ducks a paper star..."*) just to introduce the lamp boy ten seconds before she pays him.
+    5. **Retroactive break in `2.12`:** Meeting **Lord Lambrick** in `3.15` (confined to a wheeled chair by the fire, chest rattling like cobbles) makes it impossible that Tamara heard *"her father's voice in the passage"* outside Harding House's service yard in `2.12`.
+    6. **Fourth-wall writer note inside `3.8`:** *"In Episode 7 both women will recognize the device when Nathaniel reaches for it."*
+- **Who I care about, and the moment that caused it:**
+  - **Nixon** — `3.13` (*"I do what I'm told because if I don't, I sleep in the mews. You get to be an angry philosopher because your name's carved on the front gate."*) paired with `3.1` (giving his scarf to a frozen boy). Watching Nathaniel enjoy lying to him right after that speech stings deeply.
+  - **Nathaniel & Alice** — `3.9` (*The waistcoat*): instant chemistry capped by the eerie eight-beat knee-tap behind the curtain.
+  - **Tamara** — `3.4` (*"I can sew. Nobody's ever asked me to"*) vs. `3.15` (reciting every widow's name and child count without opening the ledger).
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Nathaniel asking what `"I know you"` (`3.16`) means; Grise's move now that she knows Alice lied (`3.12`).
+  - *Afraid:* Nixon catching Nathaniel hiding the suspect blamed for Jamie's death; Tamara's engagement blindsiding Nixon in public.
+- **Where my attention dropped, by scene number:**
+  - `3.8 → 3.9 → 3.10`: parking in the same safe workshop room for three consecutive light scenes right after civilians died in a market drains chase urgency before `3.11` restarts the manhunt.
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes.** `"I know you"` (`3.16`) links the river creature directly to five-year-old Nathaniel's nightmare, and Grise setting her iron gently on the stove (`3.12`) promises immediate retaliation.
+
+### Episode 4 — The Hearing
+- **What I believe is going on, and what I'm confused about:**
+  - In 1780 Alistair gave Morgana his word he'd free her and her child once she drew the machine's spiral (`4.1` — the spiral Nathaniel drew in his sleep in `1.2`). In 1889, Tamara decodes smuggled Works yield figures (`4.2`) and feeds Hector the question at Westminster that publicly breaks the Duke (`4.11–4.12`).
+  - Nathaniel and Alice match the study shard to an ornament clasp drawing — proving Jamie opened the box himself (`4.3`) — and nearly kiss before the girl's nightmare interrupts them (`"Blow out the lamp, Nat"`).
+  - Nixon visits hill-fortress Newgate (`4.5`), where blind prisoner Tobias Marsh pinches his chin and whispers *"Hargrave"*; Ada wraps Marsh's spectacles in the scullery (`4.6`).
+  - Grise forces Alice to bring "Miriam" in, catches the impostor via a missed Vykra sign and missing collarbone scar (`4.8`), and sells the sighting plus the stolen Narrows book back to Hector (`4.10`). Alice beats four bounty hunters in the fog (`4.9`), convincing Jennie to lie to Grise (`4.14`). Josephine banks Jennie's dyehouse address while Alice buttons her cuff (`4.13`), and Eldgard tells Josephine that since Morgana won't survive the winter, *"When the mother dies, we use the child."* (`4.15`).
+  - **What confuses me as a cold viewer:**
+    1. **What is inside "Hector's audit"?** Across four episodes (`1.6`, `1.7`, `4.10`), **nobody has shown or told the viewer a single word of what that stolen book proves.**
+    2. **Who is "the engineer" (`4.2, 4.15`)?** We have never met a Works engineer on screen in Eps 1–4.
+    3. **How did Alice become Josephine's personal dressing-room attendant (`4.13`)?** `3.3` gave her an envelope in Shadwell; suddenly she is inside Mayfair buttoning Josephine's cuffs with no established household cover.
+    4. **Does Nixon know his surname is Hargrave (`4.5`)?** We haven't heard Nixon's or Ada's surname spoken yet, so `"Nixon walks away not understanding"` is ambiguous.
+    5. **Backwards scene order (`4.10` vs. `4.14`):** In `4.10` (*afternoon*), Grise already sells Lambrick Jennie's name hours **before** `4.14` (*dusk*), when Jennie returns and lies *"Lost them in the fog."*
+- **Who I care about, and the moment that caused it:**
+  - **Nathaniel & Alice** — `4.3` (*The shard*): water jug on burns, `"eleven stone"` / `"Eat a turnip"`, calipers, `"Blow out the lamp, Nat."*
+  - **The Duke** — `4.11–4.12`: looking up at Eldgard while Eldgard won't meet his eyes, then *"Ask me when the lamps in my sister's street go out."*
+  - **Jennie** — `4.7` (*"I'm a good messenger. It's a terrible message"*) and `4.14` (her first lie to Grise).
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Nixon delivering Ada's spectacles to Marsh (`4.6`); Tamara tired of Hector taking credit for her brains (`4.2, 4.11`).
+  - *Afraid:* `"When the mother dies, we use the child"` (`4.15`) + Josephine banking Jennie's dyehouse address (`4.13`).
+- **Where my attention dropped, by scene number:**
+  - `4.4` (*The register*): three lines of shoe-leather bridging to Newgate (`4.5`).
+  - `4.9` (*The fog*): Alice dropping four grown dockers *"before the streetlamp has finished flickering"* jars against `1.6` and `3.6`, turning a two-day initiate into an effortless superhero.
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes.** `"When the mother dies, we use the child"` (`4.15`) locks the season's central threat into sharp focus.
+
+### Episode 5 — The Second Statement
+- **What I believe is going on, and what I'm confused about:**
+  - Grise sells Jennie across the laundry floor to Ajax, and Jennie forces Ajax into a public Guard station where she signs `"I saw Miriam Bounds"` without an address (`5.1, 5.5, 5.12`). At the Works, an old split housing nearly costs a finger (*"Below Gin Lane a whole block shares one housing"*, `5.2`), and chief engineer Silas sends a shift home unpaid before Eldgard circles **Gin Lane** (`5.9`).
+  - Before dinner Tamara bargains with Hector: she'll announce the Saturday wedding herself for a seat at tomorrow's Works meeting (`5.6`). Her toast blindsides both Nathaniel and Nixon (`5.7`); in the conservatory she admits she'll be very good at power and begs Nixon not to hand Eldgard his journal (`5.10a`).
+  - The river girl draws the *inside* curve of the ornament (`5.4, 5.8`). After Nixon vouches for Nathaniel's lie at dinner (`5.10`), Nathaniel confesses the shard and aiding the market woman to Nixon without giving her location (`5.13`). Stung by pride and loyalty, Nixon walks past Nathaniel's door and hands the journal to Eldgard, who breaks silently over learning Jamie died in Nathaniel's arms — then orders: `"Find her."` (`5.14–5.15`).
+  - **What confuses me as a cold viewer:**
+    1. **Unshootable double-meaning in `5.6`:** *"She has come to ask Hector to put off the announcement. Nixon sees her watching the door for her brother. 'Tomorrow will do,' he says."* Without dialogue showing Nixon thinks she means telling Hector about *them*, `"Tomorrow will do"` makes Nixon sound aware of the engagement before `5.7` shocks him.
+    2. **Unshootable backstory in `5.3`:** *"Marsh notices Works grit... As a boy he carried those same returns up from the draw room in a Hargrave servant's apron."* Does Marsh say this aloud to Nixon, or is it invisible narrator prose?
+    3. **Missing emotional trigger into `5.13`:** `5.11` sits between `5.10` and `5.13` without showing *why* Nathaniel decides tonight to hand Nixon the shard and blow up his own lie.
+    4. **Still no confirmation on screen of what "Hector's audit" (`4.10`) proves**, though `5.2` lets me guess Gin Lane's housings.
+- **Who I care about, and the moment that caused it:**
+  - **Nixon & Nathaniel** — `5.7` (*The toast*): Nixon getting his heart ripped out, squeezing Nathaniel's shoulder anyway, and Nathaniel covering Nixon's hand with the childhood `"Stay"` signal, oblivious to Nixon's pain.
+  - **Eldgard** — `5.15` (*Find her*): breaking for three seconds when he reads Jamie wasn't alone, before *"the quiet of the house settles over him like a hand."*
+  - **Jennie** — `5.5 & 5.12`: outsmarting Ajax and Grise so the women make room for her at the tubs.
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Nathaniel seeing the interior sketch (`5.8, 5.14`); Tamara at the Works table (`5.6, 5.10a`).
+  - *Afraid:* `"Find her"` (`5.15`) + circling **Gin Lane** (`5.9`) + Gin Lane's single split housing (`5.2`) means Gin Lane is about to explode while Nixon hunts the workshop.
+- **Where my attention dropped, by scene number:**
+  - `5.3` second half (Byron chipping a ring and Eldgard turning the stone toward his palm): random prop beat tacked onto a Newgate scene with no clear meaning.
+  - `5.4` + `5.8`: splitting one silent drawing beat into two four-line fragments dilutes both.
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes, 100%.** `5.7`, `5.10a`, and `5.15` form the tightest emotional vice of the first half.
+
+### Episode 6 — The Remembering
+- **What I believe is going on, and what I'm confused about:**
+  - At the Works, Tamara warns Eldgard to drain the fractured Gin Lane branch first; Eldgard ignores her, takes the Duke's Royal Engineers ultimatum, and hands Tamara Alistair's 100-year-old cipher book (`6.1–6.2`).
+  - At the workshop, after toasting crumpets with Jennie (`6.4`), Jennie breaks down at "Miriam's" boots confessing she froze under the bridge — and the Lost One gently tells her Miriam drowned and `"I am wearing her bones."` (`6.5`).
+  - Touching his gauntlet to the girl's wrist triggers Nathaniel's erased 1873 memory (`6.6–6.7`): the bodiless creature planted his engineering gift (and knowledge of a held-down signal) at age five, and Eldgard mesmerised him with a lantern to bury it. Back at Harding House, butler Byron admits `"A woman. In a pod. That's the light"`, confesses pouring Eldgard's 1873 brandy, tells Nat `"You were always enough"`, and leaves for Gin Lane (`6.8`).
+  - Josephine deduces the creature wears Miriam's body and pays Grise to kill the bridge witness (`6.9`), then sits with Ada (`6.10` — confirming Marsh is Ada's brother). Alice puts a knife to Grise's throat and learns Miriam drowned their abusive stepfather at sixteen (`6.11`). Nixon ambushes Nathaniel's roof route (`6.12`) to the workshop, where Alice confesses Josephine hired her (`6.13`). Refusing 12 minutes of West End dip for a warning whistle, Eldgard cuts the East — blowing apart Gin Lane while a green crystal shell forms around Byron (`6.15`).
+  - **What confuses me as a cold viewer:**
+    1. **Why did Nathaniel go *twice* to the workshop today (`6.6` and `6.12`)?** Having slept at Harding House (`5.14`) specifically not to lead Nixon to the sisters, he slips into the workshop undetected at shift-change (`6.6`), then walks **all the way back to Harding House** just to ask Byron one question (`6.8`), and climbs right back over the Harding roofs (`6.12`) where Nixon tails him!
+    2. **Where did Byron's crystal cocoon (`6.15`) come from?** Nothing in `5.3` established that a chipped ring encases a human in explosion-proof crystal.
+    3. **Tamara's location jump (`6.14 → 6.15`):** `6.14` puts Tamara in Mayfair's Harding library at night while a Works runner announces tonight's cut to Lambrick House; `6.15` puts Tamara back *inside the Works* arguing before the cut happens.
+    4. **Still prose-only (`6.14`):** Narrator prose finally calls Hector's book *"Grise's audit of the Gin Lane housings"* — never shown on camera.
+    5. **Travel speed (`6.11 → 6.13`):** Alice is in Shadwell at night (`6.11`) yet already back in Clerkenwell before Nathaniel arrives from Mayfair (`6.13`), saying nothing about the stepfather revelation.
+- **Who I care about, and the moment that caused it:**
+  - **Jennie & the Lost One** — `6.4 → 6.5`: Sister Martha's thimble straight into *"I am wearing her bones. Miriam Bounds drowned in the black river. She is really, truly gone."*
+  - **Ada & Josephine** — `6.10` (*Two keepers*): *"A house doesn't ask to be built, ma'am. It only asks to be swept."*
+  - **Byron & Nathaniel** — `6.8`: *"I poured the brandy your father drank... You were always enough."*
+  - **Alice & Nathaniel** — `6.13`: *"Nobody's ever paid me enough for that."*
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Seeing whether Byron survived inside that green shell (`6.15`), and Alice confronting the Lost One (`6.11`).
+  - *Afraid:* Nixon standing outside the workshop window (`6.13`) and a paid hit on Jennie (`6.9`).
+- **Where my attention dropped, by scene number:**
+  - Nowhere from boredom, though by `6.13–6.14` **reveal saturation** hits (five major confessions/reveals land inside half an hour before a street explodes).
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes, instantly.** Gin Lane just blew sky-high, Byron is encased in green glass, and Nixon is outside the window.
+
+### Episode 7 — The Girl Who Isn't
+- **What I believe is going on, and what I'm confused about:**
+  - Childhood cold open reveals `"Eight posts, Ali"`: Alice and Miriam under an iron cot while their stepfather's belt buckle clinks, neither moving (`7.1`).
+  - Nixon raids the workshop at dawn (`7.2`). Alice finally lands Miriam's throw (`7.3`), a flash-net catches the Lost One, Nathaniel dives under it to free her, and her defensive frost shatters two fingers off his right hand (`7.4–7.5`).
+  - Byron flakes out of his crystal shell, collects dead names in the crater, and testifies the green exploded from below (`7.6`). In a canal riot, the Lost One turns back to freeze assassin Garrow and save Jennie (`7.7`).
+  - Miriam's feet carry the bleeding Lost One in red mittens to the locked Bounds stair (`7.8`), where she confesses both Miriam's death and ravaging Jamie (`7.9`). Nathaniel reaches for his device (`"Alice. Hold her still"`), Alice opens the door and sends the Lost One to Jennie's (`7.10`), and Nathaniel and Alice fracture (`7.11`). Tamara holds Saturday's wedding hostage to roll coal east under her own signature (`7.12`), parts from Nixon (`7.13`), and before dawn Alice answers a messenger when the girl's nosebleed won't stop (`7.15`).
+  - **What confuses me as a cold viewer:**
+    1. **Nathaniel evicting Alice from *her own flat* (`7.9–7.11 → 7.15`):** `7.9` is staged in **the Bounds room** (Alice's Gin Lane home). Yet in `7.11`, Nathaniel tells Alice `"I'd rather you went"`, and Alice walks out leaving Nathaniel sitting in *her* room — stranding `7.15`, where Jennie's pre-dawn messenger somehow knows where homeless Alice is sleeping!
+    2. **Phantom device & unknown address (`7.9`):** How does Nathaniel have his workshop cold-sink device after fleeing a dawn raid out a back roof and losing two fingers (`7.2–7.5`), and how did he know Alice's Gin Lane address?
+    3. **Wording clash (`6.15` vs. `7.8`):** `6.15` said *"Both rows of houses go with it"*; `7.8` says *"The Bounds stair is in the row that's still standing, and it faces the crater."*
+- **Who I care about, and the moment that caused it:**
+  - **The Lost One** — `7.8` (*The stair*): wrong turns corrected by Miriam's feet, waiting locked out in red mittens she doesn't need, into `"Why do I love you so much?"` (`7.9`).
+  - **Alice** — `7.3` (startled three-second laugh) and `7.10` (hanging her own coat back on the peg: *"I need you to go"*).
+  - **Byron** — `7.6`: recognizing dead Nell by her bare feet.
+  - **Nixon & Tamara** — `7.13`: taking the relined coat back *"because it's freezing."*
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Reunion at Jennie's (`7.15`) and Jennie finally naming Josephine to Alice.
+  - *Afraid:* Angry, grieving Nathaniel returning to Harding House (`7.14`) and telling Nixon or Eldgard what the girl confessed.
+- **Where my attention dropped, by scene number:**
+  - `7.14` second half (Nathaniel asking if the first coal cart rolled): dry logistics after `7.8–7.13`.
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes.** Every sanctuary is burned, the wedding is tomorrow morning, and the Lost One is bleeding in Jennie's room.
+
+### Episode 8 — The Wedding
+- **What I believe is going on, and what I'm confused about:**
+  - Alice reconciles with the Lost One at dawn (`8.1` — `"Nine is the one where we get up"`), and Jennie confesses she saw Josephine Harding push Miriam off Blackwood Bridge (`8.2`).
+  - Nathaniel gives Nixon the Jamie confession on condition of Crown-seal Newgate custody (`8.3`). Josephine spots dyehouse blue on Alice's hem (`8.4`) and tips Nixon, who arrests the girl while Alice confronts Josephine at the window (`8.5`).
+  - Tamara hands Nixon pages from Alistair's cipher book exposing the Hargrave massacre and Works vault (`8.7`), shares bread with Hector (`8.8`), and marries Nathaniel while signing *Tamara Lambrick* (`8.9`).
+  - At breakfast Eldgard diverts the prisoner to the Works; Nixon says `"Mine"`, the Guardsman doesn't move, Tamara swallows her warning, and Alice and Nathaniel hit a shut noon gate (`8.10`). Nixon returns the empty ring box (`8.11`), confronts Ada (`8.12` — `"I forgave them before you were born"`), plans a dawn Newgate raid while Nathaniel sits out his wedding night on the Tyburn railway bench (`8.13`), and under the Works Morgana greets `"My child"` as frost cracks three inches across the pod pane (`8.14`).
+  - **What confuses me as a cold viewer:**
+    1. **Anachronism in Alistair's 1780 cipher (`8.7`):** `6.2` established no Harding read Alistair's 100-year-old book in a century, yet `8.7` says Nixon reads Alistair's pages and *"finds a reference to Marsh's boyhood work in the draw room"* (~1840s)!
+    2. **Premature reading of the Hargrave massacre (`8.7` vs. `8.9–8.10`):** Nixon reads the massacre and Works secret *before* the `10:15` ceremony (`8.7`), then calmly stands best man (`8.9`) and eats Eldgard's wedding breakfast (`8.10`).
+    3. **Missing staged cold open again:** Header cold open (*Hargrave freezes overnight*) has no scene under `## Scenes`.
+    4. **Fourth-wall notes in `8.4` and `8.10`:** *"The trap from Ep 4 just snapped shut"* and *"a Season 2 war already signed in silence."*
+- **Who I care about, and the moment that caused it:**
+  - **Alice & the Lost One** — `8.1` and `8.6` (both sliding sideways on opposite sides of the glass past a groom just to keep smiling at each other).
+  - **Nixon** — `8.10` (`"Whose order am I carrying, sir?"` / `"Mine."` — and the soldier not moving).
+  - **Hector & Tamara** — `8.8`: sharing the bread heel right before Eldgard's compliment kills Hector's smile.
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* The Newgate break-out and Works assault (`8.13–8.14`).
+  - *Afraid:* Ada betraying Nixon (`8.12`); Hector retaliating against Tamara (`8.8`).
+- **Where my attention dropped, by scene number:**
+  - Slight deflation in `8.13` sitting on a bench all afternoon and night while the child is already locked downstairs, though the wedding-night isolation image itself is bleakly effective.
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes, without blinking.** Relentless single-day vice ending on mother and child separated by cracking glass.
+
+### Episode 9 — The Break-out
+- **What I believe is going on, and what I'm confused about:**
+  - In 1873, Morgana sent her child *to the elder first* — nine-year-old Jamie (`9.1`).
+  - Before dawn Sunday, Ada sees Nixon's Newgate papers and goes to wake Eldgard; Nixon covers her mouth, she twists and falls down the stairs, and Nixon checks his papers over her dying breath while Tamara covers it up (`9.2`).
+  - Jennie signs her full bridge statement naming Josephine (`9.4`), while Nixon breaks uncle Tobias Marsh out of Newgate in a vertical tower drop and torn-wing cliff dive (`9.3, 9.5`).
+  - At the Works gate, the Duke suspends the Harding Charter and hands Crown coal past Hector to Tamara using Hector's own Westminster question; learning Lord Lambrick summoned his lawyer and Tamara alone, Hector hires Ajax to kill his sister (`9.6`).
+  - Marsh stops the draw-room wheel (`9.7`). In the pod chamber, Morgana says she seeded *both* boys (`9.8`). Unarmed Eldgard reveals Alistair dissolved the physical key so only Nathaniel's mind can turn the lock, gives chillingly factual hospital/flood death numbers, answers `"Yes"` to Nixon's `"Did you love me, or did you keep me?"`, and is cut off before answering Nathaniel's `"son or lock?"` when mother and child fracture the pod pane (`9.9`). Marsh dies jamming the wheel with his arm in Ada's spectacles as Byron talks half the core guard down (`9.10`). In the Gin Lane crater, Ajax betrays Hector to Tamara; she stabs him, buttons his left cuff, and lays the Gin Lane audit on his chest (`9.11`).
+  - **What confuses me as a cold viewer:**
+    1. **Passive armed guards (`9.8`):** Elite core guards line the gallery watching fugitives saw leather straps and listen to speeches without firing or descending before Eldgard even enters (`9.9`).
+    2. **Unassigned `"And the woman on the bridge?"` (`9.8`):** Sits untagged in the prose and makes the Lost One ask `"Did I love you because I was made to?"` — even though Morgana couldn't have orchestrated Miriam's bridge murder from inside a pod (`1.16–1.17`).
+    3. **Clipped alarm trigger (`9.3`) & teleported audit (`9.11`):** `"The relief order catches them"` skips how Nixon's papers tripped the alarm; and Hector's Gin Lane audit (last locked inside Hector's desk in `7.12`) is in Tamara's pocket in `9.11`.
+    4. **Leftover outline sentence in `9.7`:** *"The assault, imprint and Eldgard confrontation follow in this episode."*
+- **Who I care about, and the moment that caused it:**
+  - **Nixon** — `9.2` (righting Ada's broken lamp out of habit with her blood on his cuffs) + `9.9` (`"Yes"`).
+  - **Nathaniel** — `9.9` (`"Did you ever see a son? Or did you just see the lock?"` cut off half a second too soon).
+  - **Marsh & Byron** — `9.10`: arm through the iron spokes in Ada's spectacles; Byron in his old coat.
+  - **Tamara & Hector** — `9.11`: buttoning his undone left cuff as he bleeds out in the snow.
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Nathaniel's decision at the wheel (`9.9–9.10`).
+  - *Afraid:* Eldgard's hospital-and-freezing numbers (`9.9`) proving horribly accurate, plus whatever signal Alistair crushed in `1.1`.
+- **Where my attention dropped, by scene number:**
+  - Brief tonal jolt in `9.5` (waxed-canvas wing dive and slag-glass bombs feel louder and pulpier than `9.2`'s domestic horror twenty minutes earlier).
+- **Would I start the next episode? Yes, maybe or no, and why:**
+  - **Yes, 1000%.** Impossible not to finish after `9.9–9.11`.
+
+### Episode 10 — Lights Out
+- **What I believe is going on, and what I'm confused about:**
+  - In 1780 Alistair shut the pod on Morgana after she kept her bargain, dissolved the key in acid, and recorded that she *"gave her life freely"* (`10.1`).
+  - Nathaniel falters at the wheel with Jamie's ghost in the room; Alice kneels (`"Us... On three"`), mother and child press palms, and they open the lock — releasing the 100-year silenced beacon (`10.2`).
+  - Freed, Morgana turns Eldgard into living green crystal — eyes still moving — trapping Nathaniel's unanswered question forever (`10.3`). London goes dark; the Lost One walks out beside her mother without looking back (`10.4`), Nixon retrieves Marsh and Ada's spectacles (`10.4a`), Grise's dark laundry empties (`10.5`), and Alice confronts and spares Josephine before Grise flees downriver with Josephine and the pearls (`10.6`).
+  - The dark kills families and drops St. Bartholomew's children's ward to candles (`10.7`). Carrying stretchers with Nixon in Shadwell, Nathaniel hears from Alice what Josephine did and produces Jamie's three-berth ticket (`10.8`). Tamara opens free coal depots with Ajax holding her cloak and Silas behind her clerks (`10.9`), and is signed heir by her dying father (`10.11`). Near dawn the alien ship descends on Tyburn (`10.10`); Alice offers the Lost One freedom to board (`10.12`), the Lost One stays (`"I choose the cold with you"`), Morgana departs silently, and at dawn in Jennie's coal-warmed room Alice halves an orange with the girl (`10.13`).
+  - **What confuses me as a cold viewer:**
+    1. **4.5-mile dawn footrace (`10.7a–10.12`):** Morgana and the Lost One are already sitting on Tyburn field (`10.7a`) where the ship lowers its ramp (`10.10`); Alice was last in **Shadwell** (`10.8`), 4.5 miles east across snowdrifts — how does she catch the Lost One halfway up the ramp without heading west hours earlier?
+    2. **Pinched-out candle burning lower (`10.6`):** Alice pinches out Josephine's candle flame, and the very next sentence says *"An hour later the candle is lower"* (missing four words noting Josephine relit it with `10.10`'s two spent matches).
+    3. **Scale friction (`10.10` vs. `10.12`):** Tearing church spires and chimneys down across Fleet Street (`10.10`) implies mass casualties, clashing with `10.12`'s hushed snowfall farewell.
+- **Who I care about, and the moment that caused it:**
+  - **Nathaniel & Byron** — `10.3`: *"You were going to tell me"* before unblinking crystal eyes, and Byron's `"He's had all of you he's getting."*
+  - **Alice & Nathaniel** — `10.2` (`"Us... On three"`) and `10.8` (three-berth ticket clicking simultaneously; scarred hands without a knife).
+  - **Alice, the Lost One & Morgana** — `10.12–10.13`: leaving the ticket pocketed, `"I choose the cold with you"`, and the halved orange.
+  - **Tamara & Lord Lambrick** — `10.11`: *"Don't make me regret the one who lived."*
+- **What I want to happen next, and what I'm afraid will happen:**
+  - *Want:* Season 2 immediately — Crown engineers around living crystal Eldgard (`10.7`), Tamara ruling London's heat over Nixon's guilt (`10.9`), Josephine and Grise loose downriver (`10.6`).
+- **Where my attention dropped, by scene number:**
+  - Mild mid-finale trough across `10.4a → 10.7a`: five consecutive quiet scenes after `10.3`'s climax before `10.8–10.12` build the second emotional crest.
+- **Would I start Season 2? Yes, maybe or no, and why:**
+  - **Yes, unreservedly.** Every ending costs something permanent, and no character gets a cheap absolution.
 
 ---
 
-## Stage 1: cold-read log
+## Stage 2 — Does the Story Work? *(Answered Strictly From Cold-Read Log Before Opening Canon)*
 
-Written episode by episode and not revised afterwards.
+### 1. The Season in Five Sentences (`BUT` / `THEREFORE` — with `AND THEN` flags)
+1. Discovering his family lights London by draining a captive being in a cryo-pod, eldest son Jamie Harding shatters his father's desk ornament to free her bodiless child and elope with Vykra thief Miriam Bounds — **BUT** the starved creature ravages Jamie escaping while Jamie's mother Josephine stabs Miriam off Blackwood Bridge, **THEREFORE** the fleeing creature enters Miriam's drowning body carrying her dying thought: *go back for my sister Alice* (`1.4–1.17`).
+2. **THEREFORE** Alice shelters her mute, cold-skinned "sister" while Jamie's spare brother Nathaniel hides a shard of the cage and lies to his best friend Captain Nixon (`2.9–2.15`), **BUT** when Lambrick thugs corner Alice at Leadenhall Market the creature erupts in lethal ice spears, **THEREFORE** Eldgard brands her "The Frost Killer" while Nathaniel hides both women in his Clerkenwell workshop and diverts Nixon's patrol map (`3.6–3.13`).  
+   - *`AND THEN` #1 (`3.7 → 3.7a`):* Alice escapes Leadenhall under lowered paper stars **AND THEN** materializes 1.5 miles away at Nathaniel's Clerkenwell door (*still "under a lowered paper star"*) with no motive on the page to bring her fugitive sister to her surveillance target's workshop.
+3. **THEREFORE** Nathaniel and Alice fall for each other matching the shard to prove Jamie opened the cage himself (`4.3`), **BUT** after Tamara Lambrick blindsides Nixon at dinner by announcing her Saturday wedding to Nathaniel (`5.7`), Nathaniel confesses aiding the market woman to Nixon, **THEREFORE** a wounded Nixon hands his journal to Eldgard (`5.13–5.15`), who orders a hunt and cuts the East End's failing grid — blowing apart Gin Lane while Nathaniel recovers his erased 1873 memory that his father hid the pod's lock inside his five-year-old mind (`6.6–6.15`).  
+   - *`AND THEN` #2 (`5.10 → 5.13`):* Nixon covers for Nathaniel at table, Nathaniel vents to Alice in the mews (`5.11`), **AND THEN** Nathaniel abruptly walks into Nixon's office to confess aiding the Frost Killer without an on-screen trigger.  
+   - *`AND THEN` #3 (`6.6 → 6.8 → 6.12`):* Nathaniel slips cleanly into the workshop at dusk (`6.6`), **AND THEN** walks back to Harding House to ask Byron one question (`6.8`), **AND THEN** climbs right back out over the Harding roofs so Nixon can follow him (`6.12`).
+4. **THEREFORE** Nixon's dawn raid costs Nathaniel two fingers and the creature confesses both Miriam's death and Jamie's death (`7.2–7.9`), **THEREFORE** grieving Nathaniel tips off Nixon under a vow of Crown-seal Newgate custody while Josephine spots dyehouse blue on Alice's hem (`8.3–8.4`), **BUT** Eldgard overrides Nixon at the wedding breakfast and locks the child beside her dying mother under the Works (`8.10–8.14`).  
+   - *`AND THEN` #4 (Parallel Track, `3.14 → 9.11`):* Tamara outmaneuvers Hector for their dying father's coal empire **AND THEN** kills him in the Gin Lane crater (`9.6, 9.11`) — internally causal (`THEREFORE`/`BUT`), mechanically independent of opening the pod until her coal claims darkened London (`10.9`).
+5. **THEREFORE** Nixon silences his aunt Ada on the stair, breaks his uncle Marsh out of Newgate to jam the extraction wheel, and storms the Works with Nathaniel, Alice, and Byron (`9.2–9.10`), **THEREFORE** Nathaniel and Alice turn the lock open together — sealing Eldgard alive in crystal, plunging London into a lethal freeze that crowns Tamara's coal monopoly, and releasing the beacon that calls the ship — **BUT** when Alice freely offers the Lost One the ramp, the Lost One chooses the cold with her (`10.2–10.13`).
 
-#### Episode 1
-- **I believe:** A family has lit London for a century with a captive being. Jamie, the good son, is shown her, can't bear it, and frees her child. The child, mad with captivity, kills him without meaning to. A thief he planned to run with is pushed off a bridge and the child goes into her body. I'm fairly sure the mother, Josephine, is the figure on the bridge: a letter about "a son kept at home", then she leaves before midnight (Scs 7, 11, 16).
-- **Confused about:** What Jamie and Miriam are to each other. Lovers? Allies? Neither Sc 9 nor Sc 10 says, and the whole night hangs on it. "Vykra" (Sc 9) and "core-cut gallowglass" (Sc 6) arrive undefined. In Sc 17 the hall is "full of constables" and Jamie is "still breathing" with nobody beside him. Why is no one helping him?
-- **Who I care about:** Miriam first, at "Me. Always me" (Sc 6). Alice, peeling the orange (Sc 14). Nathaniel at "That's Nixon's chair, Nat" (Sc 3), more than at the misfire. Jamie at "I think it's a child" (Sc 10).
-- **I want:** Nathaniel to learn what Jamie saw. **I fear:** Alice opening the door to something with her sister's face.
-- **Attention dropped:** Sc 7 and Sc 9, where people pass ledgers, letters and coins. Two separate plot objects (ledger, ticket) and a tail, back to back.
-- **Next episode?** Yes. The last three scenes are the reason.
+### 2. Whose Story Is It?
+Ownership splits between **Nathaniel Harding** (framed by Episode 1 as nominal lead: first 1889 scene `1.2`, family wound `1.3`, final image `1.17`, sole mental key to the lock `10.2`) and **Alice Bounds** (who carries the clearest, most complete emotional arc from `1.14` to `10.13`).
+- **Nathaniel** wants a real place at his father's table and the truth of Jamie's death; he wrongly believes usefulness earns love; and in `10.2–10.3` he makes two choices Ep 1 Nathaniel could never make — letting Alice's hand turn the wheel he cannot turn alone (destroying his house's work), and walking away from his crystal-sealed father without his answer. *(Fault: in `10.2` his failing hand blurs into his moral choice.)*
+- **Alice** wants her sister back; she wrongly believes loving someone means holding onto them at any cost (`9.8`: *"You're mine"*); and her `10.12` choice — keeping Miriam's ticket in her pocket and telling the Lost One *"Go, if you want to. I'll know you chose"* — could never have been made by Ep 1 Alice sneaking into the rafters after Miriam (`1.6`).
 
-#### Episode 2
-- **I believe:** The child is wearing Miriam and doesn't know how to be a person. Alice has mistaken it for a miracle. Josephine killed Miriam and is now paying to plant the dead woman's sister beside her own son. The Harding light is failing in the east and coal men smell it. Nathaniel is hiding evidence from his best friend because he no longer trusts his father.
-- **Confused about:** How Alice misses it. The scar from fourteen is gone, there's no wound, the skin is cold an hour after drying, and she "blames her own tired eyes" (Sc 11). Then a healer handles the same cold skin and talks about lost speech (Sc 13). Why Nathaniel hides the shard and ticket from Nixon specifically (Sc 15): I infer the keys, but it's thin. How a searched murder room still has Jamie's coat with the ticket in it (Sc 14). Who Hector is, and what "the line" is.
-- **Who I care about:** The girl, at the buttons (Sc 5): the first moment she isn't a threat. Nathaniel and Nixon under the umbrella (Sc 6) and at "He made me go upstairs and do it" (Sc 10). Josephine, horribly, with the ribbon pin (Sc 14). Jennie at the door.
-- **I want:** Jennie to say it out loud. **I fear:** Alice working for the woman who killed her sister and liking her.
-- **Attention dropped:** Sc 8 (tally, coal quantities) and Scs 9-13, where the girl is dried, dressed and examined and two other pairs pour tea. Each is good; together they stall.
-- **Next episode?** Yes. "Bounds." / "No." and the door are both superb hooks.
+### 3. Major Turns: Character Choice vs. Plot Convenience
+- **Earned character choices:** Jamie breaking the cage (`1.15`); Josephine ambushing the bridge & hiring Alice (`1.16, 2.16`); Alice trusting Miriam (`1.14`); Nathaniel lying to Nixon (`2.15, 3.13`); Nixon handing Eldgard the journal out of toast-bruised pride (`5.7 → 5.14`); Eldgard refusing 12 minutes of warning whistle (`6.15`); Alice opening the door (`7.10`); Josephine springing the blue-hem trap (`8.4`); Eldgard pulling rank (`8.10`); Nixon checking his papers over dying Ada (`9.2`); Tamara killing Hector (`9.11`); Alice sparing Josephine & offering the ship (`10.6, 10.12`).
+- **Strained or plot-convenient turns:** Alice bringing her fugitive sister to her surveillance target's door (`3.7a`); Nathaniel confessing in `5.13` without a trigger; Nathaniel walking back to Mayfair (`6.8`) after reaching the workshop clean (`6.6`) so Nixon can tail him (`6.12`); Nathaniel kicking Alice out of *her own Gin Lane flat* (`7.11`); Nixon sitting politely through vows and breakfast (`8.9–8.10`) *after* already reading the Hargrave massacre (`8.7`).
 
-#### Episode 3
-- **I believe:** The girl kills when Alice is threatened. Nathaniel suspects she's tied to Jamie's death (the cold doorway, Sc 7a) and shelters her to get answers before his father does. Eldgard invents a monster called the Frost Killer and makes Nixon sign for it. Nathaniel is discovering he lies as well as his father.
-- **Confused about:** Why Alice brings her sister, after a massacre, to the door of the man she's paid to spy on. Nothing between Sc 7 and Sc 7a says. What Alice now thinks Miriam is: her sister has just burst spears of ice out of the floor and nobody asks how. What Ajax's men were after: Alice, Miriam or the stolen ledger.
-- **Who I care about:** Nixon, at "I do what I'm told because if I don't, I sleep in the mews" (Sc 13), the best line so far. Tamara reciting the names (Sc 15). Nathaniel becomes interesting the second he enjoys the lie.
-- **I want:** Nixon to catch him. **I fear:** Nixon catching him.
-- **Attention dropped, and something worse:** Scs 9-10. A boy with a basket has just been killed. Within the hour Alice and Nathaniel are flirting about a waistcoat and the sisters are doing chair comedy. It isn't that they're dull. I stopped believing the dead mattered to them. It is odd that Hector, the villain, is the only one who mourns them in public (Sc 14).
-- **Next episode?** Yes. "I know you."
+### 4. The Question Keeping Me Watching
+Externally: **"What happens to three million Londoners when the cage under Tyburn breaks?"** (`1.5, 4.15, 9.9`). Internally: **"Is keeping someone the same as loving them?"** (`9.9`: *"Did you love me, or did you keep me?"*). The ending answers both at real cost: freeing the prisoner **freezes hospital wards and poor families on screen (`10.7`)** and hands London to Lambrick coal (`10.9`), while the only bond that survives (`10.12`) survives because Alice opens her hand.
 
-#### Episode 4
-- **I believe:** The light is a body dying. The family needs the child as the next battery. Everyone else is making smaller moves around that: coal men exposing the shortage, Grise selling a sighting, Josephine learning Jennie's address from a stain. Nathaniel now knows Jamie opened the ornament himself.
-- **Confused about:** Who the note in Sc 10 names ("the girl who walked her out": Jennie?). Why Alice, with a wanted poster out, walks her sister across London at noon (Sc 8). She's given a reason, Ajax getting the address, but it's a bad trade. What Nathaniel now believes about the girl: her frost matches the banister, and he shows her a drawing rather than asking her about Jamie.
-- **Who I care about:** Nixon and Ada over the spectacles (Sc 6): "You can cut it yourself this time." The Duke, who arrives in this story fully formed (Scs 11-12). Jennie: "I'm a good messenger. It's a terrible message."
-- **I want:** Nixon to go back to Marsh. **I fear:** the child back in the glass.
-- **Attention dropped:** Scs 4-5, a register, a prison, wings and a stair for one word. Sc 10, more paper changing hands. Two near-kiss beats inside one scene (Sc 3).
-- **Next episode?** Yes. The tag gives the season a clock at last. Before that I'd have said maybe: the hunt is wide but not tightening.
+### 5. Removable Storylines
+- **Silas's off-screen cipher leak (`4.2, 5.2, 5.9, 10.9`):** Liftable without changing the ending (falling eastern lamps + Westminster dimming already expose the crisis).
+- **The Newgate aerial tower/wing stunts (`9.3` back half, `9.5`):** Marsh is essential at the wheel (`9.10`); the falling glass tower and torn-wing dive change nothing.
+- **The Lambrick succession (`3.14–3.15, 7.12, 8.8, 9.6, 9.11`):** Mechanically independent of opening the pod, **but thematically indispensable** — Tamara winning the dark prevents Episode 10 from playing as a naive liberation fairy tale.
 
-#### Episode 5
-- **I believe:** One dinner breaks four people. Tamara takes a chair at the table and loses Nixon. Nathaniel lets Nixon lie for him in front of everybody, then confesses too late. Nixon, hurt twice in a night, gives the journal to Eldgard. The girl knows more than she says and is drawing the inside of her own prison.
-- **Confused about:** The obvious one: Nixon knows Nathaniel is hiding her and Nathaniel won't say where. He has a workshop. Why does nobody just go there tonight? How Nixon knows Josephine keeps Alice "off the Harding staff ledger" (Sc 13), which would tell him Alice works for her. Why Jennie names Miriam to the Guard when she is protecting the sisters: the scene has to explain its own cleverness (Sc 5). What the ring turning toward Byron's palm means (Sc 3).
-- **Who I care about:** Nixon, completely. The hand squeeze under the toast (Sc 7) is the best use of a set-up in the show so far. Tamara, for wanting the chair more than him and knowing it (Scs 6, 10a). Eldgard, for ten seconds, when he learns Jamie wasn't alone (Sc 15).
-- **I want:** Nixon to knock on that door. **I fear:** Saturday.
-- **Attention dropped:** Scs 1, 2, 3, 5, 9, 12: statements, estimates, wage sheets, a ring. I followed Ajax and Jennie's deal by rereading it. The dinner is gripping and the paperwork around it isn't.
-- **Next episode?** Yes, strongly. It is the best-built hour so far from Sc 6 on.
+### 6. Is the Ending Surprising and Inevitable?
+**Emotionally yes; physically 85% earned.** Earned by `1.1` (crushed beacon → `10.2/10.10`), `1.14` (half orange → `10.13`), `4.1/10.1` (broken word/acid key → `9.9/10.3`), `6.5` (*"wearing her bones"* → `10.12`), `7.4` (two fingers → `10.2` `"Us"`), `8.8` (undone left cuff → `9.11`), and `9.9` (`"son or lock?"` cut off → `10.3`). Missing on screen: planting Byron's crystal-shield ring rule in `5.3` before `6.15`, showing Hector's stolen Gin Lane audit on camera in `1.7`, visibly dramatizing Nathaniel's moral *decision* in `10.2` before his hand slips, and bridging Alice 4.5 miles west from Shadwell (`10.8`) before `10.12`.
 
-#### Episode 6
-- **I believe:** Everyone is told the truth by the wrong person. Jennie learns Miriam is dead and keeps it from Alice. Nathaniel learns his gift was put in him and his father wiped the memory. Josephine learns what is living with the girl she hired. Eldgard knowingly kills a street to keep the Crown out of his cellar.
-- **Confused about:** What saved Byron. A green shell closes round him (Sc 15) and the only preparation is a ring turned over a dinner tray in Ep 5 Sc 3. Why the workshop has been safe until tonight. Why the girl tells Jennie the truth so easily (Sc 5) and leaves Alice in the dark. Why Nathaniel, knowing about the woman in the pod, says nothing of it to Alice in Sc 13.
-- **Who I care about:** Jennie, on her knees at the boots (Sc 5). This is the scene of the season so far. Byron with the fork and cloth (Sc 8). Alice putting the envelope on the bench herself (Sc 13).
-- **I want:** Alice to be told, by Jennie. **I fear:** Nixon at that window.
-- **Attention dropped:** Sc 2, and Sc 14's first half. Barely. Sc 11 felt like a stop on the way: Alice breaks in for a page she can't read and is told a secret instead.
-- **Next episode?** Yes. The street lifting is the first time the light's price is visible.
+### VERDICT: **WORKS WITH A STRUCTURAL FAULT**
 
-#### Episode 7
-- **I believe:** This is the hour the show has been building to. Alice is told Miriam is dead by the thing wearing her. Nathaniel is told how Jamie died by the thing that killed him, and that it was sheltering in his own workshop. He reaches for the device; she opens the door. Nobody is wrong.
-- **Confused about:** Very little that matters. Why Nixon, watching the workshop all night, waits until dawn. Where Garrow came from. He is named and killed inside one scene. Why Nathaniel, told she'd go into her mother's pod, still says "Hold her still". I think that's grief, and it works.
-- **Who I care about:** The girl on the step, pulling on mittens she doesn't need (Sc 8). Alice hanging the coat back on the peg (Sc 10). Byron collecting names (Sc 6). Nathaniel asking if Jamie was still calling (Sc 9).
-- **I want:** Alice to go back for her. **I fear:** Alice going back for her and leading them there.
-- **Attention dropped:** Sc 7 is hurried. Sc 12 is three scenes long and lands straight after the most painful sequence in the show. Good material, wrong moment.
-- **Next episode?** Yes. Best episode so far, by a distance. Scs 8-11 are what I'd show someone to sell the series.
+**Defense:** Dramatically, morally, and thematically, *The Green Gallows* is prestige television with real teeth: ten episodes of tragic irony, tactile physical motifs, an antagonist whose arithmetic proves partly true (`10.7`), and zero cheap outs in the finale. Its structural fault is **a hollowed-out middle-to-late decision spine for its co-leads (especially nominal lead Nathaniel between `4.3` and `10.2`), compounded by draft-layer blocking collisions and bible facts left in unshootable prose.** Crucial mechanics (what Hector's stolen ledger proves, what Byron's ring does, what the Harding aura is, why Alice chooses Nathaniel's door in `3.7a`, why Nathaniel walks back to Mayfair in `6.8` only to get tailed in `6.12`, why Nathaniel evicts Alice from her own flat in `7.11`) rely on authorial shorthand rather than dramatized cause-and-effect.
 
-#### Episode 8
-- **I believe:** A wedding, an arrest and a revelation on one clock. Josephine reads the hem, the girl is taken in Miriam's name, Nixon thinks he has put her out of his father-figure's reach, and he hasn't. When he finally gives an order of his own, the man doesn't move. The girl ends the hour facing her mother through the glass.
-- **Confused about:** Why Nathaniel, who has known since Ep 6 that there's a woman in a pod, and was told in Ep 7 that the girl would be next, tells Nixon only about Jamie (Sc 3). That one sentence would have stopped the whole episode. What Tamara fears about "what opening it will call". And then: the girl is inside by noon, and all three of her rescuers wait for a train at dawn (Sc 13).
-- **Who I care about:** Nixon hearing himself say "Mine" and nobody moving (Sc 10). The girl shifting along the seat to keep Alice in sight (Sc 6). Alice's "Did Miriam see you coming?" (Sc 5). Hector with the heel of bread (Sc 8). I like him now, which worries me.
-- **I want:** Alice to have finished that conversation with Josephine. **I fear:** the second restraints.
-- **Attention dropped:** Sc 13. The show is running and then sits down on a bench for a night. Also the traffic of cards, orders, counterorders and custody columns in Scs 5-10, which I had to track like a timetable.
-- **Next episode?** Yes, for the girl. Slightly less urgently than I should want it, because the heroes don't look urgent.
-
-#### Episode 9
-- **I believe:** Every debt is being called in on one Sunday. Nixon kills the woman who raised him to catch a train. The Duke ends the Hardings in law. The girl asks whether her love was put in her; Alice says it doesn't matter. Eldgard asks his son for help for the first time and it's the worst thing he could do. Tamara buttons her brother's cuff.
-- **Confused about:** Why Ada would call Eldgard on Nixon at all (Sc 2). She sent her own brother his spectacles, and now she'd raise the house to keep him in a cell? The scene gives no reason. If only Nathaniel can turn the lock, why has Eldgard spent eight episodes ignoring him, and why didn't he need him the moment the child was caught? What Morgana's plan was: "the elder to resist, the younger to understand". "And the woman on the bridge?" is a question I couldn't finish.
-- **Who I care about:** Marsh with his arm through the spokes, in Ada's spectacles (Sc 10). Byron at the door. Nixon's "Did you love me, or did you keep me?" and Eldgard's "Yes" (Sc 9). Hector, dying (Sc 11). The girl: "If he's going to save me, let him mean it."
-- **I want:** Nathaniel to choose with Jamie in the room, in his own words. **I fear:** Eldgard's numbers being right.
-- **Attention dropped:** Scs 3 and 5. Falling towers, wings, leap-boosters, bombs, an ore wagon: a different, louder show, minutes after Ada dies. Nixon should be a man who has just killed his mother in all but name, and he's doing stunts.
-- **Next episode?** Yes. But the hour leaves the breaking glass to end in a crater with the B-story. It's one of the best scenes in the season, and it took me away from the thing I was holding my breath for.
-
-#### Episode 10
-- **I believe:** The light ends, and it costs what Eldgard said it would. Morgana keeps him the way he kept her. Tamara inherits the city's warmth. Alice does the one thing nobody in this story has managed: she loves someone and leaves the door open. The girl stays.
-- **Confused about:** What Nathaniel decided. His hand slips, "Jamie's ghost is still in the room", Alice takes his hand, and the wheel turns (Sc 2). I never see him answer his father or forgive the girl. Why she leaves with Morgana without looking back (Sc 4), then stays (Sc 12): I like both moments, but nothing between them shows her changing her mind. What the ship is to London. It knocks down spires and nobody in the story reacts.
-- **Who I care about:** Alice at the foot of the ramp (Sc 12). Nathaniel in front of the crystal, waiting for an answer (Sc 3). The ticket (Sc 8). Lord Lambrick: "Don't make me regret the one who lived." The orange.
-- **I want:** One more scene between Nathaniel and the girl who killed his brother. There isn't one.
-- **Attention dropped:** Between Sc 3 and Sc 12. The climax is over by the third scene and there are ten more before the choice that matters. Several are excellent alone (8, 11); in a row they felt like a queue of threads waiting to be closed. The ship took me out.
-- **Would I watch season two?** Yes, for Alice, the girl, Nixon and Tamara. I noticed I didn't say Nathaniel.
-
-**What the log shows.** I said yes to the next episode every time, but the reason changed. Early on it was the premise. From Episode 6 it was Alice, the girl, Nixon and Tamara. By the end I listed the people I'd come back for and left out Nathaniel without noticing.
+**Strongest Counter-Argument (The Case for Plain `WORKS`, or Conversely `DOESN'T WORK YET`):** From one side, judging this as a single-hero mystery misreads an ensemble tragedy (*Arcane* / *Succession*) where Alice, Nixon, Tamara, and Nathaniel carry four quarters of one machine, and every seam listed above is fixable inside existing scenes without altering a single character ending. From the harsher side, because Alice never confronts what her sister is between `3.6`'s massacre and `7.9`, and Nathaniel never voices or debates the pod dilemma between `6.8` and `10.2`, a skeptical reader could argue the middle four episodes substitute informant paperwork for the core emotional confrontation (*confidence in `WORKS WITH A STRUCTURAL FAULT`: 85%*).
 
 ---
 
-## Stage 2: does the story work?
+## Stage 3 — Intention Against Page
 
-### 1. The season in five sentences
+### A. In Canon / Dossiers, Missing From the Screen
 
-1. A family secretly runs London on a captive being, **but** its heir can't bear it and frees her child, **therefore** he dies, and the child takes the body of the thief his mother has just killed to keep him home.
-2. The surviving son wants to know what happened to his brother, **but** the suspect turns up at his own door, **therefore** he hides her and lies to his best friend.
-3. The lie comes out, **therefore** the friend hands it to the father, who hunts her, **but** the light is failing and the father sacrifices the East, **therefore** in the wreckage the girl admits she isn't Alice's sister and that she killed his brother.
-4. Alice sends her away, **but** can't stay away herself, **therefore** the trail leads straight to the girl, and the arrest meant to keep her from the father delivers her to him.
-5. The father needs his son's mind to lock her in, **but** the son opens the pod instead, **therefore** London goes dark and people die, **but** the girl, free to leave at last, stays.
+1. **Hector's Gin Lane Housing Audit (`episodes/episode-01.md` header vs. `1.6, 1.7, 4.10, 6.14, 7.12, 9.11`) — `FAULT`:** Header states *"Hector's private audit of the Ring under Gin Lane, proving its housings are fractured."* On screen it is only *"a ledger"* (`1.6–1.7`) and *"the audit"* (`4.10`) until unshootable narrator prose names it in `6.14`. Should land on camera in `1.7` (Grise reading the Gin Lane diagram) or `4.10`.
+2. **Byron's Single-Use Protection Ring (`canon/world-and-rules.md` line 63 vs. `5.3, 6.15`) — `FAULT`:** Canon states *"A surge crystallizes its stone into a close shell around its wearer... protects one person once."* `5.3` shows only a chipped ring turned toward Byron's palm, making `6.15`'s crystal cocoon look unplanted. Should land in `5.3`.
+3. **Unfilmed Cold Opens in Episodes 2 & 8 (`canon/season-one.md` Cold Opens table vs. `episode-02.md` & `episode-08.md`) — `FAULT`:** `Ep 2` (*"Nathaniel as a boy: a shadow, eyes as limitless as the sky, a shriek"*) and `Ep 8` (*"Hargrave freezes in one night. A child survivor in Alistair's coat"*) sit only in header notes with no numbered scenes under `## Scenes`, starving `3.16`, `6.7`, `8.7`, and `8.12`.
+4. **The Harding Aura (`canon/world-and-rules.md` lines 28, 42–46 vs. `1.5, 5.15, 9.8`) — `FAULT`:** Canon defines a bloodline-only field (*"amplifies loyalty... Jamie's 1873 imprint made him immune"*). On screen `"the quiet"` (`1.5, 5.15`) reads purely as mood, so Morgana's `9.8` line (*"The elder to resist"*) leaves viewers asking: *resist what?* Should either be spoken in `6.8/9.8` or cut from Season 1.
+5. **Ada's Lamp Saint Faith & Her Dying Words (`characters/ada-hargrave.md` vs. `8.12, 9.2`) — `FAULT`:** Dossier gives Ada's belief (*"Our dead became the light"*, explaining why she once reported Marsh) and her heartbreaking stair plea: *"'I'm saving you, love. We're not them. We were never going to be them. We're Hargraves.'"* In `9.2` she dies without speaking a word. Must land in `9.2` (and `8.12`).
+6. **The Lost One's Dossier Apology & Canon Want (`characters/the-lost-one.md` vs. `Ep 5` & `7.9`) — `FAULT`:** Her dossier's sharpest line — *"'Eight posts, Alice. She counted them with you. She never once moved. I would have moved.'"* — is missing from `7.9` (replaced by *"confirms it from Miriam's memory"*). And her canon **Want** (*"to free her mother"*) never appears on screen before `7.9`, weakening `10.4` and `10.7a`.
+7. **Why the Offspring Flew to Blackwood Bridge + Jamie's Half-Cowardice (`world-and-rules.md` Rule 3; `jamie-harding.md` vs. `1.10, 1.15`) — `FAULT`:** Canon states Jamie freed *"the child, not the mother (he can't bring himself to darken London)"* — the exact choice Nathaniel inherits — and that the escaping child *"left Jamie carrying his thought of Miriam at the bridge."* Neither is on screen in `1.10` or `1.15`.
+8. **Josephine's Vykra Mirror & Unplanned Kill (`characters/josephine-harding.md` lines 9–10 vs. `2.16, 6.9, 8.5, 10.6`) — `TASTE / WEAKNESS`:** *"Thirty years ago Josephine was a Vykra girl who escaped the guild by marrying a Harding: Miriam's exact plan"* and *"'I didn't go there to kill her. My hands did.'"* Never reaches the viewer in `6.9`, `8.5`, or `10.6`.
+9. **The Accelerating Countdown Cards (`world-and-rules.md` line 11: `THE LIGHT HAS 49 DAYS → 0`) — `FAULT`:** Absent from all ten episode files.
 
-That's a sound chain. The places where only "and then" fits:
+### B. Contradictions & Characters Acting Against What They Know
 
-- **3.7 to 3.7a.** *And then* Alice brings her sister to the door of the man she's paid to watch. No reason is given for the most important arrival in the season.
-- **8.3 to 8.5.** Nathaniel tells Nixon about Jamie, *and then* Josephine's card supplies the address. Nathaniel's choice affects where the girl is booked, but it doesn't cause the arrest.
-- **8.13.** The girl is inside the Works by noon, *and then* everybody waits for a train at dawn.
-- **9.3 and 9.5.** The tower, the wings and the wagon. Nixon needs Marsh out. How he gets out changes nothing.
-- **10.10.** The ship is caused by the pod, but what it does to the city causes nothing afterwards.
-
-### 2. Whose story is it?
-
-| | Wants | Wrongly believes | The finale choice they couldn't have made in Episode 1 |
-| --- | --- | --- | --- |
-| **On paper: Nathaniel** | His father's respect, then the truth about Jamie | That being useful is being loved | To refuse his father the first time he's ever asked for something (10.2). He does it, but the scene stages it as a failing hand |
-| **On the page: Alice** | Her sister | That love means holding on | "Go, if you want to. I'll know you chose." (10.12). Fully dramatised and fully earned |
-
-Nathaniel is not passive early on. He hides the shard (2.15), takes the girl in (3.7a), misdirects the search (3.13), confesses (5.13) and refuses to name her hiding place. He is a strong lead for five episodes. But after matching the shard in 4.3 he mostly stops investigating. The truth about Jamie, his own mind and the light is brought to him by the girl, a shock from a coil (6.6) and a butler he asks one question (6.8).
-
-### 3. The major turns
-
-| Turn | Chosen or suffered? | Would they really do it? |
-| --- | --- | --- |
-| Jamie frees the child (1.15) | Chosen | Yes. "I think it's a child" is enough |
-| Josephine kills Miriam (1.16) | Chosen | Yes, though the page never says she didn't mean to |
-| Alice accepts the girl as Miriam (2.11) | Chosen | **Strained.** Missing scar, no wound, cold skin. Grief covers one of those, not all three |
-| Nathaniel shelters her (3.7a) | Chosen | Yes. "I want her first" is excellent |
-| Alice goes to his door (3.7a) | Unexplained | **Not as written** |
-| Nixon hands over the journal (5.15) | Chosen | Yes. The best-motivated betrayal in the season |
-| Nobody searches the workshop (5.13 to 6.12) | Avoided | **No.** It's the first place his best friend would look |
-| Alice confesses the contract (6.13) | Chosen | Yes, and kindness is what makes her do it |
-| Eldgard cuts Gin Lane (6.15) | Chosen | Yes, chillingly |
-| "You're not her" and the open door (7.9, 7.10) | Chosen, three ways at once | Yes. All three are right |
-| Nathaniel tells Nixon about Jamie but not the pod (8.3) | Chosen | **No.** She told him the pod was next. He'd say so |
-| Josephine reads the hem (8.4) | Chosen | Yes. A lovely trap |
-| Ada raises the alarm on Nixon (9.2) | Chosen | **Not on the page.** The dossier has the reason; the scene doesn't |
-| Tamara kills Hector (9.11) | Chosen | Yes |
-| The pod is opened (10.2) | **Half chosen** | See the verdict |
-| The girl leaves, then stays (10.4, 10.12) | Chosen | The staying, yes. The leaving is unexplained |
-
-### 4. The question that keeps me watching
-
-For a viewer it's this: **what happens when Alice finds out what she's been loving?** It's asked at 2.9, and it is answered twice, at a cost, in 7.9 and 10.12. That is the engine, and it works.
-
-The larger question, whether the light is worth what it costs, isn't put to anyone who can act on it until 9.9. The answer does cost something real (10.7), but nobody the viewer knows pays it, and Nathaniel is never faced with one particular death.
-
-### 5. What could go without changing the ending
-
-- **The Newgate spectacle** (9.3, 9.5). Marsh is needed. The falling tower isn't.
-- **The stolen audit** (1.7, 4.10, 6.14, 7.12, 9.11). It never changes what anyone does. Tamara kills Hector because he ordered her killed. It gives his death a sharper edge, which is worth keeping if the thread gets lighter.
-- **The Lambrick succession** doesn't change the ending of Alice's or Nathaniel's story. I would still keep it. It's the season's best-made subplot, and it answers the same question about love and use.
-- **Jennie's first statement** (5.1, 5.5, 5.12). Three scenes, and Nixon could reach the same doubt from the search map alone.
-- **The ship's destruction** (10.10). The ship is needed. The falling spires aren't.
-
-### 6. Surprising and inevitable?
-
-**The ending between Alice and the girl: yes.** It's earned by 1.8 (the ticket), 1.14 (the orange), 7.1 and 8.1 (eight posts, then nine), 9.8 ("You're mine", which is the wrong answer) and 10.12 (the right one).
-
-**Eldgard kept in glass: yes.** Earned by 1.5, 9.9 and Byron's shell in 6.15.
-
-**Nathaniel opening the pod: inevitable but not surprising,** because the lock is built for him and the deciding is skipped. Three things are missing: him saying what he knows, a moment alone with the girl who killed his brother, and an answer to his father.
+1. **1840s Marsh inside Alistair's unread 1780 cipher (`8.7` vs. `6.2`) — `FAULT`:** `6.2` states no Harding read Alistair's 1780 book in a hundred years; `8.7` has Nixon find *"a reference to Marsh's boyhood work in the draw room"* (~1840s) inside Alistair's pages.
+2. **Who authored 1873, and when did Eldgard know he needed Nathaniel (`9.8` vs. `9.9` & `continuity-and-reveals.md`) — `FAULT`:** `9.8` and `world-and-rules.md` state Morgana's child planted Nathaniel's mind; minutes later in `9.9` Eldgard says *"I put that mind in you, Nat"* (echoed by a row in `continuity-and-reveals.md`), and claims *"Tamara's page proved it last night"* right before claiming he knew since 1873.
+3. **Wheelchair-bound Lord Lambrick walking a Harding service passage (`2.12` vs. `3.15, 8.9`) — `FAULT`:** `2.12` has Tamara drop Nixon's hand *"at the sound of her father's voice in the passage"*; `3.15` and `8.9` establish her father cannot walk and is confined to a wheeled chair.
+4. **Leadenhall canopy teleported 1.5 miles to Clerkenwell + `"three doors"` leftover (`3.7, 3.7a, 3.13`) — `FAULT`:** `3.7a` opens in Clerkenwell still *"under a lowered paper star"* from Leadenhall Market with zero motive for Alice to pick her surveillance target's door; `3.13` says *"three doors from his workshop"* when `3.8–3.10, 3.16` put them *inside* it. Also `3.5` says *"slipped Ren"* without a prior Ren drop-off, and `1.9` drops *"Vykra"* before `2.2` defines it.
+5. **Alice's missing Mayfair household cover & impossible `"bridge night"` search (`4.13, 6.11` vs. `3.3`) — `FAULT`:** `3.3` gives Alice an envelope in Shadwell without establishing a Mayfair maid/seamstress cover for `4.13`; and in `6.11` Alice searches Grise's ledgers for *"the bridge night"* when nobody has ever told Alice anything happened on a bridge (`8.2` is two episodes later).
+6. **Grise selling Jennie before Jennie returns (`4.10` vs. `4.14`) — `FAULT`:** `4.10` (*afternoon*) sells Jennie's name hours before Jennie comes back at dusk (`4.14`) lying that she lost them.
+7. **Unshootable epistemic prose (`5.3` & `5.6`) & unforced confession / unsearched workshop (`5.13 → 6.12`) — `FAULT`:** `5.6`'s `"Tomorrow will do"` blurs whether Nixon knows about the engagement before `5.7`; `5.13` lacks `continuity-and-reveals.md`'s trigger (*"Nixon remembers the map"*); and once Nathaniel admits hiding her (`5.13`), neither Nixon nor Eldgard checks Nathaniel's known Clerkenwell workshop until Nathaniel gratuitously walks back to Harding House (`6.8`) after reaching the workshop clean (`6.6`) and climbs back over the roofs (`6.12`).
+8. **Tamara in two places on Thursday night (`6.14` vs. `6.15`) — `FAULT`:** `6.14` puts Tamara in Mayfair's Harding library when a Works runner announces tonight's cut; `6.15` puts her back inside the Tyburn Works arguing before the cut.
+9. **Nathaniel evicting Alice from *her own flat* + phantom device (`7.9–7.11 → 7.15`) — `FAULT`:** Staged in **the Bounds room** (an address Nat never learned, already checked by the Guard in `5.13`), Nat holds his workshop cold-sink device after a rooftop raid and amputation (`7.2–7.5`), and tells Alice *"I'd rather you went"* (`7.11`), kicking her out of her own home and stranding `7.15`'s messenger logic.
+10. **Withheld pod truth (`6.13, 8.3`) & withheld killer truth (`8.13 → 9.7`) — `FAULT`:** Knowing about the woman in the pod (`6.8`) and that the girl goes into it next (`7.9`), Nathaniel tells neither Alice (`6.13`) nor Nixon (`8.3` — when one sentence about the pod would alter the entire arrest). Conversely, Alice learns Josephine killed Miriam (`8.2`), confronts Josephine (`8.5`), then sits beside Nathaniel all afternoon/night (`8.13`) and into `9.7` without mentioning his mother.
+11. **Nixon sitting calmly through wedding vows after reading the Hargrave massacre (`8.7 → 8.9–8.10` vs. `continuity-and-reveals.md` line 41) — `FAULT`:** Canon says Nixon learns the truth *"hours after he delivers the Lost One"*; `8.7` has him read it *before* the `10:15` ceremony.
+12. **Passive armed guards & `"And the woman on the bridge?"` (`9.8` vs. `world-and-rules.md` Rule 3) — `FAULT`:** Armed core guards passively watch Alice saw straps on the gallery; and `"And the woman on the bridge?"` falsely implies Morgana orchestrated Miriam's bridge death. Also *"kills by touch"* (`world-and-rules.md`) contradicts `3.6`'s ranged floor-ice spears (update the rule, keep the scene).
+13. **Extinguished candle burning lower & 4.5-mile dawn footrace (`10.6`; `10.7a–10.12`) — `FAULT`:** `10.6` pinches out Josephine's candle right before *"An hour later the candle is lower"* (needs 4 words noting Josephine relit it with `10.10`'s matches); Alice in Shadwell (`10.8`) cannot cross 4.5 miles of snowdrifts at dawn to catch the Lost One halfway up a Tyburn ramp she was already sitting beside (`10.7a`). Plus leftover writer notes sit inside `3.8, 5.9, 8.4, 8.10, 9.7`.
 
 ---
 
-## Stage 3: what's in the notes but not on the screen
+## Stage 4 — Scene Map & Fourteen Core Ratings
 
-### The ones that matter most
+### Complete 153-Scene Map (+ 2 Unstaged Header Cold Opens = 155 Entries)
+*(Distribution: **21 `A`** [13.5% — used strictly for signature scenes remembered a week later], **72 `B`**, **36 `C`**, **8 `D`**, **15 `X`**, **3 `unproven`** where unwritten dialogue carries the whole scene.)*
 
-| # | In canon | On the page | Where it should land |
-| --- | --- | --- | --- |
-| 1 | **Ada's reason.** Dossier: "I'm saving you, love. We're not them. We were never going to be them. We're Hargraves." She touches his cheek as she says it | 9.2 has none of this. She reads his papers, follows him and shouts. She looks like an informer, and her death loses most of its tragedy | 9.2 |
-| 2 | **The apology.** Lost One's dossier: "Eight posts, Alice. She counted them with you. She never once moved. I would have moved." | 7.9 says only that she "confirms it from Miriam's memory". This may be the best line you've written, and it isn't in the scene it was written for | 7.9 |
-| 3 | **Jamie dodged this same choice.** Dossier: he frees "the child, not the mother (he can't bring himself to darken London)... Half heroism, half cowardice." | 1.10 gives only "I think it's a child". Nathaniel inherits the exact choice his brother couldn't face, and nobody ever learns that | 1.10, then 7.9 or 10.2 |
-| 4 | **What the girl wants.** Dossier: "Wants: to free her mother." | She never says or shows it before 7.9. So when she walks out beside Morgana in 10.4, it comes from nowhere | Eps 3 to 6 |
-| 5 | **Josephine was Miriam.** Dossier: "a Vykra girl who escaped the guild by marrying a Harding: Miriam's exact plan." | A knot in burning gloves (2.16). Nobody says it, so the mirror is invisible | 6.9 or 10.6 |
-| 6 | **She didn't mean to.** "I didn't go there to kill her. My hands did." | Not in any scene | 8.5 or 10.6 |
-| 7 | **Jamie and Miriam are lovers.** | The closest the page comes is Grise's "with a man" (2.2) | 1.10 |
-
-### Whole ideas that never arrive
-
-- **The Harding aura.** Canon gives it four rules. The word isn't in any scene. "Do you feel the quiet?" (1.5) and "the quiet of the house settles over him like a hand" (5.15) are lovely, and they read as mood. As a result "The elder to resist" (9.8) means nothing to a viewer: resist what?
-- **The Lamp Saint faith.** *Our dead became the light.* It explains Ada completely, and no scene mentions it. "I forgave them before you were born" (8.12) hints at it.
-- **The countdown card.** Canon: "every episode opens on the engineers' remaining-light estimate", from 49 days down to 0. It's in no episode file. The first clock a viewer gets is 4.15.
-- **Why the wound and scar are gone.** Canon explains it: the cold sealed her. No scene does, so 2.11 plays as Alice failing to notice, not as something uncanny.
-- **Why Alice goes to Josephine.** The Episode 10 notes say she thinks "she has lost her sister twice". 10.6 opens with her already there, knife out.
-- **"The audience should finish the season unsure he was right."** 10.7 gives deaths in general: a family, a ward. Doubt needs somebody we know, or somebody Nathaniel has to look at.
-
-### Contradictions
-
-| # | Conflict | Kind |
-| --- | --- | --- |
-| 1 | **Alistair's book mentions Marsh's boyhood** (8.7). Alistair was born about 1750 and no Harding has read the book in a hundred years (6.2). Marsh is Ada's brother and she was born about 1829. The book can't know him | Fault |
-| 2 | **Who planted the lock in Nathaniel?** World rules and 9.8: the child did, on her mother's orders. Eldgard in 9.9: "I put that mind in you, Nat." `continuity-and-reveals.md` also says Eldgard did it. If he's lying or taking credit, the scene needs to show it | Fault |
-| 3 | **When did Eldgard learn he needs Nathaniel?** "Tamara's page proved it last night" (9.9), yet in the same speech he has known since 1873 that Nathaniel holds the lock. If he knew, eight episodes of ignoring him need a reason | Fault |
-| 4 | **The Episode 8 notes say Nathaniel's "truthful account puts the Lost One in his father's hands".** In the scenes, Josephine's card does | Fault |
-| 5 | **Where are the sisters?** 3.13 says they're "three doors from his workshop". 3.9 and 3.16 have them inside it | Fault, one word |
-| 6 | **Her cold "kills by touch"** (world rules). In 3.6 ice bursts out of the floor and kills across an aisle | Fault in the rules, not the scene |
-| 7 | **Miriam was knifed** (6.9, dossier). 8.2 and 9.4 say only that Josephine put her over the rail. Jennie saw it, so her sworn account ought to include the knife | Minor |
-| 8 | **"Fed the East through the worst nights of the frost"** (9.6). The first cart left on Friday night (7.12) and this is Sunday morning: two nights | Minor |
-| 9 | **Nathaniel "has slept here since he gave his second statement"** (6.3). That was last night | Minor |
-
-### Characters acting against what they know
-
-- **Alice, 3.7a.** She's been told to keep him away from the river and to report on him. He's the one address Grise can connect to her. She goes there, and the page never says why.
-- **Everyone, 5.13 to 6.12.** Nixon knows Nathaniel hid the woman and won't say where. Nathaniel has a workshop. Nixon tails him for a day instead of knocking on it.
-- **Nathaniel, 8.3.** He knows about the pod (6.8) and has been told the girl goes in it next (7.9). He makes Nixon swear to keep her from Eldgard and doesn't say why.
-- **Nathaniel, Alice and Nixon, 8.13.** They have a Lantern-Captain, a freight entrance and a girl who may be put in a pod at any moment. They go to separate benches.
-- **The constables, 1.17.** The hall is full of them and Jamie is upstairs, alive and alone.
-
-### One thing you've planted and not picked up
-
-In 4.6 Nixon promises Ada he'll come on Sunday and carve. By the calendar in `continuity-and-reveals.md`, Episode 9 **is** Sunday. She dies on the morning he promised to come. The scene says only "He has promised to carve on Sunday." It should know what day it is.
-
----
-
-## Stage 4: scene map
-
-| Ep | A | B | C | D | X |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 11 | 3 | 0 | 1 |
-| 2 | 2 | 9 | 6 | 1 | 1 |
-| 3 | 1 | 9 | 4 | 0 | 3 |
-| 4 | 0 | 9 | 4 | 2 | 0 |
-| 5 | 1 | 5 | 6 | 3 | 1 |
-| 6 | 3 | 7 | 5 | 0 | 0 |
-| 7 | 4 | 6 | 5 | 0 | 0 |
-| 8 | 0 | 10 | 1 | 0 | 3 |
-| 9 | 3 | 4 | 1 | 1 | 2 |
-| 10 | 3 | 6 | 6 | 0 | 0 |
-| **All** | **19** | **76** | **41** | **7** | **11** |
-
-
-| Scene | What changes | What it makes you feel | Grade | Why |
+| Ep.Sc | What Changes in It | What It Makes the Viewer Feel | Grade | Reason (≤ 15 words) |
 | --- | --- | --- | :---: | --- |
-| 1.1 | A signal is silenced | Unease | **B** | Strong image; quietly plants the ending |
-| 1.2 | Nathaniel can't explain his own work | Curiosity | **B** | Character and mystery in one action |
-| 1.3 | He's moved down a place and sold | Sting, sympathy | **B** | Six words tell you the whole family |
-| 1.4 | Jamie looks at the glass | Mild tension | **C** | One great line; otherwise sets the prop down |
-| 1.5 | Jamie meets Morgana | Horror, pity | **A** | The premise in seventy words; "That means you're home" |
-| 1.6 | Miriam steals the ledger; the throw | Fun, admiration | **B** | Makes you love someone you're about to lose |
-| 1.7 | Grise reads the ledger and a letter | Mild interest | **C** | Two plot objects handed over |
-| 1.8 | "Not tonight" | Tenderness, dread | **B** | Orange and ticket planted lightly |
-| 1.9 | A ticket is bought, a tail paid | Little | **C** | Logistics; the name needs a clerk, not a scene |
-| 1.10 | Jamie says what he'll do | Dread | **B** | Great line; never says what they are to each other |
-| 1.11 | The gauntlet fails; Josephine leaves | Embarrassment | **B** | Tamara not laughing does a lot of work |
-| 1.12 | The brothers say goodbye | Warmth, fear | **B** | Restraint makes it hurt later |
-| 1.13 | Ada sees Jamie go up | Foreboding | **B** | Same stair, paid off in 9.2 |
-| 1.14 | Alice stays home | Ache | **B** | Trust as the fatal choice |
-| 1.15 | The child escapes; Jamie falls | Shock | **A** | "My child is out" over a dying city |
-| 1.16 | Miriam falls | Shock | **B** | Seeing less is right |
-| 1.17 | The child enters Miriam; Nathaniel finds Jamie | Awe, grief | **X** | Small fix: constables everywhere, nobody with a dying man |
-| 2.1 | The dead East reaches the funeral; the girl surfaces | Pity | **B** | The woman taking her hat off |
-| 2.2 | Grise makes her offer | Anger | **B** | A lie built out of truths |
-| 2.3 | Alice swears in | Dread | **C** | A big oath passed quickly; only Jennie's silence registers |
-| 2.3a | The Duke agrees to lie | Regret | **B** | A friendship in three lines |
-| 2.4 | The Duke remembers Jamie | Grief, warmth | **B** | Specific, funny, sad |
-| 2.5 | The girl learns a button | Tenderness | **A** | Makes the monster a child with no dialogue |
-| 2.6 | The burial; Nixon comes home | Relief | **B** | The umbrella rib |
-| 2.7 | The body remembers the throw | Surprise | **C** | Clean plant, mostly there to leave a trail |
-| 2.8 | Hector reads the Duke | Cool interest | **C** | Clever, but it asks us to track coal at a funeral |
-| 2.8a | Eldgard notices Tamara | Interest | **C** | Repeats what 4.2 does better |
-| 2.9 | Alice finds her | Joy, dread | **B** | The season's real question starts |
-| 2.10 | The three boys | Laughter | **B** | Plants the squeeze that breaks 5.7 |
-| 2.11 | Alice explains the signs away | Frustration | **X** | Small fix: scar, wound and cold are too much |
-| 2.12 | Tamara steadies Nixon's hands | Warmth | **C** | Nice; one tea scene too many |
-| 2.13 | Ren examines the girl | Little | **D** | Repeats 2.11; a healer who misses the cold |
-| 2.14 | A quarrel; the shard and ticket | Grief, then errands | **C** | The ribbon pin is an A; the search dilutes it |
-| 2.15 | Nathaniel's first lie | Unease | **B** | Simple and fateful |
-| 2.16 | Josephine hires Alice | Horror | **A** | "Bounds." "No." She pays anyway |
-| 2.17 | Jennie sees the face | Chill | **B** | The gloves held one beat too long |
-| 3.1 | A Guardsman's hands freeze | Horror | **C** | Good image; tells us what 2.10 did |
-| 3.2 | Jennie's warning | Unease | **B** | The mittens; buns as fear |
-| 3.3 | "Still gone, love" | Tension | **B** | Two liars, very short |
-| 3.4 | The coat; the hidden letter | Sadness | **B** | Love with a lie in its glove |
-| 3.5 | "Food" | Charm | **C** | Mainly puts people in place |
-| 3.6 | The market killings | Shock | **B** | The holly and the basket; real cost |
-| 3.7 | Escape under the stars | Tension | **C** | Pretty, but hard to follow on the page |
-| 3.7a | Nathaniel lets them in | Tension | **X** | Small fix: his reason is great, hers is missing |
-| 3.8 | One finger | Tenderness | **B** | Consent, set up to be broken in 7.9 |
-| 3.9 | The waistcoat | Charm, then doubt | **X** | Tone: flirting within hours of a child's death |
-| 3.10 | The broken chair | Laughter, then doubt | **X** | Tone: right scene, wrong night |
-| 3.11 | The monster gets a name | Unease | **B** | Nixon signs |
-| 3.12 | Grise hears | Menace | **C** | A messenger scene with a good last action |
-| 3.13 | The wrong street | Admiration, disgust | **A** | The lie works and he enjoys it |
-| 3.14 | Hector pays the widows | Reluctant respect | **B** | A villain who understands grief |
-| 3.15 | Tamara recites the names | Pride, ache | **B** | "She remembered them" |
-| 3.16 | "I know you" | Chill | **B** | Perfect tag |
-| 4.1 | The promise | Dread | **B** | "You have my word" |
-| 4.2 | She finds, he says | Irritation for her | **B** | The house's rule in one breakfast |
-| 4.3 | Burn, shard, near-kiss, drawing | Mixed | **C** | Four scenes in one; the discovery gets lost |
-| 4.4 | A name in a register | Nothing | **D** | One line in 4.5 |
-| 4.5 | Marsh says "Hargrave" | Curiosity | **C** | A lot of prison for one word |
-| 4.6 | The spectacles | Tenderness | **B** | Love between people who can't say it |
-| 4.7 | A terrible message | Laughter, worry | **B** | Jennie's best comic line |
-| 4.8 | Grise's test | Tension | **B** | Polite interest where recognition should be |
-| 4.9 | Alice fights four men | Excitement | **C** | Competence shown again, sketched |
-| 4.10 | Grise sells twice | Little | **C** | Paper changes hands |
-| 4.11 | The Duke is broken | Pity | **B** | An honest man sitting down |
-| 4.12 | The Duke won't lie again | Regret | **B** | Short and exact |
-| 4.13 | The cuff and the blue mark | Dread | **B** | Intimacy as threat; plants 8.4 |
-| 4.14 | Jennie's first lie | Mild warmth | **D** | End 4.9 on it |
-| 4.15 | "Use the child" | Horror | **B** | The season's clock, late |
-| 5.1 | Grise sells Jennie | Anger | **C** | Good menace, tangled deal |
-| 5.2 | The night shift | Mild interest | **C** | Explains the explosion ahead of time |
-| 5.3 | Marsh reads the paper | Mild interest | **C** | Three errands and a ring |
-| 5.4 | The girl wants to be alone | Curiosity | **D** | Join to 5.8 |
-| 5.5 | Jennie's statement | Confusion | **C** | The scene has to explain its own cleverness |
-| 5.6 | "Have you family?"; the bargain | Dread | **B** | Josephine hears her crime told back |
-| 5.7 | The toast | Heartbreak | **A** | The squeeze: comfort given while being robbed |
-| 5.8 | She draws the inside | Curiosity | **C** | Good idea, too brief to feel |
-| 5.9 | Wages and estimates | Nothing | **D** | 6.1 covers it |
-| 5.10 | Nathaniel lets it stand | Shame | **B** | A betrayal made of silence |
-| 5.10a | "I'm going to be very good at it" | Sadness | **B** | Honest break-up with nobody lying |
-| 5.11 | She works out he hid it | Mild ache | **C** | Mostly retells the toast we just watched |
-| 5.12 | Jennie back at the tubs | Little | **D** | Closes a deal we barely followed |
-| 5.13 | The second statement | Tension | **X** | Nobody mentions the workshop |
-| 5.14 | Nixon doesn't knock | Dread | **B** | Hurt pride, not only duty |
-| 5.15 | "Find her" | Pity, then fear | **B** | Grief shut off before our eyes |
-| 6.1 | The cut is weighed; the Duke warns | Unease | **B** | "And when do they come back on?" |
-| 6.2 | Eldgard gives her the book | Interest | **C** | Sets up later scenes |
-| 6.3 | The tail | Unease | **C** | Twenty yards behind a friend: say more |
-| 6.4 | Crumpets | Joy | **B** | Earns the next scene |
-| 6.5 | "She is really, truly gone" | Devastation | **A** | Guilt asks a stranger for forgiveness |
-| 6.6 | The coil touches her | Shock | **C** | A trigger for 6.7; could be its first beat |
-| 6.7 | 1873 | Horror | **B** | "You had a dream" |
-| 6.8 | Byron speaks | Grief, love | **A** | "I poured the brandy" |
-| 6.9 | Josephine works it out | Dread | **B** | Grise says it to her face |
-| 6.10 | Two keepers | Pity | **B** | Two women who can't confess |
-| 6.11 | The ledger room | Tension | **C** | Breaks in for a page, leaves with a different secret |
-| 6.12 | "You always went left" | Sadness | **B** | Betrayed by being known |
-| 6.13 | "Paid at first" | Ache | **B** | Superb confession; he hides the pod from her |
-| 6.14 | Two books | Unease | **C** | Neat parallel, mostly set-up |
-| 6.15 | Gin Lane goes | Horror | **A** | Twelve minutes, a rent tin, bare feet |
-| 7.1 | Eight posts | Terror | **B** | Everything heard, nothing shown |
-| 7.2 | The raid begins | Tension | **C** | Moves them out |
-| 7.3 | The throw lands | Joy | **B** | One laugh in a dark hour |
-| 7.4 | The net | Shock | **B** | She saves him and maims him |
-| 7.5 | Two fingers | Sobriety | **C** | One good line |
-| 7.6 | Byron collects names | Grief, respect | **A** | What a man does instead of saying sorry |
-| 7.7 | The riot | Muddle | **C** | Jennie taking the hand deserves more time |
-| 7.8 | The stair | Heartbreak | **A** | A monster waiting like a child for her sister |
-| 7.9 | Both truths told | Devastation | **A** | Three people, all right. *Unproven until written* |
-| 7.10 | "I need you to go" | Heartbreak | **A** | The coat put back on the peg |
-| 7.11 | He sits in her chair | Loneliness | **B** | "Could you see what it was doing to me?" |
-| 7.12 | Tamara's terms | Admiration | **C** | Good, but three scenes in the wrong place |
-| 7.13 | The coat on the bed | Sadness | **B** | A break-up in five lines |
-| 7.14 | One chair | Tenderness | **B** | Jennie on the floor against the door |
-| 7.15 | She goes anyway | Relief | **C** | Sets up 8.1 |
-| 8.1 | "Nine is the one where we get up" | Joy | **B** | Forgiveness without the word |
-| 8.2 | Jennie tells her | Shock | **B** | Better for what she can't answer |
-| 8.3 | Nathaniel tells Nixon half | Frustration | **X** | He leaves out the one fact that matters |
-| 8.4 | The blue hem | Alarm | **B** | Alice's own small talk springs it |
-| 8.5 | Arrest; "Did my sister see you?" | Tension | **B** | Strong duel, overloaded with traffic |
-| 8.6 | Two smiles through glass | Tenderness | **B** | The seat edging along |
-| 8.7 | Nixon reads the pages | Shock | **X** | Small fix: Alistair can't have known Marsh |
-| 8.8 | Hector shares his bread | Affection | **B** | Makes 9.11 unbearable |
-| 8.9 | The vows | Rueful warmth | **B** | Two people being decent in a bad deal |
-| 8.10 | "Mine" | Dread | **B** | The order nobody obeys; too much paper round it |
-| 8.11 | The empty ring box | Sadness | **C** | Repeats 7.13 |
-| 8.12 | "I forgave them" | Chill | **B** | Love as captivity |
-| 8.13 | They wait for morning | Deflation | **X** | A captive child and a night on a bench |
-| 8.14 | "My child" | Dread | **B** | Morgana's line comes home |
-| 9.1 | The elder first | Eerie | **B** | Jamie isn't afraid |
-| 9.2 | Ada dies | Shock, confusion | **X** | Her reason is only in the dossier |
-| 9.3 | Marsh and the falling tower | Distraction | **D** | Keep the cell door; lose the tower |
-| 9.4 | "Both happened" | Pride | **B** | Jennie stands behind her own name |
-| 9.5 | Wings, bombs, a wagon | Excitement, wrong kind | **X** | Tone: stunts minutes after Ada |
-| 9.6 | "Whose name is on the East's carts?" | Satisfaction, dread | **B** | Hector's own weapon turned on him |
-| 9.7 | The buckle; the wheel | Tension | **C** | One good beat inside a lot of access |
-| 9.8 | "You're mine" | Unease, love | **B** | The wrong answer, said with love |
-| 9.9 | "Yes" | Dread, grief | **A** | A villain with true numbers and one true word |
-| 9.10 | Marsh and Byron | Grief, triumph | **A** | Two servants stop the machine |
-| 9.11 | She does up his cuff | Horror, love | **A** | Every breakfast and button paid off |
-| 10.1 | The word is broken | Anger | **B** | "Write that she gave her life freely" |
-| 10.2 | The pod opens | Awe, slight distance | **C** | The most important scene; the deciding is missing |
-| 10.3 | "Now you know" | Awe, pity | **A** | He waits for an answer that can't come |
-| 10.4 | The girl leaves | Loss, confusion | **C** | No reason given; *unproven* |
-| 10.4a | Nixon takes the spectacles | Grief | **B** | The last of them |
-| 10.5 | The laundry empties | Cold satisfaction | **B** | Power ends when the coats go on |
-| 10.6 | "I chose you" | Pity, anger | **B** | Mercy without forgiveness |
-| 10.7 | The first night | Horror, at a distance | **C** | True and terrible, but nobody we know |
-| 10.7a | The field | Quiet | **C** | Should be where she starts to change her mind |
-| 10.8 | The ticket | Heartbreak | **A** | A plot object turns into a sister's love |
-| 10.9 | The depots | Admiration | **C** | A lot of tidying; the look across the street is good |
-| 10.10 | The empty room; the ship | Loneliness, then distraction | **C** | Great room, intrusive spires |
-| 10.11 | "The one who lived" | Chill | **B** | They both know |
-| 10.12 | She stays | Joy | **A** | The door left open |
-| 10.13 | The orange | Peace | **B** | The right last image |
-
-My first pass put more than half the scenes on B, so I compared the Bs with each other and moved six down to C (1.4, 2.3, 2.7, 2.14, 5.11, 6.6). Of the 11 X grades, six are small. A line or two would fix 1.17, 2.11, 3.7a and 8.7, the missing words for 9.2 are already in Ada's dossier, and 3.10 only needs a different night.
-
-**What the map shows**
-
-- **Episodes 6 and 7 are the peak.** They hold seven of the 19 A grades and no X.
-- **Episodes 4 and 8 have no A.** Both are solid. Both are busy.
-- **Episode 5 is two episodes.** Up to the dinner it's nearly all C and D. The dinner itself (5.6, 5.7, 5.10, 5.10a) is one of the best stretches in the season.
-- **Episode 10 has the great moments and the most C grades after its climax.** 10.3, 10.8 and 10.12 are A. The scenes between them mostly close threads.
-
-### Ratings
-
-Judged as treatments. 5 is competent and forgettable, 7 is good professional television, 9 is among the best of its kind.
-
-| | Score | Best evidence | What would add two points |
-| --- | :---: | --- | --- |
-| **Premise** | 8 | 1.5, 6.15 | Nothing structural. Let Nathaniel argue with it out loud |
-| **Causality** | 6 | 5.15 (up), 8.13 (down) | Fix the four unasked questions under root cause 2 |
-| **Nathaniel** | 5 | 3.13 (up), 10.2 (down) | He says what he knows, faces the girl, answers his father |
-| **Alice** | 8 | 7.10, 10.12 | One real question about the ice after the market |
-| **The Lost One** | 8 | 2.5, 7.8 | Let us see her wanting her mother before Episode 7 |
-| **Nixon** | 7 | 5.7 (up), 9.2 (down) | Ada's reason on the page, and the rest of Episode 9 played by a man who has just done that |
-| **The antagonists** | 8 | 9.9, 9.11 | Settle what Eldgard knew about Nathaniel and when. Show that Josephine used to be Miriam |
-| **Central relationships** | 8 | 5.7, 7.9 | Nathaniel and Alice go from strangers to "come with me" in under a week (3.7a to 6.13). Let them feel how fast it is |
-| **Mystery and reveals** | 6 | 6.8 (up), 9.8 (down) | Viewers are ahead on most secrets, which works as dread. The lock's rules need to be clear before they matter |
-| **Pacing** | 5 | 7.8 to 7.11 (up), 5.1 to 5.5 (down) | Fewer handovers, and a shorter road from 10.3 to 10.12 |
-| **Theme** | 8 | 9.9, 10.12 | Little. It's in nearly every relationship already |
-| **World** | 7 | 6.15, 1.1 | Use fewer inventions, each more than once. Decide about the aura |
-| **Ending** | 6 | 10.12 (up), 10.2 (down) | Dramatise the decision and give the first night a face |
-| **Originality** | 7 | 7.8, 9.11 | Replace the Newgate action with something only this show would do |
+| **1.1** | Alistair ignores blue hand, crushes wreck's beacon. | Immediate awe and cold moral dread. | **A** | Whole original sin in one boot heel; plants finale without exposition. |
+| **1.2** | Nat's unexplained spiral gauntlet misfires into coal bin. | Fond sympathy and technical curiosity. | **C** | Functional setup; mismatches `1.11`'s quieter stage failure. |
+| **1.3** | Eldgard moves Nat out of Nixon's chair; engagement announced. | Sharp sting of family humiliation. | **B** | `"That's Nixon's chair, Nat"` defines the house hierarchy in six words. |
+| **1.4** | Eldgard preps Jamie beside humming desk ornament. | Quiet claustrophobia and intrigue. | **B** | `"Does it know where it is?"` lands cleanly on Eldgard's silence. |
+| **1.5** | Flashback: Jamie sees Morgana in pod; hears her plea. | Visceral horror and pity. | **A** | Premise revealed in seventy haunting words: `"That means you're home."` |
+| **1.6** | Miriam raids Lambrick warehouse; Alice leaves watch post. | Kinetic fun and sibling friction. | **B** | Plants Miriam's throw, `"Seven, eight"`, ledger, and chiselled glass. |
+| **1.7** | Miriam gives Grise ledger; black-wax letter hires tail. | Predatory threat tightening. | **C** | Three pieces of plot plumbing; hides what the ledger proves. |
+| **1.8** | Miriam gives Alice birthday orange; asks her to wait. | Warmth laced with foreboding. | **B** | Simple sisterhood beat planting `1.14` and `10.13`. |
+| **1.9** | Miriam books three Southampton berths; Jennie tails cab. | Ticking-clock worry. | **C** | Functional logistics; drops `"Vykra"` before the word is introduced. |
+| **1.10** | Jamie and Miriam plan midnight escape and ornament release. | Doomed romantic dread. | **B** | `"I think it's a child"` works; clarify they're lovers and why not Morgana. |
+| **1.11** | Gauntlet fails before laughing guests; Josephine slips out. | Secondhand embarrassment and suspicion. | **C** | Tamara's silence works; `"polite for forty years"` chat is *unproven*. |
+| **1.12** | Jamie comforts humiliated Nat on Works roof. | Brotherly warmth before tragedy. | **unproven** | Carries Nat's season-long grief on 53 words and a generic cliché line. |
+| **1.13** | Ada sees Jamie carry spanner up servants' stair. | Mild apprehension. | **D** | Mechanical stair/spanner plant with flat dramatic pulse. |
+| **1.14** | Alice chooses trust, peels orange, leaves half on pillow. | Tender ache and tragic irony. | **A** | Trust as the fatal choice; breaks your heart without a single word. |
+| **1.15** | Jamie shatters ornament; escaping light ravages him; Works dim. | Shock, terror, and reversal. | **A** | Brutal inversion of rescue; `"My child is out"` chills the spine. |
+| **1.16** | Shadowed figure kills Miriam on bridge while Jennie freezes. | Cold helplessness and dread. | **B** | Restraint works; Jennie's held breath anchors the POV. |
+| **1.17** | Offspring enters drowning Miriam; Nat finds breathing Jamie. | Devastation and electric curiosity. | **B** | Masterful cross-cut (add 4 words explaining why constables aren't upstairs yet). |
+| **2.CO** | *(Header only)* Boy Nat sees limitless eyes in nightmare. | Uncanny dread (if filmed). | **X** | Missing from `## Scenes`; vital `1873` plant left unstaged. |
+| **2.1** | Dark-village letters meet funeral convoy; Lost One exits river. | Mourning widening into civic decay. | **B** | Strong parallel cut between carriage privilege and river mud. |
+| **2.2** | Grise lies that Miriam ran off; recruits grieving Alice. | Anger at predatory manipulation. | **B** | Cruelty disguised as comfort beside the clean shift (*unproven* dialogue). |
+| **2.3** | Alice swears Vykra oath while silent Jennie watches. | Tragic entrapment. | **C** | Brief oath; Jennie's guilty silence across the tubs carries it. |
+| **2.3a** | Eldgard asks the Duke to lie publicly `"for Jamie."` | Moral compromise disguised as friendship. | **B** | Economical three-line setup for `4.11–4.12`. |
+| **2.4** | Duke's eulogy recalls young Jamie eating off his plate. | Unexpected lump in the throat. | **B** | `"Three Thursdays to catch him"` makes dead Jamie permanently specific. |
+| **2.5** | Street children show mute river girl how buttons work. | Gentle wonder. | **B** | Wordlessly turns the monster into a newborn person (trim later beats instead). |
+| **2.6** | Lanterns lower coffin; Nat shares mended umbrella with Nixon. | Deep affection and shared grief. | **B** | White-thread rib establishes twenty years of brotherhood silently. |
+| **2.7** | River girl drops alley boy with Miriam's one-handed throw. | Thrill of body-memory survival. | **C** | Clean callback to `1.6`, mainly leaving Alice a breadcrumb. |
+| **2.8** | Duke asks Hector about coal; Tamara logs the hour. | Cool political intrigue. | **C** | Smart trade subtext, though Hector and Ajax enter unintroduced. |
+| **2.8a** | Eldgard notices Tamara at tea urn: seen, not priced. | Quiet recognition between sharks. | **D** | Repeats what `3.15` and `4.2` dramatize far more sharply. |
+| **2.9** | Alice tracks throw to alley; girl takes her sleeve. | Relief tinged with unease. | **B** | Sitting down on wet flags is the exact right physical choice. |
+| **2.10** | Receiving-line laugh; Ada feeds Nixon; frozen-village report. | Warm nostalgia crashing into dread. | **B** | Plants the `"Stay"` shoulder signal (`5.7`) naturally inside grief. |
+| **2.11** | Alice dresses cold, scarless, unwounded girl in Miriam's shift. | Creeping wrongness — strained denial. | **C** | Missing scar plants `4.8`, though ignoring three blunt signs stretches Alice. |
+| **2.12** | Tamara steadies Nixon's shaking hands; drops him at voice. | Secret tenderness and class shame. | **X** | Wheelchair-bound father's voice heard walking a Harding service passage. |
+| **2.13** | Healer Ren blames shock; girl shifts bench toward Alice. | Repetitive mild reassurance. | **D** | Restates `2.11` without escalation, and a healer missing corpse-cold strains belief. |
+| **2.14** | Ribbon pin-hole; Eldgard presses Nat; Nat finds shard and ticket. | Intimate grief curdling into suspicion. | **A** | Pin-hole in paint + `"I should have gone myself"` is devastating writing. |
+| **2.15** | Eldgard gives Nixon keys; Nat lies about study disturbance. | Sting of first betrayal. | **B** | Open doorway staging makes Nat's first lie bitter and clear. |
+| **2.16** | Josephine burns Vykra gloves; knowingly hires victim's sister Alice. | Ice-water Hitchcockian dread. | **A** | `"Bounds." / "No."` — then paying before Grise finishes is brilliant. |
+| **2.17** | Jennie delivers gloves, sees dead Miriam's face, won't let go. | Breathless threshold suspense. | **A** | Three people, one pair of gloves, zero words, maximum dread. |
+| **3.1** | Beacon dies on Essex marsh; Guardsman's skin freezes to iron. | Visceral physical horror. | **B** | Turns failing-grid statistics into flesh on freezing iron. |
+| **3.2** | Girl sleeps in red mittens; Jennie begs Alice to hide her. | Domestic warmth interrupted by fear. | **B** | Buns and red mittens build instant protective attachment. |
+| **3.3** | Alice plays grieving initiate to Grise, takes Nat's envelope. | Spy-craft satisfaction. | **B** | Counting coins `"as a new girl would"` plays a sharp double bluff. |
+| **3.4** | Tamara hides engagement letter, gives Nixon grey-relined coat. | Romantic ache and impending betrayal. | **B** | Relined greatcoat prop carries their arc all the way to `10.9`. |
+| **3.5** | Lost One finds Alice tailing Nat at Leadenhall: `"Food."` | Mild charm, missing setup. | **D** | Fold into `3.6`; `"slipped Ren"` lacks any prior drop-off beat. |
+| **3.6** | Lambrick thugs corner Alice; girl erupts lethal ice spears. | Sudden shock and civic horror. | **B** | Holly seller and basket boy prevent clean superheroics. |
+| **3.7** | Nixon opens market gates; Alice pays boy to lower stars. | Cat-and-mouse tension, muddled order. | **C** | `"Before the killing"` flashback rewind mid-chase trips readability. |
+| **3.7a** | Sisters arrive at Nat's Clerkenwell door; he takes them in. | Intriguing alliance, broken geography. | **X** | Teleports 1.5 miles still `"under a lowered paper star"`; no motive for Alice. |
+| **3.8** | Nat's prototype draws frost from girl's curled finger. | Quiet trust-building. | **C** | Good consent plant for `7.9`, marred by fourth-wall writer note. |
+| **3.9** | Crooked waistcoat banter; eight-beat knee-tap mirrored behind curtain. | Sparkling chemistry — jarring timing. | **B** | Great dialogue + eerie mirror tap, though flirting an hour after dead civilians jars. |
+| **3.10** | Broken chair drops Alice in girl's lap; first shared laugh. | Warmth on the wrong night. | **C** | Needed setup for `8.1`, but third straight workshop beat forgets the market dead. |
+| **3.11** | Eldgard names *"The Frost Killer"*; forces Nixon's signature. | Institutional corruption tightening. | **B** | Nixon's moral compromise starts cleanly with one forced signature. |
+| **3.12** | Laundry gossip tells Grise Miriam killed men with ice. | Silent menace. | **C** | Messenger beat saved by Grise setting the iron down gently. |
+| **3.13** | Nixon's `"sleep in the mews"` truth; Nat diverts map, enjoys lying. | Moral vertigo and class cruelty. | **A** | Best Nixon-Nat scene in the series (fix one-word `"three doors"` slip). |
+| **3.14** | Hector pays Gin Lane widows; Tamara spells Ajax's men's names. | Cold political respect. | **B** | Defines Hector's transactional genius while planting Ajax's switch. |
+| **3.15** | Tamara recites all widows' names from memory to dying father. | Delicious dynastic tension. | **B** | `"You paid them. She remembered them"` launches the sibling war cleanly. |
+| **3.16** | At dawn the Lost One studies Nat: `"I know you."` | Goosebumps. | **B** | Four words reopen Episode 1 (needs `2.CO` filmed to hit full force). |
+| **4.1** | Chained Morgana draws spiral; Alistair gives his word. | Cold historical tragedy. | **B** | She goes back to drawing because she believes him. |
+| **4.2** | Tamara breaks smuggled cipher in three lines; Hector gets credit. | Simmering irritation for Tamara. | **C** | Sharp house rule, though unnamed off-screen engineer leak arrives abruptly. |
+| **4.3** | Water jug on burns, shard proves Jamie, near-kiss, `"Blow out lamp."` | Romantic heat and investigative click. | **B** | Strong chemistry + real clue, though packs four beats into one scene. |
+| **4.4** | Nixon checks Newgate register for green frost: finds Marsh. | Nothing — pure shoe-leather. | **D** | Three lines of lookup; fold into `4.5` in ten words. |
+| **4.5** | Patrol wings at Newgate; blind Marsh pinches chin: `"Hargrave."` | Gritty mystery. | **C** | Atmospheric prison tour for one word; unclear if Nixon knows his surname. |
+| **4.6** | Ada wraps Marsh's spectacles; invites Nixon to carve Sunday roast. | Domestic warmth masking old sin. | **B** | Plants both `9.10`'s spectacles and `9.2`'s unkept Sunday roast. |
+| **4.7** | Jennie brings caraway loaf and Grise's noon ultimatum. | Dry humor under threat. | **B** | `"I'm a good messenger. It's a terrible message"` pops off the page. |
+| **4.8** | Lost One misses Grise's Vykra sign; clean collarbone exposes impostor. | High-wire undercover dread. | **B** | Silent tradecraft test + missing scar check plays tight suspense. |
+| **4.9** | Alice demolishes four bounty hunters in seconds as Jennie watches. | Jarring superhero spike. | **X** | Contradicts `1.6/3.6` skill level; effortless four-man beatdown breaks realism. |
+| **4.10** | Grise sells sighting + stolen audit back to Hector. | Cynical handover — broken chronology. | **X** | Placed *before* Jennie returns (`4.14`), and still hides what the audit proves. |
+| **4.11** | Dimming Westminster lamps; Tamara's card breaks the honest Duke. | Public execution by etiquette. | **B** | Eldgard refusing to meet his friend's eyes makes politics personal. |
+| **4.12** | Robing room: `"Ask me when the lamps in my sister's street go out."` | Quiet heartbreak. | **B** | Fifty-nine words end a forty-year friendship with total dignity. |
+| **4.13** | Alice buttons Josephine's cuff; Josephine banks dyehouse address. | Crawling suspense. | **B** | Intimate trap plant (establish Alice's Mayfair maid cover in `3.3`). |
+| **4.14** | Jennie tells Grise her first lie: `"Lost them in the fog."` | Quiet loyalty shift. | **C** | Good character turn sitting in the wrong chronological slot after `4.10`. |
+| **4.15** | Eldgard reads yield as dying body: `"we use the child."` | Chilling clarity of stakes. | **B** | Locks the season's ticking clock in one surgical sentence. |
+| **5.1** | Grise sells Jennie across laundry floor to Ajax's ultimatum. | Anger at institutional betrayal. | **C** | Strong menace, slightly tangled setup mechanics. |
+| **5.2** | Split Works housing nearly takes finger; Silas cancels unpaid shift. | Industrial jeopardy. | **C** | Plants Gin Lane's single split housing physically. |
+| **5.3** | Nixon gives Marsh spectacles; Byron chips green ring at house. | Muddy double errand. | **C** | Marsh backstory is unshootable prose; Byron's ring rule goes unexplained. |
+| **5.4** | Lost One hides frost finger, asks Alice for evening alone. | Mild secretive tension. | **D** | Half-scene setup; merge straight into `5.8`. |
+| **5.5** | Jennie outsmarts Ajax by signing public sighting without address. | Satisfaction, slightly dense logic. | **C** | Clever reversal that has to explain its own legal trick on the page. |
+| **5.6** | Josephine sends Alice to mews; Nixon `"Tomorrow"`; Tamara's bargain. | Pre-dinner pressure — muddy dialogue. | **X** | `"Tomorrow will do"` makes Nixon sound aware of the engagement before `5.7`. |
+| **5.7** | Tamara toasts Saturday wedding looking at Nixon; Nat's `"Stay"` squeeze. | Excruciating dramatic irony. | **A** | Childhood comfort gesture weaponized blind in front of the whole table. |
+| **5.8** | Lost One sketches interior curve beside Nat's exterior drawing. | Quiet mystery progression. | **C** | Good visual idea split too thin from `5.4`; let us feel her missing her mother. |
+| **5.9** | Silas gets wage sheet signed; Eldgard calmly circles Gin Lane. | Cold administrative dread. | **C** | Blunt pencil circle works; strip fourth-wall Episode 6 writer note. |
+| **5.10** | Nixon vouches for Nat's false study account; Nat stays silent. | Complicit shame. | **B** | Betrayal by sitting still; connect directly to `5.13`. |
+| **5.10a** | Conservatory: Tamara admits ambition, begs Nixon to hold journal back. | Tragic honesty. | **B** | Honest breakup with zero lies: `"I'm going to be very good at it, Nix."` |
+| **5.11** | Mews: Alice learns Nat knew about Tamara since Ep 1 lunch. | Quiet romantic sting. | **C** | Breaks momentum between `5.10`'s guilt and `5.13`'s confession. |
+| **5.12** | Jennie repeats statement before tubs; women make room for her. | Earned solidarity. | **C** | Good social payoff, though three scenes (`5.1, 5.5, 5.12`) can tighten to two. |
+| **5.13** | Nat gives Nixon shard, admits market aid; `"Was Jamie alive?"` | Friendship fracturing — missing trigger. | **X** | Strong dialogue, but lacks canon's map-confrontation trigger and skips checking the workshop. |
+| **5.14** | Lost One pockets sketch; hurt-pride Nixon walks past Nat's door. | Dread of an irreversible choice. | **B** | Feeling Tamara's grey wool lining before walking past the door nails his motive. |
+| **5.15** | Eldgard breaks silently over Jamie dying with Nat, goes cold: `"Find her."` | Pity curdling into terror. | **A** | Eight seconds of genuine paternal grief shut off before our eyes. |
+| **6.1** | Works meeting ignores Tamara's drain plea; Duke delivers ultimatum. | Escalating political vice. | **B** | Fusing meeting + ultimatum gives Eldgard real external triage pressure. |
+| **6.2** | Eldgard praises Tamara, hands her Alistair's cipher book. | Seductive mentorship. | **C** | Important book handover with a sharp hook on Tamara's pride. |
+| **6.3** | Eldgard unnaturally warm at breakfast; Nixon tails Nat openly. | Creeping paranoia. | **C** | Short surveillance bridge (`"since second statement"` was only last night). |
+| **6.4** | Jennie toasts crumpets on cold-sink; Sister Martha thimble game. | Pure joy and relief. | **B** | Essential oxygen that arms `6.5` to break the audience's heart. |
+| **6.5** | Kneeling Jennie confesses bridge cowardice; `"I am wearing her bones."` | Gut-wrenching grief and mercy. | **A** | Extraordinary scene: asking forgiveness from a stranger in her dead friend's voice. |
+| **6.6** | Drawings meet edge to edge; coil on wrist blasts Nat down. | Electric sci-fi threshold. | **C** | Clean visual trigger; merge straight into `6.7` after fixing roof order. |
+| **6.7** | 1873 flashback: planted lock/beacon, father's swinging lantern. | Violation and raw vulnerability. | **B** | Turns unexplained genius into parental erasure; waking holding Alice's sleeve works. |
+| **6.8** | Byron reveals woman in pod, admits pouring 1873 brandy: `"always enough."` | Heartbreak and moral awakening. | **A** | Brandy line elevates butler kindness into sixteen years of complicity. |
+| **6.9** | Josephine deduces creature wears Miriam, pays Grise to kill Jennie. | Cold escalation. | **B** | Grise naming Alice's feelings to Josephine's face tightens the screw. |
+| **6.10** | Midnight scullery: Josephine and Ada over Nixon's turned collars. | Quiet tragic resonance. | **B** | `"It only asks to be swept"` mirrors two non-Harding keepers seamlessly. |
+| **6.11** | Alice puts knife to Grise; learns Miriam drowned stepfather at sixteen. | Victory poisoned — knowledge break. | **X** | Alice searches for `"the bridge night"` when nobody has told her about a bridge. |
+| **6.12** | Nat climbs back over Harding roofs; Nixon waits on parapet. | Intimate trap — broken movement logic. | **X** | Nat already reached workshop clean in `6.6`; walking back to Mayfair caused his own tail. |
+| **6.13** | Train-north offer makes Alice confess contract; Nixon watches window. | Bruised romantic catharsis. | **B** | `"Nobody's ever paid me enough"` lands, though Nat withholding `6.8`'s pod needs addressing. |
+| **6.14** | Tamara breaks first cipher line; Hector stays silent over Gin Lane audit. | Parallel complicity — timing collision. | **X** | Puts Tamara in Mayfair library when runner announces cut before `6.15` Works argument. |
+| **6.15** | Eldgard refuses 12-minute whistle; Gin Lane explodes; Byron in crystal. | Catastrophic horror. | **A** | Pocket-watch snap + rolling rent tin + bare feet (plant `5.3` ring rule first). |
+| **7.1** | Childhood cot: belt buckle clinks, `"Eight posts, Ali"`, neither moves. | Suffocating childhood dread. | **B** | Horror staged entirely through sound and counting. |
+| **7.2** | Lanterns land on workshop roof at dawn; trio flees east. | Urgent chase launch. | **C** | Efficient transition to the roofs. |
+| **7.3** | Alice lands Miriam's throw on booster guard; startled three-second laugh. | Earned triumph amid danger. | **B** | Startled laugh pays off six episodes of failed throws cleanly. |
+| **7.4** | Nat dives under flash-net; defensive frost shatters two right fingers. | Visceral wince and tragic irony. | **B** | Love and maiming in one touch; Nixon watching cements his bias. |
+| **7.5** | Ren binds Nat's two-finger stump: `"learn to ask for help."` | Brief grim aftermath. | **C** | 39 words for an engineer losing his hand; last line slightly states theme. |
+| **7.6** | Byron flakes free, gathers dead names, testifies green rose from below. | Quiet civic courage. | **B** | Recognizing Nell's bare feet turns a silent butler into a public witness. |
+| **7.7** | Lost One turns back in riot, freezes Garrow, pulls Jennie free. | Relief and power shift. | **B** | Taking the lethal hand + Grise doing nothing both work (slightly compressed). |
+| **7.8** | Miriam's feet walk bleeding Lost One to locked door; red mittens on stair. | Piercing loneliness and tenderness. | **A** | Monster waiting like a locked-out child in mittens she doesn't need. |
+| **7.9** | Lost One confesses Miriam's death and ravaging Jamie; Nat grabs device. | Emotional detonation — staging hole. | **X** | Design is `A` (*unproven* summary + missing dossier line), broken by phantom device & unknown address. |
+| **7.10** | Alice blocks Nat at door, sends Lost One to Jennie's, hangs coat back. | Heartbreak in one gesture. | **A** | Hanging her coat back on the peg protects and rejects simultaneously. |
+| **7.11** | Nat rejects Alice's comfort (`"I'd rather you went"`); sits in her chair. | Bitter split — wrong apartment. | **X** | Nat evicts Alice from *Alice's own Gin Lane flat*, breaking `7.15`'s messenger logic. |
+| **7.12** | Tamara holds wedding hostage for coal; audit stare; `"foundations."` | Ruthless political command. | **B** | Strong beats, though three locations right after `7.10` feel long. |
+| **7.13** | Nixon lays relined coat on bed (`"The rest is me"`); takes it back against cold. | Aching romantic defeat. | **B** | Taking the coat anyway *"because it's freezing"* is unsentimental perfection. |
+| **7.14** | Jennie gives Lost One her only chair; Nat checks first coal cart rolled. | Quiet shelter / dry logistics. | **D** | Keep Jennie sitting against the door (merge with `7.15`); cut Nat's cart check. |
+| **7.15** | Messenger reports unstoppable nosebleed; Alice goes anyway. | Stubborn love overriding hurt. | **C** | Functional bridge into `8.1` once Alice's sleeping location is fixed. |
+| **8.CO** | *(Header only)* Hargrave freezes overnight; Alistair wraps child in coat. | Historical chill (if filmed). | **X** | Missing from `## Scenes`; leaves `8.7`, `8.12`, and `9.2` unanchored. |
+| **8.1** | Alice shares Jennie's one chair with Lost One: `"Nine is where we get up."` | Deep earned reconciliation. | **B** | Pays off `3.10` and `7.1` without using the word forgive. |
+| **8.2** | Jennie names Josephine as Miriam's killer; can't recall where Miriam looked. | Cold shock (in summary). | **unproven** | Season's central murder revealed in summary prose without Alice's spoken reaction. |
+| **8.3** | Nat gives Nixon Jamie confession under vow of Crown-seal Newgate custody. | Frustrated tragic relapse. | **C** | Needs explanation for why Nat doesn't warn Nixon about the pod (`6.8/7.9`). |
+| **8.4** | Josephine clocks blue dyehouse hem, sends Alice down, tips Nixon. | Sickening snap of a 4-episode trap. | **B** | Pays off `2.17/4.13` cleanly (delete fourth-wall explanation sentence). |
+| **8.5** | Nixon arrests Lost One; Josephine duels Alice at window till Jennie bursts in. | Suffocating cross-cut suspense. | **B** | High-wire duel (add one look from Josephine seeing the witness she paid to kill). |
+| **8.6** | Nixon books Newgate; Alice and Lost One slide sideways to keep smiling. | Tenderness through glass. | **A** | Both sliding sideways past the groom without speaking is pure cinema. |
+| **8.7** | Vestry: Tamara gives Nixon Alistair's pages; he reads massacre, pod, Marsh. | Bombshell — double continuity break. | **X** | 1840s Marsh cannot appear in unread 1780 cipher; reading *before* vows breaks `8.9–8.10`. |
+| **8.8** | Tamara buttons Hector's cuff, splits loaf; Eldgard's praise kills Hector's smile. | Brotherly warmth turning fatal. | **B** | Bread heel + undone left cuff make `9.11` hurt twice as hard. |
+| **8.9** | Honesty vow at church door; Tamara signs *Tamara Lambrick*, shields Nat's hand. | Rueful, unsentimental grace. | **B** | `"I'd have liked being asked." / "So would I."` |
+| **8.10** | Eldgard diverts transfer to Works; Guardsman ignores Nixon's `"Mine"`; gate shuts. | Public humiliation and panic. | **A** | A man's entire life measured by a soldier not moving (cut Season 2 meta-note). |
+| **8.11** | Nixon puts empty ring box in Tamara's palm: `"I've been kept my whole life."` | Clean, dignified break. | **C** | Good line, slightly echoes `7.13`'s coat breakup. |
+| **8.12** | Ada flattens already-flat crease: `"I forgave them before you were born."` | Chilling generational captivity. | **B** | Great gesture; tighten prompt question so `"Forgive them?"` tracks directly. |
+| **8.13** | One-train-a-day wait; Nat sits out wedding night alone on Tyburn bench. | Bleak resolve — artificial pause. | **C** | Strong wedding-night image, but 18 hours idle while Alice hides `8.2` strains urgency. |
+| **8.14** | Pod vault: `"My child."` Palm on glass spiders three inches of frost. | Supernatural dread. | **B** | Seeds dual resonance visually while closing the cage. |
+| **9.1** | 1873 offspring POV through warm pipes: *The elder first*; unafraid Jamie. | Eerie retroactive grief. | **B** | Forbidden candle sets up `10.7` cleanly. |
+| **9.2** | Ada turns to call Eldgard; Nixon covers mouth, she falls; checks papers; Tamara covers. | Horror and lethal complicity. | **A** | Habitually righting the lamp + cuff match-cut (add Ada's dossier line to make it transcendent). |
+| **9.3** | Nixon opens Marsh's cell, learns he's his uncle; gaoler drops glass tower. | Clipped reveal into spectacle. | **C** | Unclear how relief papers tripped alarm; uncle reveal rushes past in half a line. |
+| **9.4** | Jennie refuses to withdraw either statement (`"Both happened"`), signs vs. Josephine. | Quiet working-class courage. | **B** | Pays off nine episodes of frozen bridge guilt in one signature. |
+| **9.5** | Folding stair, slag-glass bombs, torn waxed-canvas wing into chalk mud. | Tonal whiplash. | **B** | Grounded in mud, yet aerial wing/bomb action clashes with `9.2`'s intimacy minutes earlier. |
+| **9.6** | Duke suspends Charter, hands Crown coal to Tamara; runner triggers Hector's hit order. | Savage poetic justice. | **B** | Returning `4.11`'s exact question in public earns Hector's fatal snap. |
+| **9.7** | Alice buckles Nat's gauntlet; Marsh opens boyhood hatch and stops wheel. | Grim fellowship. | **B** | `"Decide who you're turning it for"` sets up `10.2` (cut outline note at end). |
+| **9.8** | Pod chamber: Morgana reveals seeding both boys; Lost One doubts love; Byron unlocks stair. | Existential doubt — broken staging. | **X** | Armed guards passively watch Alice saw straps; `"woman on the bridge?"` contradicts canon. |
+| **9.9** | Eldgard's hospital math; `"Yes"`; `"son or lock?"` cut off as pane shatters. | Moral, emotional, physical climax. | **A** | Best scene in the season: true numbers, `"Yes"`, and the permanently interrupted answer. |
+| **9.10** | Marsh dies jamming wheel in Ada's spectacles; Byron talks half guard down. | Heroic sacrifice. | **B** | Two servants stop the machine; Ada's mended spectacles pay off `4.6/5.3`. |
+| **9.11** | Gin Lane crater: Ajax betrays Hector; Tamara stabs him, buttons cuff, lays audit. | Operatic, ice-cold tragedy. | **A** | Undone left cuff from `8.8` + coal sacks under her cloak = instant classic. |
+| **10.1** | 1780: Alistair shuts lid, dissolves key in acid, logs `"gave her life freely."` | Cold fury at official lies. | **B** | Mirrors every coerced statement in the 1889 story. |
+| **10.2** | Nat falters over Jamie's ghost; Alice laces fingers (`"Us... On three"`); beacon fires. | Intimate climax — blurred decision. | **B** | Two maimed hands are great; separate Nat's *choice* from his hand slipping. |
+| **10.3** | Morgana seals Eldgard alive in crystal; Nat waits before unmoving eyes; lights die. | Haunting permanent silence. | **A** | Series-defining cruelty: the keeper kept, and the son who never gets his answer. |
+| **10.4** | Lost One walks up into night beside Morgana without looking back. | Loss mixed with confusion. | **unproven** | 48 words of silent summary; viewer can't tell if she chose or heard her mother's pull. |
+| **10.4a** | Before dusk, Nixon frees Marsh from wheel and pockets Ada's spectacles. | Solitary reckoning. | **B** | Crowns Nixon the last Hargrave without a word of self-pity. |
+| **10.5** | Dark laundry empties; Grise burns bridge page, sees no stove is big enough. | Wry collapse of street power. | **C** | Neat justice (`"no stove big enough"`), slightly slows post-climax momentum. |
+| **10.6** | Josephine's `"so I'd have to look at you"`; candle pinched; Grise flees with Josephine. | Chilling mercy — continuity slip. | **X** | `"An hour later the candle is lower"` right after Alice pinched the flame out. |
+| **10.7** | Engineers find crystal Eldgard; families freeze; St. Bart's candles; shared stretcher. | Moral weight — no free victory. | **B** | Proving Eldgard's numbers true on screen elevates the whole season. |
+| **10.7a** | Exhausted Morgana and Lost One sit silently on snowy Tyburn field; red mittens. | Hushed stillness, thin dilemma. | **C** | Needs one visible mother-child beat showing what staying costs the girl. |
+| **10.8** | Cellar step: Alice names Josephine; three-berth ticket clicks for both; scarred hands. | Quiet heartbreak and grace. | **A** | Plot object transforms into a dead sister's love; hand without a knife. |
+| **10.9** | Tamara opens free depots; Ajax holds cloak; Silas behind clerks; Nixon across street. | Bitter political irony. | **C** | Good Season 2 chessboard across four quick beats; slightly busy montage. |
+| **10.10** | Empty jewel case, Jamie's abandoned photo; ship tears Fleet Street spires and lands. | Desolation into jarring spectacle. | **C** | Abandoned photo is razor-sharp; spire-wrecking clashes with `10.12`'s quiet hush. |
+| **10.11** | Dying father signs Tamara heir: `"Don't make me regret the one who lived."` | Cold dynastic triumph. | **B** | Refusing to let go of her wrist seals the Lambrick tragedy cleanly. |
+| **10.12** | Alice keeps ticket pocketed, offers ship freely; Lost One chooses cold with her. | Earned tears — answers the premise. | **A** | Love defined as leaving the door open (bridge Alice west from Shadwell first). |
+| **10.13** | Colourless coal-smoke dawn; Jennie's one chair; Alice halves an orange. | Quiet, bruised peace. | **B** | The exact right final frame answering `1.14`. |
 
 ---
 
-## Stage 5: what it needs
+### Fourteen Core Dimension Ratings (1–10, Non-Averaged)
+*(Scale: `5` = competent/forgettable, `7` = good professional TV, `9` = among the best of its kind.)*
 
-### Protect these ten
-
-| | What | Why it works | What would ruin it |
-| --- | --- | --- | --- |
-| 1 | **The stair to the chair, 7.8 to 7.11** | Three people are hurt and none is wrong | Making anyone the villain, or cutting away to another plot |
-| 2 | **Jennie at Miriam's boots, 6.5** | She asks a stranger to forgive her in her friend's voice | Letting the girl comfort her with a lie, or cutting the crumpets before it |
-| 3 | **"Did you love me, or did you keep me?" "Yes." 9.9** | One word holds the whole season | Any explanation after it |
-| 4 | **Hector and Tamara's cuffs and bread, 8.8 and 9.11** | The love is real, so the murder is tragic | Making Hector crueller earlier, to justify it |
-| 5 | **Josephine and Alice's wrist, 2.16, 4.13, 8.5** | Guilt disguised as an employer's manners | A confession in words before 10.6 |
-| 6 | **The squeeze on the shoulder, 2.10 and 5.7** | A childhood signal turned into the cruellest moment at the table | Explaining it again in 5.7 |
-| 7 | **Eight posts, then nine, 1.6, 7.1, 8.1** | A way of surviving becomes a way of getting up | More counting elsewhere. "On three" (10.2) is already the limit |
-| 8 | **Byron, 6.8, 7.6, 9.10** | He goes from silent, to speaking, to standing in the doorway | Making him a fighter before 9.10 |
-| 9 | **Eldgard is partly right, 6.15, 9.9, 10.7** | It stops the ending being easy | Making him sneer, or his numbers false |
-| 10 | **The ticket, the ramp and the orange, 10.8, 10.12, 10.13** | Three small objects carry the love story home | A speech at the ramp, or a sign the ship might come back |
-
-### Root causes, in order
-
-**1. Nathaniel goes quiet about the central question once he learns the truth.** *(Fault. High confidence.)*
-- **Produces:** 8.3, 10.2, 10.4 and part of 10.7. It also weakens 6.13 and 9.9, which are otherwise strong.
-- **The viewer feels:** respect for him, then distance. By the wheel we're watching Alice.
-- **Smallest change:** four beats inside scenes you already have.
-  - **1.10:** Jamie admits he's only freeing the child, because he can't bring himself to darken London. It's already in his dossier.
-  - **6.13 or 7.11:** Nathaniel tells Alice what is under the Works, and that he doesn't know what to do about it.
-  - **8.3:** he tells Nixon about the pod. [PITCH] Nixon hears a grieving man repeating what a killer told him, and signs for Newgate to protect everybody.
-  - **10.2:** he answers his father and faces the girl *before* his hand fails. Then the hand is the cost, not the reason.
-- **Touches:** Episodes 1, 6 or 7, 8, 10.
-- **Could break:** 8.7, where Nixon learns about the pod from the book. I think it gets stronger: he reads proof of what he refused to believe. It also changes what Nathaniel can be surprised by in 8.10.
-
-**2. The plot needs people not to ask the obvious question.** *(Fault. High confidence.)*
-- **Produces:** 1.17, 2.11, 2.13, 3.7a, 5.13, 8.13, 9.2.
-- **The viewer feels:** cleverer than the characters, which kills dread.
-- **Smallest change:** a line or a swap in each.
-  - **1.17:** the study door is locked (1.15 already says so) and they've only just broken it.
-  - **2.11:** keep one sign and let Alice notice it, be frightened, and choose not to know.
-  - **3.7a:** give Alice a reason to pick that door.
-  - **5.13:** Nixon asks about the workshop. He either looks and nearly finds her, or admits he doesn't want to look.
-  - **8.13:** something must stop them that night, or the clock must move.
-  - **9.2:** put Ada's dossier lines in.
-- **Touches:** Episodes 1, 2, 3, 5, 8, 9.
-- **Could break:** the Thursday night in 6.12 and 6.13, if Nixon finds the workshop too early.
-
-**3. The leads don't carry their dead.** *(Fault. High confidence on the market and on Ada, medium on the rest.)*
-- **Produces:** 3.9, 3.10, 9.5, 10.7.
-- **The viewer feels:** that deaths are plot. Hector pays the widows (3.14), Tamara learns their names (3.15) and Byron collects the names of Gin Lane (7.6). The supporting cast and the villains mourn. Alice, Nathaniel and the girl never mention the boy with the basket again.
-- **Smallest change:** move the waistcoat and the chair to a later night, and let the night of the market be about what she did. In Episode 9, let Ada's death govern Nixon until "Did you love me". In 10.7, make one death specific, and make Nathaniel be there.
-- **Touches:** Episodes 3, 4, 9, 10.
-- **Could break:** 8.1 depends on the chair joke, so it has to survive somewhere. Episode 3 needs some lightness, and 3.8 can carry it.
-
-**4. The rules of the lock, the pod and the child arrive late and disagree.** *(Fault. High confidence.)*
-- **Produces:** 8.7, 9.7, and the haze over 9.8, 10.2 and 10.10.
-- **The viewer feels:** unsure what is possible, so unable to fear or hope for anything exact. One chamber has a wheel that stops the draw, another wheel that turns the lock, two palms on glass, a dissolved key, a planted mind and a beacon.
-- **Smallest change:** decide three sentences and plant each one twice before Episode 9: who put the lock in Nathaniel, what turning it does in each direction, and what opening it will call. Then settle whether Eldgard has always known he needs his son.
-- **Touches:** Episodes 6, 8, 9, 10, and `world-and-rules.md`.
-- **Could break:** the "Yes" scene, if it fills with rules. Put them earlier.
-
-**5. Too much of the season moves by paper and errand.** *(Part fault, part taste. High confidence it slows Episodes 2, 4 and 5. Less sure how much to cut.)*
-- **Produces:** 1.7, 1.9, 2.8, 4.4, 4.10, 5.1 to 5.5, 5.9, 5.12, 8.5, 8.10 and much of 10.9.
-- **The viewer feels:** they're keeping accounts. I counted more than thirty documents that change hands or matter to the plot: ledgers, a tally, a ticket, yield sheets, an audit, statements, estimates, a journal, drawings, a cipher book, a visiting card, custody and transfer orders, a warrant, a contract, an heir's paper.
-- **Smallest change:** for each document, ask whether a person could say it, see it or refuse it instead. Merge the seven D scenes first.
-- **Touches:** every episode, 4 and 5 most.
-- **Could break:** the journal (5.15), the ticket (10.8) and the custody book (8.10). They're the three that hurt somebody. Keep them, and they'll stand out more.
-
-### Cut or merge
-
-The season has too much in it. The threads are good. There are too many handovers between them.
-
-| What | Do this | Kind |
-| --- | --- | --- |
-| 4.4, the register | Fold into 4.5 as a line | Fault |
-| 2.13, Ren's rooms | Fold into 2.11, or cut until 7.5 | Fault |
-| 4.14, Jennie's lie | Make it the end of 4.9 | Taste |
-| 5.4 and 5.8 | One scene of the girl alone, long enough to feel | Taste |
-| 5.9, wages and estimates | Cut; 6.1 has the choice | Fault |
-| 5.1, 5.5 and 5.12 | One scene at most | Fault |
-| 9.3 and 9.5, Newgate | Keep the cell door and one quiet way out. Lose the falling tower, the bombs and the wagon | Fault of tone |
-| 10.10, the spires and chimneys | Let the ship arrive in silence | Taste |
-| 8.10, "a Season 2 war already signed in silence" | Cut. Alice and Tamara have no story yet | Taste |
-| 3.8, 5.9, 9.7, 9.8 | Remove notes to the reader, such as "In Episode 7 both women will recognize the device" | Housekeeping |
-
-### Missing
-
-Mostly beats inside scenes you have. Described, not written.
-
-1. **Alice asks about the ice** (after 3.6). It must show that she knows something is wrong and chooses her sister over the answer. Then 2.11 becomes the start of a lie she tells herself.
-2. **The girl reaches for her mother** (Episodes 3 to 6). It must show that she's drawn to something under the city before she can explain it. The drawing in 5.8 could do it.
-3. **Nathaniel and the girl, after the confession and before the wheel.** It must let him say what he can't forgive, and let her not ask him to. "If he's going to save me, let him mean it" (9.8) needs an answer.
-4. **Nathaniel answers his father** (9.9 or 10.2). It must admit the numbers are true.
-5. **One death in the first night that Nathaniel has to look at** (10.7).
-6. **Why the girl changes her mind** (10.7a). It must show what she sees or feels on the field that Morgana can't give her.
-
-### Route to scripts
-
-**Decide before any script is written**
-1. Whose season it is: Nathaniel's, Alice's or both.
-2. The three lock sentences, and what Eldgard has always known.
-3. Why Alice goes to that door, and why nobody checks the workshop.
-4. What happens between noon Saturday and Sunday dawn.
-5. Whether the aura is in the show. If it is, viewers must be able to see it by Episode 5. If it isn't, 9.8's "the elder to resist" goes too.
-6. How Nixon and Marsh get out of Newgate.
-
-**Then change the treatments, in this order:** root cause 1, 4, 2, 3, 5. Cutting comes last, because the first four will show you what's no longer needed.
-
-**Leave for the scripting:** the pace of the romance, how the girl's speech grows, the comedy, exact wording, who speaks last, and how far each object needs explaining.
-
-**Write this scene first: 7.9, "You're not her".** It has the three people the season rests on, the best line in your dossiers, and the start of Nathaniel's silence. In the treatment it's 200 words of mostly summary. If it works in full dialogue, the show works. If Nathaniel feels thin in that room, you've found root cause 1 in one scene instead of ten episodes. **Then write 10.2, and only then go back to Episode 1.**
-
-### Questions only you can answer
-
-1. Is this Nathaniel's story, or Alice's?
-2. Did Eldgard put the lock in Nathaniel, or did the child do it and Eldgard hides that?
-3. Has Eldgard always known he'd need him? If so, why keep him at the end of the table?
-4. Why does Alice choose Nathaniel's door?
-5. Does Nixon know about the workshop in Episode 5?
-6. Is the aura something viewers should understand?
-7. Does Nathaniel know, when he turns the wheel, that people will die that night?
-8. What does the girl want from her mother, and what does she find out on the field?
+1. **Premise — `9/10`** (`1.5`, `10.7`) — *To reach 10:* Let Nathaniel and Alice argue the premise's human arithmetic aloud once before Episode 9, and let eastern darkness touch West End daily life earlier.
+2. **Causality — `6.5/10`** (`5.7→5.15` up; `3.7a` & `6.12` down) — *To reach 8.5:* Fix the contrived movement/silence seams (`3.7a` door, `5.13` map trigger, `6.8/6.12` double roof trip, `7.11` wrong flat, `8.13` silent bench).
+3. **Nathaniel — `6/10`** (`3.13` & `10.3` up; `8.3` & `10.2` down) — *To reach 8:* Have him voice the pod stake in `6.13/8.3`, give him one left-handed engineering obstacle in `9.8`, and stage his moral *decision* in `10.2` before his hand fails.
+4. **Alice — `8/10`** (`7.10`, `10.12`) — *To reach 10:* Let her *choose* not to ask after `3.6`'s ice spears (turning `Eps 4–6` into active denial), scale `4.9`'s fight to gritty street survival, and give her one private beat mourning the real Miriam after `7.11`.
+5. **The Lost One — `8/10`** (`6.5`, `7.8`) — *To reach 10:* Restore `"Eight posts, Alice... I would have moved"` in `7.9`, plant her pull toward her mother in `5.8`, and show one real bond/difference with Morgana on Tyburn field (`10.7a`).
+6. **Nixon — `8.5/10`** (`3.13`, `5.7`, `9.2`) — *To reach 10:* Delay his reading of Alistair's pages (`8.7`) until *after* `8.10`'s breakfast humiliation, put Ada's spoken Hargrave plea into `9.2`, and ground `9.5`'s escape so Ada's blood still governs him.
+7. **The Antagonists — `8.5/10`** (`5.15`, `9.9`, `9.11`) — *To reach 10:* Harmonize `9.8/9.9` on 1873 (Morgana's child planted it; Eldgard buried it out of *fear*, spotted in `1.11`), and put Josephine's Vykra-marriage mirror on screen in `6.10` or `10.6`.
+8. **The Central Relationships — `8/10`** (`5.7`, `6.4–6.5`) — *To reach 10:* Give Alice and the Lost One one private reckoning after `3.6`, and give Eldgard and Nathaniel one direct two-hander between `2.14` and `8.10`.
+9. **Mystery and Reveals — `6.5/10`** (`2.16` up; `6.14` & `8.2` down) — *To reach 8.5:* Make Hector's Gin Lane audit (`1.7`) and Byron's ring rule (`5.3`) legible on camera when planted, clarify/cut the Harding aura before `9.8`, and dramatize `7.9` and `8.2` rather than summarizing them.
+10. **Pacing — `6.5/10`** (`8.4–8.10` up; `2.9–2.13` & `10.4a–10.7a` down) — *To reach 8.5:* Merge repetitive beats (`2.11+2.13`, `3.5+3.6`, `4.4+4.5`, `5.4+5.8`, `5.1/5.5/5.12`), move `3.9–3.10`'s comedy off massacre night, and tighten `10.4a–10.9`.
+11. **Theme — `9/10`** (`9.9`, `10.12`) — *To reach 10:* Cut Ren's slight theme-telegraph (`7.5`: *"learn to ask for help"*) and give one `10.7` death a specific face Nathaniel must witness.
+12. **World — `7.5/10`** (`3.1`, `6.15` up; `9.5` down) — *To reach 9.5:* Lock `49 → 0` countdown cards + aura decision, update `world-and-rules.md` on `3.6`'s ranged frost, and dial back `9.5`'s wing/bomb pulpiness and `10.10`'s spire-wrecking.
+13. **Ending — `8/10`** (`10.3`, `10.8`, `10.12` up; `10.2` & `10.7a` down) — *To reach 10:* Stage Nathaniel's choice before his hand slips (`10.2`), give Morgana and the Lost One one real beat in `10.7a`, and move Alice west from Shadwell (`10.8`) hours before dawn.
+14. **Originality — `8/10`** (`2.16`, `6.4–6.5`, `10.3`) — *To reach 10:* Replace generic action beats (`4.9` four-man alley brawl, `9.5` aerial wing escape) with low-pulse gothic tension, and surface Ada's haunting Lamp Saint theology in two quiet lines.
 
 ---
 
-## After the verdict: the earlier audits
+## Stage 5 — What It Needs
 
-Read only once Stage 5 was finished: the Weeks pass (21 Nov), the showrunner room audit, the noticer and Willimon pitches, the intern merge review, the 19 December review and its fixes, and the unified pacing report.
+### 1. PROTECT (Top 10 Elements — and the Rewrite That Would Ruin Each)
+1. **`9.9 → 10.3` — *"Yes"*, the interrupted *"son or lock?"*, and Eldgard sealed alive in crystal:** Permanent refusal of closure is the cruelest, most original stroke in the show. *Ruined by:* a blink, a tear, a letter, or Eldgard communicating in Season 2.
+2. **`9.9 → 10.7` — Eldgard's hospital arithmetic proving partly true on screen:** Keeps liberation morally terrifying. *Ruined by:* letting Tamara's coal arrive in time to prevent innocent deaths.
+3. **`6.4 → 6.5` — Toasting crumpets straight into *"I am wearing her bones"*:** Earned domestic joy drops the trapdoor under Jennie's bridge guilt. *Ruined by:* cutting `6.4` for pace, or playing the Lost One's voice as eerie rather than merciful.
+4. **`2.16 → 2.17` — Burning the Vykra gloves early & Jennie frozen holding the new pair:** Trades a cheap Episode 8 whodunit for six episodes of pearl-button dread. *Ruined by:* hiding Josephine's guilt until late season, or adding a single spoken word to `2.17`.
+5. **`2.10 → 5.7` — Jamie's childhood `"Stay"` shoulder signal under Tamara's wedding toast:** Nixon comforts Nathaniel while his own heart breaks, and Nathaniel unknowingly pins him there. *Ruined by:* Nixon glaring visibly or re-explaining the signal in `5.7`.
+6. **`7.8 → 7.10` — Red mittens on the locked stair & Alice hanging her coat back on the peg:** Muscle-memory vulnerability meets protection-and-rejection in one silent gesture. *Ruined by:* Alice giving a speech at the door or cutting away to Lambrick politics mid-sequence.
+7. **`8.8 → 9.11` — Splitting the bread heel & buttoning Hector's left cuff in the crater:** Genuine sibling love makes the fratricide tragic. *Ruined by:* making Hector sneer earlier so we stop caring when he dies.
+8. **`3.13` — Nixon's `"sleep in the mews"` speech & Nathaniel enjoying his own lie:** Wakes up his father's talent inside the "decent" son. *Ruined by:* softening Nathaniel's lie into pure self-defense.
+9. **`8.10` — *"Whose order am I carrying, sir?" / "Mine."* — and the Guardsman not moving:** Measures twenty years of "kept" status in two seconds of stillness. *Ruined by:* the Guardsman speaking or apologizing.
+10. **`1.14 → 10.8 → 10.12 → 10.13` — Half-orange, three-berth ticket, open ramp, halved orange:** Three physical props carry the entire love story without melodrama. *Ruined by:* Alice pleading at the ramp or anyone explaining the orange callback aloud.
 
-### What they caught that I missed
+---
 
-- **Eldgard should recognise the spiral in 1.11** (Weeks pass). He isn't contemptuous, he's frightened, because 1873 is surfacing in his son. This is the best answer I've seen to why he keeps Nathaniel at the end of the table, and it would settle contradiction 3. Nothing in 1.11 or his dossier uses it: the scene says only "Eldgard doesn't look at him."
-- **The cold-sink cages the daughter with her mother's light** (Weeks pass). Nathaniel should realise this after 6.8. It would give root cause 1 an object he can hold.
-- **How does Nathaniel know to ask "Miriam" about the ornament in 4.3?** (19 December review.) The scene now ties it to her frost, which mostly answers it.
-- **Hector loses every room from Episode 6 to 8** (unified report). True, and I felt it only as fondness for him. I think it's a taste, because 8.8 needs him soft.
-- **Nathaniel stops being an engineer in the second half** (unified report). True, and it's the outward sign of the same silence.
-- **Shadwell and Mayfair are miles apart** (19 December review). The times in Episode 8 were adjusted. I didn't re-check them against a map.
+### 2. ROOT CAUSES (Grouping the `C`, `D`, and `X` Scenes Into 4 Underlying Problems)
 
-### What I disagree with
+#### Root Cause 1 — **Unplayed Interior Reckonings: Both Leads Stop Dealing With the Worst Thing They Know (`FAULT`, High Confidence)**
+- **Produces / weakens:** `2.11, 3.8, 3.9, 3.10, 5.4, 5.8, 6.13, 7.9, 8.2, 8.3, 8.13, 9.8, 10.2, 10.4, 10.7a`.
+- **What the viewer feels:** After `3.6`, Alice watches her sister erupt ice spears that kill a child with a basket — then jokes over a waistcoat and broken chair (`3.9–3.10`) and never asks what she is for four episodes. After `6.8`, Nathaniel learns a woman is caged under the Works — then tells neither Alice (`6.13`) nor Nixon (`8.3`), doesn't answer his father's numbers (`9.9`), and at the lock (`10.2`) his maimed hand slips before we see him *choose*. Meanwhile the Lost One's pull toward her mother is invisible before `7.9`, making `10.4/10.7a` cryptic.
+- **Smallest fix (`[PITCH]`):**
+  1. **Alice chooses denial (`3.8`):** Right after the market, the shaken Lost One starts to confess; Alice sees what's coming and stops her (*"Don't. Just hold still"*), moving `3.9–3.10`'s comedy to Episode 4. Now four episodes of silence become active, fearful love. And in `7.9`, restore her dossier line (*"Eight posts, Alice... I would have moved"*) before Nathaniel enters.
+  2. **Nathaniel speaks and chooses (`6.13, 8.3, 10.2`):** He tells Alice about the woman in the pod in `6.13`; he warns Nixon in `8.3` (Nixon hears a grieving brother repeating a killer's tale and books Newgate under Crown seal to protect both); and in `10.2`, Nathaniel looks at the girl who killed Jamie and *sets his hand to open the wheel* **before** his mangled grip fails and Alice says `"Us."`
+  3. **The Lost One's other pull (`5.8, 9.8, 10.7a`):** Merge `5.4+5.8` so drawing the cage makes her reach silently toward the floorboards/pipes for her mother; fix `9.8`'s doubt from `"woman on the bridge?"` to Miriam's dying command (`"Do I love you, or does her body?"`); give Morgana one quiet non-verbal act of maternal shelter in `10.7a` that shows both tenderness and alien distance.
+- **Touches:** `Eps 3, 4, 5, 6, 7, 8, 9, 10`.
+- **Could break:** Jennie must remain the *first* person told aloud (`6.5`) — Alice must *suspect and refuse to ask*, never know for certain until `7.9`. And keep `10.2` wordless for Nathaniel: one deliberate physical commitment before the hand slips, no speech.
 
-- **Episode 9 as the season's "benchmark"** (unified report). It moves fastest, but speed is its problem. Ada's death needs reason and weight, and the Newgate action takes both away.
-- **Episode 8 having "zero dead zones"** (unified report). 8.13 stops the story for a night.
-- **Nixon on the stair as "textbook tragic agency"** (unified report). In the dossier it is. In the scene, Ada's reason is missing.
-- **Fixing things by adding things.** The unified report proposes river barges, a beacon pulse every twenty minutes, an inner gate that needs rewiring and serial stamps on the Guard's gear. Each is clever. The season needs fewer mechanisms.
-- **Josephine's "I chose you so I'd have to look at you" should be a deflection** (showrunner audit). Keep it. It's an answer to a question, not a request for forgiveness.
+#### Root Cause 2 — **Draft-Layer Blocking, Geography & Chronology Collisions (`FAULT`, High Confidence)**
+- **Produces:** `2.12, 3.5, 3.7, 3.7a, 3.13, 4.10, 4.13, 4.14, 5.13, 6.6, 6.8, 6.11, 6.12, 6.14, 6.15, 7.9, 7.11, 7.15, 8.7, 8.13, 9.8, 10.6, 10.12`.
+- **What the viewer feels:** The writer's thumb moving pieces across London — characters teleport (`3.7a`, `10.12`), violate their own precautions (`6.6→6.8→6.12`), kick someone out of her own home (`7.11`), read anachronistic or premature bombshells (`8.7`), search for a bridge nobody told them about (`6.11`), or watch passively while armed (`9.8`).
+- **Smallest fix (`[PITCH]`):**
+  - `2.12`: `"father's voice"` → `"brother's voice"`. `2.14`: note Nathaniel carried Jamie's coat to his room that night.
+  - `3.3 → 3.7a → 3.13`: In `3.3`, Alice leaves the girl at Ren's and Grise's envelope places Alice *as temporary mending maid to Mrs. Harding* (fixing `3.5` and `4.13`). In `3.7a`, cut `"under a lowered paper star"` and make Nathaniel's Clerkenwell address the one card in Alice's pocket when every east gate is sealed (or have Nathaniel pull them from Leadenhall's alley). Fix `"three doors"` → `"under his own roof"` in `3.13`.
+  - `4.10 / 4.14`: Swap order (`4.14` Jennie lies at dusk → `4.10` Grise sells Jennie + audit to Hector).
+  - `5.13 & 6.6–6.15`: Use canon's own note in `5.13` — **Nixon confronts Nathaniel with the `3.13` search map**, forcing the confession, and holds back the workshop out of leftover brotherhood until Thursday. On Thursday, stage `6.8` (Byron in pantry) **before** Nathaniel climbs the Harding roofs **once** (`6.12` → `6.6/6.7` → `6.13`). Move `6.14` (library cipher + Hector's drawer) *after* Tamara leaves the Works argument, and in `6.11` have Alice search Grise's room for *Miriam's last Vykra client*, not `"the bridge night"`.
+  - `7.9–7.15`: Drop `"reaches for the device"` in `7.9` (Nathaniel steps to the door to call the Guard: *"Alice. Don't let her leave"*), and in `7.11` **Nathaniel walks out** of the Bounds room (*"I can't stay in this room"*), leaving Alice in her own flat for `7.15`'s messenger (with one line in `7.8` that the riot pulled the parish Guard off Gin Lane's standing row).
+  - `8.7 & 8.13`: Replace `"Marsh's boyhood work"` in Alistair's 1780 pages with *"Alistair's 1783 diagram of the Hargrave silt-hatch — matching the draw-room grit Marsh named aloud in `5.3`"* ; have church bells interrupt Nixon *before* he reads the massacre pages so he reads them in `8.11` *after* `8.10`'s humiliation. In `8.13`, have Alice and Nathaniel spend the night trying and failing to force the Tyburn freight catch — and have Alice tell him about Josephine *there* (leaving the three-berth ticket in `10.8` to reveal *why* Miriam was on that bridge!).
+  - `9.8, 10.6, 10.8→10.12`: Keep `9.8`'s gallery empty until Eldgard enters *with* the core guard (`9.9`) and holds their fire; add *"two spent matches beside it"* in `10.6`; end `10.8` with Alice walking west toward Tyburn hours before dawn.
+- **Touches:** `Eps 2–10`.
+- **Could break:** Telling Nathaniel about Josephine in `8.13` removes `"Your mother killed my sister"` from `10.8` — if you want to preserve `10.8` intact, keep Alice and Nathaniel separated on Saturday night (she trails the Works wagon alone while he sits on the Tyburn bench, meeting at dawn in `9.7`).
 
-### What keeps coming back
+#### Root Cause 3 — **Notes-to-Camera Gap: Load-Bearing Rules & Motives Exist Only in Summary Prose (`FAULT`, High Confidence)**
+- **Produces:** `2.CO, 8.CO, 1.7, 1.10, 1.15, 5.3, 5.6, 8.12, 9.2, 9.9`, plus fourth-wall notes (`3.8, 5.9, 8.4, 8.10, 9.7`).
+- **What the viewer feels:** Payoffs arrive slightly weightless or sudden (`6.15` crystal shell, `9.2` Ada's mute turn, `9.8` `"elder to resist"`, `9.9` conflicting 1873 authorship, `9.11` audit on Hector's chest) because their setups never passed in front of a camera.
+- **Smallest fix (`[PITCH]`):**
+  - Stage `2.0` and `8.0` as real 45-second cold opens.
+  - Show one visible line/heading of Hector's Gin Lane housing audit in `1.7`, and one visible/spoken rule for Byron's single-use core-guard ring in `5.3` (plus Marsh speaking his boyhood draw-room work aloud in `5.3`).
+  - Put Jamie's dossier motive into `1.10` (*he can't bear to darken London, so he frees only the child*) and a dying whisper of *"Miriam — bridge"* into `1.15`.
+  - Settle 1873 cleanly across `1.11, 9.8, 9.9`: Morgana's child planted the lock; Eldgard recognized the spiral in `1.11` with *fear*, not contempt, and buried it in 1873.
+  - Clarify `5.6` (*"I haven't told Hector about Sunday"*), restore Ada's spoken Hargrave plea in `9.2` (noting it *is* the Sunday he promised to carve in `4.6`), add one line of Josephine's Vykra-marriage mirror in `6.10` or `10.6`, and strip all five fourth-wall reader notes.
+- **Touches:** `Eps 1, 2, 3, 5, 6, 8, 9, 10`.
+- **Could break:** Exposition bloat if over-written — keep every plant to one shot or one ten-word sentence.
 
-| Problem | Raised before by | Now |
-| --- | --- | --- |
-| Nobody reacts to the market dead | Weeks pass; the unified report calls the same scenes a "stall" | Still there (3.9, 3.10) |
-| Episode 2 sags from Scene 9 to 13, and Ren repeats the Bounds room | Weeks pass, noticer, unified report | Still there |
-| Newgate belongs to another show | Showrunner audit, twice | Moved from a mountain to a chalk hill. The stunts stayed |
-| Nathaniel must open the pod *knowing* people will die | Weeks pass, showrunner audit | Eldgard now says it (9.9). Nathaniel still doesn't answer |
-| The aura can't be seen | Weeks pass, unified report | Still there |
-| Episode 8 carries too much | Weeks pass | Lighter, still crowded in 8.5 and 8.10 |
+#### Root Cause 4 — **Errand/Handover Crowding & Action-Scale Spikes (`TASTE / PART FAULT`, Medium-High Confidence)**
+- **Produces:** `1.7, 1.9, 1.13, 2.8a, 2.13, 3.5, 4.4, 4.9, 5.1, 5.2, 5.4, 5.5, 5.9, 5.12, 7.12, 7.14, 9.3, 9.5, 10.5, 10.9, 10.10`.
+- **What the viewer feels:** Periodic account-keeping fatigue across thirty-plus documents/handovers (slowing `Eps 2, 4, 5`, and `10.4a–10.9`), punctured by three sudden genre spikes (`4.9` effortless four-docker beatdown, `9.5` aerial wing/bomb chase minutes after Ada's death, `10.10` Fleet Street church spires collapsing with zero human reaction in `10.12`).
+- **Smallest fix:** Apply the **Cut / Merge List** below to buy ~15 minutes of breathing room for Root Cause 1; rewrite `4.9` as a desperate 20-second dirty scrape against two men; keep `9.3/9.5`'s alarm grounded in chalk mud and iron freight without airborne wings/bombing runs; and quiet `10.10`'s ship wake from collapsing church spires to shattering dead gallowglass lamps across London.
+- **Touches:** `Eps 1, 2, 3, 4, 5, 7, 9, 10`.
+- **Could break:** Cutting *all* of Jennie's Episode 5 scenes would leave her `9.4` courage under-built — compress `5.1 + 5.5 + 5.12` into **one sharp two-minute scene**, don't cut Jennie out of Episode 5 completely.
 
-**The pattern behind the pattern.** Each round of notes found real holes, and many were filled by adding something: a ring rule, an audit, a ticket, a cleaning wheel, dual resonance, a second page of cipher. Some additions are now among your best things, the ticket above all. But I think that habit is where root causes 4 and 5 come from. The next pass should mostly take away.
+---
 
-**A caution about ownership.** The intern review says the scenes already filed in Episodes 2, 3, 5, 6, 8 and 9 were your own writing. I graded without knowing which. The chair (3.10) and the Newgate chase (9.3, 9.5) may be yours, and you may love them. The chair is a good scene on the wrong night. For Newgate, my objection is to what it does to Nixon, not to how it's made.
+### 3. CUT / MERGE (What the Season Is Better Without)
+- **Merge `1.7 + 1.9`** (one Shadwell/dock surveillance sequence, showing one line of the Gin Lane audit).
+- **Cut `2.8a`** (`3.15` and `4.2` show Tamara's mind far better) and **merge `2.13` into `2.11`** (one examination in the Bounds room, not two).
+- **Merge `3.5` into `3.6`** (open at Leadenhall with `"Food"`).
+- **Fold `4.4` into `4.5`** (ten words on the Newgate hill) and **merge `4.14` onto the end of a grounded `4.9`**.
+- **Compress `5.1, 5.5, 5.12` into one scene** and **merge `5.4 + 5.8`** into one meaningful silent scene of the Lost One drawing her prison and reaching for her mother; **fold `5.9` into `6.1`**.
+- **Merge `6.6 + 6.7`**; **trim `7.12` to one location** (placed *before* `7.8` so `7.8–7.11` plays unbroken) and **cut Nathaniel's cart-check half of `7.14`** (folding Jennie's chair against the door into `7.15`).
+- **Cut the falling glass tower (`9.3`), aerial wing glide & bombs (`9.5`), and falling Fleet Street spires (`10.10`)** (`TASTE / TONE FAULT`).
+- **Delete all five fourth-wall reader notes** (`3.8, 5.9, 8.4, 8.10, 9.7`).
+
+---
+
+### 4. MISSING (What Must Exist and Doesn't)
+1. **Staged Cold Opens for `Ep 2` (five-year-old Nathaniel, 1873) and `Ep 8` (Hargrave freezing overnight, c. 1780):** Already promised in headers; write both as 45–60 second opening scenes.
+2. **Alice Choosing Not to Ask (`3.8`, night of the market):** Must show the Lost One ready to speak and Alice actively choosing comfort/denial over the answer (`[PITCH]`).
+3. **Alice Alone Mourning Miriam (`after 7.11`, before `7.15`):** Sixty quiet seconds with Miriam's clean shift (`2.2`) so the real dead sister gets mourned separately from the creature wearing her (`[PITCH]`).
+4. **One Mid-Season Father-Son Beat (`Ep 4` after Westminster or `Ep 5` pre-dinner) + Nathaniel's Left-Handed Obstacle (`9.8`):** One 60-second collision between `2.14` and `8.10` where Nathaniel tries to help his cornered father and is looked straight through; plus one inner Alistair conduit in `9.8` Nathaniel must short-circuit left-handed with his dead `1.2` gauntlet (`[PITCH]`).
+5. **Mother and Child on Tyburn Field (`10.7a`):** One silent exchange giving the Lost One something real to give up when she stays in `10.12` (`[PITCH]`).
+
+---
+
+### 5. ROUTE (From Here to Shootable Scripts)
+
+#### Step 1 — Five Writer Decisions Required *Before* Scripting (Ask Yourself / Tell Me Instead of Guessing)
+1. **Whose promise leads `season-one.md` — true 50/50 co-leads (Alice + Nathaniel), or Alice first with Nathaniel carrying the civic cost?** *(Recommendation: keep true co-leads by restoring Nathaniel's voiced pod stake in `6.13/8.3`, his `9.8` gauntlet breach, and his visible decision in `10.2`.)*
+2. **Does Alice suspect before `7.9` and actively choose not to ask from `3.8` onward?** *(Recommendation: Yes — fixes four episodes of silence in one stroke.)*
+3. **What is the single truth of 1873?** *(Recommendation: Morgana's child planted the lock; Eldgard spotted it, erased Nathaniel out of fear, and flinched in fear—not contempt—at `1.11`'s spiral.)*
+4. **Are the Harding bloodline aura and the `49 → 0` countdown cards in Season 1?** *(Recommendation: Put the `49 → 0` cards into every episode opening; **cut** the sci-fi bloodline aura from Season 1 and cut `"the elder to resist"` in `9.8` so Eldgard's choices are 100% human.)*
+5. **Where does Alice tell Nathaniel about Josephine — on Saturday night (`8.13`, trying the Tyburn freight catch together), or on the cellar step (`10.8`, keeping them separated Saturday night)?**
+
+#### Step 2 — Outline Patch & Cut Pass (Before Full Scripts)
+Apply the cuts/merges first, then patch Root Causes 1–3 across the ten episode treatments (`Eps 3–7` → `Eps 8–10` → `Eps 1–2` last once every plant is locked), and read the full 10-episode chain aloud testing `"BUT"` / `"THEREFORE"` between every scene.
+
+#### Step 3 — Solve in Scripting (Don't Over-Outline)
+Exact comic calibration, romance tempo (`3.9/4.3`), the Lost One's vocabulary progression, `1.12`'s brother dialogue on the roof, and one specific face in `10.7`'s first dark night.
+
+#### The Single Scene to Write First to Prove the Show Works
+**Write `7.9` (*"You're not her"*) running continuously into `7.10` (*The open door*) — ~5 screenplay pages.**  
+*Why:* It puts your three core leads and both dead siblings in one small room at maximum pressure, forces you to put the Lost One's missing dossier line (*"Eight posts, Alice... I would have moved"*) into real dialogue, tests whether Alice losing Miriam and saving the creature in the same five minutes breaks the heart, and immediately exposes whether Nathaniel holds half the room's moral gravity or gets blown off the screen. *(Write `10.2` second — if Nathaniel's silent choice before his hand slips lands on the page, your structural fault is cured.)*
+
+---
+
+## Post-Stage-5 Comparison With Earlier Audits in `drafts/claude/`
+
+*(Written only after Stages 1–5 above were completed; covers `season-audit-weeks-pass.md`, `showrunner-room-audit.md`, `review-pass-2026-12-19.md`, `unified-pacing-arc-styledna-report.md`, and Claude's Dec 22–23 `story-verdict.md`, `story-verdict-second-read.md`, and `story-verdict-final.md`.)*
+
+### 1. What Earlier Audits Caught That My First Pass Missed
+- **Alice's post-market silence & forgetting the market dead (`3.6 → 3.9–3.10`):** Raised since the Nov 21 Weeks pass and central to `story-verdict-second-read.md` / `story-verdict-final.md`. In Stage 1, I noted `3.8–3.10` stalled chase pacing, whereas they caught the deeper character truth: flirting and doing broken-chair comedy an hour after a basket boy died under ice spears makes the dead feel weightless, and turning `3.8` into Alice *actively choosing not to ask* transforms Episodes 4–6. (Integrated into Root Cause 1 above after checking.)
+- **Nathaniel withholding `6.8`'s pod truth in `6.13` and `8.3`, and blurring hand-failure with moral decision in `10.2`:** `story-verdict.md` (Read 1) nailed *why* Nathaniel fades emotionally even better than my initial "procedural passivity" framing — he stops carrying the moral question aloud once Byron tells him the truth.
+- **`9.8` vs. `9.9` authorship contradiction on 1873 + Eldgard's *fear* at `1.11`'s spiral:** Caught by the Weeks pass and both Dec 22 verdicts; elegantly explains why Eldgard kept the one boy he needed at the far end of the table.
+- **Alice searching for `"the bridge night"` (`6.11`) before learning about any bridge (`8.2`), `1.17`'s idle constables downstairs while Jamie breathes alone, Jamie's unsearched coat (`2.14`), and `9.2` falling on the exact Sunday Nixon promised to carve (`4.6`).**
+
+### 2. What My Independent Read Caught That Earlier Verdicts Missed
+- **`2.12`:** Wheelchair-bound Lord Lambrick (`3.15, 8.9`) heard walking down a Harding House service passage.
+- **`3.7 → 3.7a`:** Leadenhall Market's lowered paper-star canopy teleporting 1.5 miles to Nathaniel's Clerkenwell doorstep.
+- **`6.6 → 6.8 → 6.12` & `6.14 → 6.15`:** Nathaniel slipping cleanly into the workshop at dusk (`6.6`), then inexplicably walking back to Mayfair (`6.8`) just to climb the Harding roofs *again* so Nixon can ambush him (`6.12`); plus Tamara simultaneously in Mayfair's library (`6.14`) and arguing inside the Tyburn Works before the cut (`6.15`).
+- **`7.9–7.11 → 7.15`:** Nathaniel carrying a workshop cold-sink device through a rooftop chase and finger amputation to an address he never learned, then **evicting Alice from *her own Gin Lane apartment*** (`7.11`), leaving nowhere for `7.15`'s messenger to find her.
+- **`8.7 → 8.9–8.10`:** Nixon reading the Hargrave massacre *before* the `10:15` vows and still calmly standing best man and eating Eldgard's breakfast.
+- **`9.8`, `10.6`, and `10.7a → 10.12`:** Armed core guards passively watching Alice saw straps before Eldgard enters; Josephine's pinched-out candle burning lower an hour later without noting relighting; and Alice in Shadwell (`10.8`) crossing 4.5 miles of snowdrifts at dawn to beat a girl already sitting beside the Tyburn ramp (`10.7a`).
+
+### 3. Where I Disagree With Earlier Audits
+- **Against demoting Nathaniel to secondary lead (`5/10`) and rewriting `season-one.md`'s promise around Alice alone (`story-verdict-final.md`):** Demoting the son whose house built the pod and whose mind holds the lock concedes a fixable flaw. Giving Nathaniel voiced stakes (`6.13, 8.3`), one left-handed gauntlet breach (`9.8`), and a visible choice before his hand slips (`10.2`) restores true co-lead power without shrinking Alice.
+- **Against cutting *all three* Episode 5 Jennie scenes (`5.1, 5.5, 5.12`) and walking out of Newgate with zero friction (`story-verdict-final.md`):** Erasing Jennie's Episode 5 public-record victory leaves her `9.4` bravery (`"Both happened"`) unbuilt — compress the three scenes into one tight two-minute beat instead. Likewise, in `9.3–9.5`, cut the airborne wings and bombing run, *not* the alarm itself: Episode 9 is called *The Break-out*, and grounded mud-and-iron peril works fine so long as Nixon plays it sick with Ada's death rather than swashbuckling.
+- **Against calling Hector's Gin Lane audit disposable (`story-verdict.md` Read 1) or calling Episode 9 / Alice / Josephine "zero-issue benchmarks" (`unified-pacing-arc-styledna-report.md`):** Showing one line of Hector's audit on camera in `1.7` makes `6.14` and `9.11` lethal; conversely, the unified report over-praised active plot movement while missing the unplayed interior silences in `Eps 3–8` and the blocking breaks in `9.8`.
+
+### 4. The Recurring Pattern Across Every Audit Since November
+Five issues keep returning across every pass: (1) **no emotional aftermath to the market killings (`3.8–3.10`)**, (2) **Episode 2's five-scene comfort sag (`2.9–2.13`)**, (3) **the invisible Harding aura (`1.5, 5.15, 9.8`)**, (4) **Newgate's genre/tone spike (`9.3–9.5`)**, and (5) **Nathaniel opening the pod without visibly owning the human cost (`10.2`)**. Past passes repeatedly solved plot holes by *adding* clever mechanisms (rings, audits, dual resonance, cleaning wheels, cipher pages); the final pass before scripting needs to **stop adding mechanisms, trim ~12–15 scenes of paper handovers, fix physical room/map blocking, and put the missing human conversations (`3.8, 7.9, 8.3, 9.2, 10.2`) onto the screen.**
