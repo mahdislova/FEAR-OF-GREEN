@@ -30,6 +30,7 @@ A ten-episode gothic drama. London, November 1889. The whole city glows green, a
 - **23 Dec development pass** (branch `claude/story-verdict-2026-12-22`): the revised episodes are filed in `episodes/`, and the character and canon files match them. What changed is in `drafts/claude/revised-episodes/CHANGES.md`. **`main` still has the older version,** and stays that way until the writer has reviewed the revised episodes and the screenplay pages.
 - **Next:** scenes, one at a time, starting with Ep 1 Sc 11 (`drafts/claude/episode-01-scene-11-preparation.md`). The season structure isn't reopened unless a scene exposes a real break.
 - The season tracker (`tracker/green-gallows-season-tracker.html`) is generated from canon; rebuild it with `node tracker/build_tracker.js` after canon changes.
+- The showrunner tracker (`tracker/green-gallows-showrunner-tracker.html`) is the fuller one. Rebuild it with `node tracker/build_showrunner.js`. Scene text, dossiers, world and ledger come from canon; its short summaries, tags, secrets, objects and bonds are notes kept in `tracker/showrunner/`, not canon, and need updating by hand when a scene changes.
 
 ## Open questions
 
