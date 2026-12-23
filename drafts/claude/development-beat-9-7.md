@@ -18,11 +18,11 @@ It goes into the existing scene after "they have waited out the morning side by 
 >
 > "None for the hospitals?"
 >
-> The carter tips his head at the green lamp over the platform. "They've got yours."
+> "They heat off the light, sir. They've no use for coal."
 >
-> Nathaniel looks up at the lamp.
+> Nathaniel looks up at the green lamp over the platform. "Could she send them some?"
 >
-> The carter totals his tally and holds out the pencil. "This goes to her own hand, if you've a word to send. She's only round at the gate. With your father."
+> "If you ask her. She'd have it there by dark." The carter totals his tally and holds out the pencil. "This goes to her own hand. She's only round at the gate. With your father."
 >
 > Nathaniel has already taken the pencil, left-handed. He looks along the wall towards the gate. Then he gives it back.
 >
@@ -30,9 +30,17 @@ It goes into the existing scene after "they have waited out the morning side by 
 >
 > The carter shoulders his sack and goes. Alice has watched all of it. Nathaniel doesn't look at her.
 
-**Your four parts:** the question is "None for the hospitals?" The opportunity is the pencil. The hesitation is the look along the wall. The choice is "It'll keep."
+**Your four parts:** the question is "Could she send them some?" The opportunity is the pencil. The hesitation is the look along the wall. The choice is "It'll keep."
 
 Nobody mentions the pod, the raid or the light going out.
+
+**Approved in principle by the writer, 23 December 2026,** subject to the two fixes below. The final wording is still theirs to approve.
+
+### The two fixes
+
+**1. What the warning would say.** He'd ask Tamara to send coal to the hospitals today. That's the whole message. It needs no reason and gives away no secret. The carter's answer, "She'd have it there by dark", tells us it would have worked. It's also the exact thing the wards lack in 10.7.
+
+**2. What the hospitals run on.** "They've got yours" meant *your family's light*, and nobody should have to work that out. Now the carter says it plainly: they're heated by the light, so they keep no coal. Canon already has gallowglass burning "in lamps and furnaces" and giving "steady heat" (`world-and-rules.md`). When Nathaniel looks up at the lamp, we know what he's thinking about.
 
 ---
 
@@ -40,8 +48,8 @@ Nobody mentions the pod, the raid or the light going out.
 
 | Condition | How the beat meets it | What it rests on |
 |---|---|---|
-| **He recognises the danger** | He asks about the hospitals himself, then looks up at the lamp | He knows the light is a woman in a pod (6.8). He's an engineer. He has asked about coal before: "Has the first cart gone?" (7.14) |
-| **He sees a way to warn them** | The tally goes to Tamara's own hand, and she's minutes away | The East's coal moves "on her signature" (7.12). In 9.6 she's at the Works gate that same morning. |
+| **He recognises the danger** | He asks about the hospitals himself, hears that they have no coal, and looks up at the lamp | He knows the light is a woman in a pod (6.8). He's an engineer. He has asked about coal before: "Has the first cart gone?" (7.14) |
+| **He sees a way to warn them** | He can ask Tamara for hospital coal by a note to her own hand, and it would be there by dark | The East's coal moves "on her signature" (7.12). In 9.6 she's at the Works gate that same morning. |
 | **He chooses not to** | He takes the pencil and gives it back | "With your father." In 9.6 Eldgard comes out to that gate. |
 
 **"With your father" carries the whole reason.** Nobody has to explain the risk.
@@ -57,13 +65,15 @@ Nobody mentions the pod, the raid or the light going out.
 | Character | What they know | Does it hold? |
 |---|---|---|
 | **Nathaniel** | They're about to break in for the girl. If he turns the wheel, the light ends. His father is close by. | **Yes.** He's been late for her once already (8.10). He won't risk it twice. |
-| **Alice** | What the light is, and what they've come to do | **Yes.** She understands what he's just done, and she wants the girl back. She says nothing. She shares a little of the weight, and she should. |
+| **Alice** | What the light is, and what they've come to do | **Yes.** She sees him take the pencil and give it back. **Whether she understands why is left open.** She says nothing, and no later scene explains it. |
 | **The carter** | Whose coal it is, and who married whom | **Yes.** He's passing the time. He never knows what he offered. |
 | **Tamara** | Nothing about this | She isn't in the scene, so she can't be blamed for the hospitals. **This fixes the fault in my gate scene.** |
 
 **What isn't established on the page:**
 - That Lambrick coal is loaded at Tyburn. It's plausible, since Nixon takes the dawn train from that terminus (8.13) and it carries coal (9.2). It's still an addition.
 - That the terminus is a short walk from the gate. The boy's door leads from the weigh clerk's hatch into the draw room (9.7), so it must be close.
+- That the hospitals keep no coal at all. It follows from canon, but nobody has said it before.
+- **The carter could mention it.** He may tell Tamara her husband asked about the hospitals. Nothing should come of it this season, but it's a loose thread to know about.
 - **Timing.** The carter must have left the gate before the Duke read the warrant. Otherwise he'd be talking about nothing else, and Nathaniel would know the engineers are due at dusk. So the beat overlaps the start of 9.6, although we see it afterwards. If that small step back in time confuses a reader, the beat should be cut into 9.6 as the carriages arrive.
 
 **The weak point is coincidence:** the right man turns up at the right moment. It's bearable because he's doing his ordinary job in the place that job is done, and because it makes things worse for Nathaniel, not easier.
@@ -79,7 +89,7 @@ Nobody mentions the pod, the raid or the light going out.
 | **9.7, the buckle** | Leave it. "Then decide who you're turning it for" now means more, with no change. |
 | **9.9, the numbers** | **Leave it exactly as it is. I withdraw "Whom did you tell?" and the lines around it.** When Eldgard says the children's ward will be on candles inside four hours, Nathaniel has nothing to say, and we know why. |
 | **10.2** | Leave it |
-| **10.7, the ward** | One small change: he should be there to see it, carrying a stretcher out. No nurse with a pointed question, no confession. |
+| **10.7, the ward** | One small change: he should be there to see it, carrying a stretcher out. **It completes the consequence. It doesn't punish him.** The people and the missing heat do the work: no pointed question, no confession, nobody looking at him. |
 | **10.9** | Leave it. He already watches Lambrick coal arrive for a family he's carried upstairs. He could have asked for it that morning. |
 
 This also removes my biggest worry in Stage 3, which was slowing 9.9 on the way to "Yes".
