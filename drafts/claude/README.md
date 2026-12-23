@@ -17,3 +17,4 @@ Earlier drafts (Episodes 1–4 scenes, the Eps 1–4 atlas, the Episode 1 prose 
 - `development-beat-9-7.md`: proposed decision beat for Ep 9 Sc 7 (Nathaniel chooses not to risk the rescue), its logic test, and which Stage 3 additions are dropped (23 Dec 2026). Supersedes Stage 3 and the audit where they disagree. Not canon.
 - `development-stage-4-architecture.md`: Stage 4, the revised ten-episode architecture with its change log and the approvals it needs (23 Dec 2026). Not canon.
 - `development-stage-5-audit.md`: Stage 5, the causality and continuity audit of the patched Stage 4, with four rulings needed (23 Dec 2026). Not canon.
+- `development-stage-6-final-assessment.md`: Stage 6, the final assessment: what is still weak, what to cut, and five proposals to decide (23 Dec 2026). Not canon.

@@ -2,7 +2,7 @@
 
 **Not canon.** 23 December 2026. No canon, character or episode file was changed. "7.9" means Episode 7, Scene 9, using the current numbering throughout.
 
-**Locked 23 December 2026,** with the six proposals and two readings approved, and patched the same day after an outside review. Two lines added in that patch still need the writer's yes: 6.3 and 10.2. Later findings are in `development-stage-5-audit.md`.
+**Locked 23 December 2026,** with the six proposals and two readings approved, and patched the same day after an outside review. The two lines added in that patch, 6.3 and 10.2, are approved too. Later findings and rulings are in `development-stage-5-audit.md`.
 
 This is the season as it stands, with only the changes that survived the audit. **There are no new scenes.** Two promised cold opens get staged, and eight scenes are folded into others.
 
@@ -215,7 +215,7 @@ This replaces the exchange I'd put in 9.7. **It also explains two things already
 - **Character conflict:** Nixon and Ada. Nathaniel and his father. Tamara and Hector.
 - **Reversal:** Eldgard hasn't come to stop his son. He's come to ask him (9.9).
 - **Consequences:** Ada and Marsh are dead. The glass is cracked. Tamara has killed her brother.
-- **Ending:** the crater, and Hector with his cuff done up. **Keep, with nothing added.**
+- **Ending:** the crater, and Hector with his cuff done up. **Keep.** One change: she shows him the audit and keeps it, because it's in her coat at 10.11.
 
 | Change | Label |
 |---|---|
@@ -302,7 +302,7 @@ This replaces the exchange I'd put in 9.7. **It also explains two things already
 | REPAIR | 20 | 1.7, 2.12, 3.3, 3.7a, 3.13, 4.9, 5.3, 6.11, 6.14, 7.2, 7.11, 8.7 (two), 8.11, 9.8 (three), 9.9, 10.6, 10.8 to 10.12 |
 | RESTORE | 6 | 1.10, Episode 2 opening, 5.13, 7.9, Episode 8 opening, 9.2 |
 | FOLD | 8 | Episodes 2 to 7 |
-| PROPOSED | 8 | Approved: 4.13, 7.12, 8.1, 8.13, 9.3 with 9.5, 10.10. Waiting: 6.3, 10.2. |
+| PROPOSED | 8 | Approved: 4.13, 7.12, 8.1, 8.13, 9.3 with 9.5, 10.10, 6.3, 10.2. |
 
 **Housekeeping:** take the notes to the reader out of 3.8, 5.9, 8.4, 8.10 and 9.7. Nothing in the story changes.
 
@@ -312,7 +312,7 @@ This replaces the exchange I'd put in 9.7. **It also explains two things already
 
 ## 6. What needed your approval
 
-**All eight items below are approved.** What's waiting now is 6.3 and 10.2.
+**All eight items below are approved.**
 
 **The six PROPOSED changes, most important first**
 1. **8.13, the reckoning at the yard.** It's the only change that rebuilds a scene.

@@ -4,6 +4,8 @@
 
 I read every scene in order, with the patched Stage 4 changes in place, and asked four things: does each scene cause the next, who knows what, can people get where they need to be, and where is every object?
 
+**All rulings made, 23 December 2026.** 6.3, 10.2 and 1.17 are approved. 2.14 is approved with a better answer than mine. The audit's trail is settled in 9.11. The nine small repairs stay.
+
 ## The result
 
 **The chain of cause holds from Episode 1 to Episode 10.** No ending has to move, and no scene has to be added.
@@ -27,13 +29,12 @@ I found eleven new faults that neither Stage 4 nor the outside review had. Nine 
 ### Need your ruling
 
 **A. Nobody is with Jamie (1.17).** The hall is "full of constables", the study door is open, and Jamie is "on the rug, still breathing", alone. A house full of police has left a living man on the floor. The scene needs a reason.
-- **Recommended:** Byron and the constables believe he's dead. Byron's "Sir. Don't go up." already sounds like it. One word to the constables, or a sheet, would do. Then Nathaniel is the one who finds that he's breathing.
+- **APPROVED:** Byron and the constables believe he's dead. He isn't covered. They're simply clearing the hall. Nathaniel is the one who finds that he's breathing.
 - **What it affects:** 5.15, where Eldgard learns that Jamie was alive when Nathaniel reached him. It could get stronger: if Eldgard reached the study first (INFERENCE, since a runner fetches him in 1.15), he left a son he took for dead.
-- **The alternative:** leave it, and hope the pace hides it. You've said you're happy with Episode 1, so this is your call.
 
 **B. Jamie's coat (2.14).** It "still hangs on the back of the door" in the room where he died. Eldgard has had that room swept, and he's desperate to know where Jamie was going. He'd have gone through the pockets.
-- **Recommended:** the coat has only just come back from the Works, where Jamie left it on the night of the Exhibition. It's hanging there because nobody knew where else to put it.
-- **What it affects:** nothing else. The ticket, 5.13 and 10.8 stay as they are.
+- **APPROVED:** the coat hangs on the back of **Jamie's bedroom door**, and Eldgard only had the study swept. I'd suggested it had come back from the Works, and that was wrong. Jamie meant to run that night, so he'd have kept it near him.
+- **What it affects:** the order inside 2.14. Nathaniel walks out on his father, goes into Jamie's room and finds the ticket, *then* goes down to the study and finds the shard. He has to end in the study, because 2.15 begins at its open door with both things in his pocket.
 
 ### A phrase or a line each
 
@@ -109,7 +110,7 @@ I found eleven new faults that neither Stage 4 nor the outside review had. Nine 
 | The ticket | Miriam puts it in Jamie's coat (1.10), Nathaniel finds it (2.14), holds it back from Nixon (5.13), gives it to Alice (10.8), it stays in her pocket (10.12) | Clean once B is settled |
 | The cold-sink | Her hand (3.8), crumpets (6.4), then his coat (7.2), then the flat (7.9) | Clean with the 7.2 repair |
 | The gauntlet | The roof (1.12), her wrist (6.6), the bench at Tyburn (8.13), the buckle (9.7) | Clean |
-| Hector's audit | Stolen (1.6), sold back (4.10), the drawer (6.14, 7.12), his chest (9.11), her coat (10.11) | Nearly. She lays it on his chest and later has it in her coat, so she picks it up. No line needed, but don't stage her walking away from it. |
+| Hector's audit | Stolen (1.6), sold back (4.10), the drawer (6.14, 7.12), his chest (9.11), her coat (10.11) | **Settled.** In 9.11 she holds it open where he can see it, then puts it in her coat. 10.11 stays as written. The cost is the picture of it lying on his chest. |
 | Marsh's spectacles | Ada (4.6), Marsh (5.3), Nixon (10.4a) | Clean |
 | The Hargrave pages | Tamara (8.7), read (8.11), Ada's table (8.12), the gatepost (8.13), his breast pocket (10.4a) | Clean |
 | The mittens | The bridge (1.16), asleep (3.2), the stair (7.8), the field (10.7a), the ramp (10.12) | Clean |
@@ -128,15 +129,15 @@ These pass now, and a careless edit would break them.
 
 ---
 
-## 8. Ready for the final assessment?
+## 8. The four rulings
 
-**Yes, once you've ruled on four things.**
+**All settled.**
 
-| | Scene | The question | I recommend |
+| | Scene | The question | Ruling |
 |---|---|---|---|
 | 1 | 1.17 | Do they think Jamie is already dead? | Yes |
-| 2 | 2.14 | Has the coat only just come back from the Works? | Yes |
-| 3 | 6.3 | Does Nixon keep the workshop from Eldgard with one evasive answer? | Yes. It's the most important of the four. |
+| 2 | 2.14 | Where was the coat? | On Jamie's bedroom door |
+| 3 | 6.3 | Does Nixon keep the workshop from Eldgard with one evasive answer? | Yes |
 | 4 | 10.2 | Does Nathaniel set his hand to open the wheel before it slips? | Yes |
 
 Then Stage 6: the ruthless final assessment.
