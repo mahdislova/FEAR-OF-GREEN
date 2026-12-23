@@ -24,11 +24,9 @@ The light is dying. Morgana has been drained for over a century and is failing. 
 
 **Two generations later.** London and the countryside run on green light. The Hardings are the most powerful family in the city.
 
-**1873 — the escape.** An experiment goes wrong and Morgana's offspring escapes the cryo underground. It is life-source energy; its own body did not survive the crash. On its mother's instruction, it goes to the two sons of the house:
-- **Jamie** (nine): it imprints resistance to the Harding aura.
-- **Nathaniel** (five): it imprints understanding of the ship's technology.
+**1873 — the escape.** An experiment goes wrong and Morgana's offspring escapes the cryo underground. It is life-source energy; its own body did not survive the crash. On its mother's instruction, it goes to the two sons of the house, Jamie (nine) and Nathaniel (five). In Nathaniel it leaves **the lock**: understanding of the ship's technology, and of how the pod opens.
 
-Eldgard traps it in an **ornament**, a piece of the ship's containment, and mesmerises Nathaniel with a swinging lantern so the memory becomes a dream.
+Eldgard traps it in an **ornament**, a piece of the ship's containment. He finds what it left in Nathaniel, is afraid of it, and mesmerises him with a swinging lantern so the memory becomes a dream.
 
 **1889.** See `continuity-and-reveals.md` and `season-one.md`.
 
@@ -39,17 +37,11 @@ Eldgard traps it in an **ornament**, a piece of the ship's containment, and mesm
 2. She is dying. The yield falls every year. When she dies, the light dies, unless something takes her place. Her offspring can.
 3. Opening the pod frees her and ends the light.
 
-**The Harding aura** (an Alistair recipe, built from Morgana's technology, centred on the Works)
-1. It works on Harding blood only. Josephine, Nixon and every servant are outside it: their choices are entirely their own.
-2. It persuades; it does not compel. It amplifies loyalty that is already there and dulls doubt. It cannot make anyone do what they don't half-want. **Eldgard chose.**
-3. Its strength grows with proximity to the core and years of exposure. Nathaniel, shut out as the second son, has had the least. Being unwanted kept him free.
-4. Jamie's 1873 imprint made him immune.
-
 **The offspring and the Lost One**
 1. The offspring has no body. Starved and half-mad after sixteen years in the ornament, it ravaged Jamie when he freed it, and he died of his wounds.
 2. It can take a body at the moment of death. That is how it became the Lost One, in Miriam.
 3. It carries what the dying hold most. It left Jamie carrying his thought of Miriam at the bridge. It took Miriam as she died, and Miriam's last thought was Alice.
-4. Its cold is the cryo energy it was soaked in. It comes out when she feels too much or chooses to use it, and it kills by touch. Taking Miriam's body at the moment of death, the cold sealed the fatal bridge wound instantly and knit her flesh smooth and pale — erasing both the knife wound and Miriam's old scars.
+4. Its cold is the cryo energy it was soaked in. It comes out when she feels too much or chooses to use it, and it can kill, by touch or in a burst around her (the market, Ep 3). Taking Miriam's body at the moment of death, the cold sealed the fatal bridge wound instantly and knit her flesh smooth and pale — erasing both the knife wound and Miriam's old scars.
 5. **The cold takes a toll on Miriam's body.** After every burst she bleeds from the nose. Until she learns to control it, she is at the mercy of its consequences.
 6. Miriam's memories return to her one at a time, never in the order she'd choose, and the heaviest comes last. Glimpses of what she actually is come too: her mother's voice, a sky she has never seen.
 7. Harding technology can contain her cold. That is why Nathaniel's workshop can hide her.
@@ -89,3 +81,5 @@ Never seen whole until the finale. Pieces of it live inside the Works machinery.
 
 ## Cut from the old bible
 The White, the wolves, the Tithe and first snow, the Orchard and Hargrave breeding, Edric, both Marians, all 1489 lore, the lockets, the Blackwood generator and keys, Xylon, the face-veil, the Heartglass, Vane and the 1689 annex, Felix Hawke, Old Wren, Jennifer, Otty, Cole Pruett, Miriam's pregnancy, glim and the Weeping.
+
+**Cut since, in the December 2026 development pass:** the Harding aura, and Jamie's resistance to it.

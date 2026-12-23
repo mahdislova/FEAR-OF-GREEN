@@ -27,5 +27,5 @@
 - **Ep 4, the burn and the lens:** cold water over his blistering arms. "I'm eleven stone." "Then you're underfed. Eat a turnip." Then the near-kiss over the lens, broken by the girl crying out in her sleep. "Blow out the lamp, Nat." It's the first time she calls him that.
 - **Ep 5:** in the mews after the toast, watching his door for Josephine, she works out that he knew about Tamara since the Ep 1 lunch and kept it from her.
 - **Ep 6:** he offers her a train north and "a room where you aren't holding a knife", and that's what makes her confess the contract. "Did she pay you to let me kiss you?" "Nobody's ever paid me enough for that." That night they stop circling.
-- **Ep 7:** she opens the door for the Lost One, and he can't forgive her yet. "I'd rather you went."
+- **Ep 7:** she opens the door for the Lost One, and he can't forgive her yet. She asks him to stay a bit. "I'd rather go."
 - **Ep 10:** "Us. Together, Nat. Look at me. On three." Then, on a cellar step, she tells him what his mother did, and he realizes what the three-berth ticket in his pocket (*J. Harding — three berths*) meant: Miriam had bought her a berth. Burned hand in ruined hand. At the ramp the ticket stays in her pocket; she offers the Lost One the ship.

@@ -82,11 +82,14 @@
 ## Changed in canon itself
 **Only `canon/season-one.md`, and only "The promise",** as you asked, on this branch. It no longer promises an investigation or a hunt for Jamie's killer.
 
-## Other files that still describe the old version
-The episodes are filed, but these haven't been updated yet.
-- `season-one.md`: "hunts his brother's killer" in the Jamie's death thread, the two imprints thread, the cold-open table (Episodes 5 and 9), and the "Nixon flies Marsh out of Newgate" cell in the grid.
-- `nathaniel-harding.md`: "Season mission: find who killed his brother", "I'd rather you went", and the aura line.
-- `jamie-harding.md`, `eldgard-harding.md`, `alistair-harding.md`, `josephine-harding.md`, `chief-engineer.md`: the aura.
-- `alice-bounds.md`: "I'd rather you went".
-- `world-and-rules.md`: the aura rules, Jamie's 1873 imprint, and "it kills by touch".
-- `continuity-and-reveals.md`: who put the lock in Nathaniel, the aura and both imprints, the audit on Hector's chest, and Jamie's candle.
+## Character and canon files brought into line
+Done on the branch on 23 December 2026, on the writer's instruction. Corrections only.
+- **The aura:** removed from `world-and-rules.md` and from the files for Alistair, Eldgard, Jamie, Josephine, Nathaniel and Silas. Recorded as cut at the end of `world-and-rules.md`.
+- **1873:** the child went to both boys and left the lock in Nathaniel. Eldgard found it, was afraid, and buried it. Jamie's resistance is gone. Changed in `world-and-rules.md`, `season-one.md`, `continuity-and-reveals.md`, and the files for Eldgard, Jamie, Morgana and the Lost One.
+- **Nathaniel:** his mission is to discover what his family has built. The ticket is in the coat on Jamie's bedroom door.
+- **Alice:** "I'd rather go" (7.11).
+- **Hector:** the front steps, not the yard (7.12). Also in `season-one.md`.
+- **`world-and-rules.md`:** the cold can kill by touch or in a burst.
+- **`season-one.md`:** Jamie's death thread, the 1873 thread, the Episode 9 cold open, Marsh's escape, and Grise selling a sighting, not a location (4.8).
+- **`continuity-and-reveals.md`:** Tamara keeps the audit; the circle round Gin Lane is in Episode 6; Jamie's candle is gone; what Nathaniel and Alice learn at the yard (8.13) is added.
+- **`PROJECT.md`:** the aura and the church spires.

@@ -38,11 +38,11 @@ A ten-episode gothic drama. London, November 1889. The whole city glows green, a
 - **Ep 7 staging:** Nathaniel arrives at the Bounds room from Ren's table. The Lost One walks home from the riot on Miriam's feet and waits on the stair without a key ("The stair").
 - The tag at the end of Episode 9: Tamara kills Hector in the Gin Lane crater. (The fracture across Morgana's glass closes the vault scene before it.)
 - Josephine's fate: Grise takes her downriver in the first dark night (Ep 10). They flee together. Season 2.
-- The scale and staging of the ship's damage in Episode 10: it comes down over Tyburn; its wake tears off church spires and brings chimneys down across Fleet Street.
+- The scale and staging of the ship's damage in Episode 10: it comes down over Tyburn; its wake bursts the dead lamps, street after street.
 - The book Miriam stole from the Lambrick Narrows consignment (Ep 1): Hector's private audit proving the Gin Lane housings are fractured; Grise sells it back (Ep 4); Hector says nothing (Ep 6).
 - Whether Nathaniel knows what opening the pod will call (the beacon).
 - The chief engineer's name: **Silas** (locked; his Ep 1 tag scene remains cut).
 - Marsh's arrest date; Nixon's mother's name.
 - The Lantern Hymn: keep it, and is it Morgana's lullaby?
-- The aura's finer rules (proximity, exposure).
+- ~~The aura~~ cut (December 2026 development pass).
 - **The intern merge (`claude/intern-merge`):** your calls are listed in `drafts/claude/intern-merge-review.md`.

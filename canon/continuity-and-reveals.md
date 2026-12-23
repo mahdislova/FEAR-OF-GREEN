@@ -19,7 +19,7 @@
 | 1868 | Nathaniel born. |
 | 1869 | Alice Bounds born. |
 | 1870 | Tamara Lambrick and Jennie born. |
-| 1873 | The offspring escapes, imprints Jamie (9) then Nathaniel (5). Eldgard traps it in the ornament and mesmerises Nathaniel. |
+| 1873 | The offspring escapes and goes to Jamie (9) and Nathaniel (5), leaving the lock in Nathaniel. Eldgard traps it in the ornament, finds what it left, and mesmerises Nathaniel to bury it. |
 | c. 1881 | Miriam, sixteen, drowns the Bounds girls' stepfather at the Thames stairs for Grise. Joins the Vykra. |
 | 1889, days before Ep 1 | Jamie's initiation on his 25th birthday. Morgana: "Where is my child?" |
 | 1889, Ep 1 | The Exhibition. The ornament breaks. Jamie falls. Miriam dies. The Lost One rises. |
@@ -39,10 +39,10 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | The light is Morgana | Eldgard, Josephine, Ada, Byron, Jamie | Ep 1 | Nathaniel: Ep 6 (the 1873 memory plus Byron's confession). Nixon: Ep 8 (the Harding book, hours after he delivers the Lost One believing she's only the Frost Killer). Tamara: Ep 6 (Eldgard: "the mother", "the child"), confirmed by the book (Ep 8); she never tells Hector. Hector: never. The chief engineer: knows the yield is dying, never why. |
 | Miriam and Jamie meant to run: three berths on the dawn packet, one for Alice | Miriam, Jamie; Jennie (the packet office); Josephine (black wax: a son leaving) | Ep 1 | Nathaniel finds the three-berth ticket in Jamie's coat (*J. Harding — three berths*, no other names) in Ep 2, unaware who the two berths were for. Both Nathaniel and Alice realize together on the cellar step (Ep 10) |
 | Alice works for Josephine | Josephine, Grise, Alice | Ep 2 | Nathaniel never sees them together; Alice comes and goes by the servants' stair and watches from the mews (Ep 5). He learns it from Alice (Ep 6) |
-| The Lost One killed Jamie | Nobody: the memory is buried in her | Ep 1 (we see it happen) | The Lost One: fragments through Ep 5, fully enough to confess in Ep 7. Nathaniel: Ep 7, in Alice's presence. Nixon: suspects Ep 5; Nathaniel confirms her account in Ep 8 before the raid |
+| The Lost One killed Jamie | Nobody: the memory is buried in her | Ep 1 (we see it happen) | The Lost One: fragments through Ep 5, fully enough to confess in Ep 7. Nathaniel: Ep 7, in Alice's presence. Nixon: suspects Ep 5; Nathaniel confirms her account in Ep 8 before the raid. Alice learns that Nathaniel told him in Ep 8, at the yard |
 | The "Frost Killer" didn't murder Jamie: the offspring ravaged him escaping | The Lost One (buried memory) | Ep 1 | Nathaniel: Ep 7, with Alice |
-| The 1873 imprint on Nathaniel | Eldgard | Ep 2 cold open (as a nightmare), Ep 6 in full | Nathaniel: Ep 6 |
-| The 1873 imprint on Jamie, and that Morgana sent her | Morgana | Ep 9 | The Lost One: Ep 9 |
+| The lock the child left in Nathaniel in 1873 | Eldgard (found it and buried it), Morgana | Ep 2 cold open (as a nightmare), Ep 6 in full | Nathaniel: Ep 6 |
+| That Morgana sent her child to both boys in 1873 | Morgana | Ep 9 | The Lost One: Ep 9 |
 | Eldgard plans to put the Lost One in the pod | Eldgard, Josephine | Ep 4 tag | Nathaniel: Ep 7 (the Lost One tells him; he doesn't believe it yet), confirmed Ep 8 when she's taken to the Works |
 | Alice was hired to get close to Nathaniel | Josephine, Grise, Alice | Ep 2 | Nathaniel: Ep 6 (Alice tells him herself, the night they get together) |
 | Miriam drowned their stepfather to join the Vykra | Grise (Miriam is dead) | Ep 6 | Alice: Ep 6 (Grise); confirmed Ep 7 (the Lost One) |
@@ -66,13 +66,13 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Hector ordered Tamara killed | Hector, Ajax | Ep 9 | Tamara: from Ajax, before the tag (off screen; the audience learns it in the crater) |
 | Tamara killed Hector | Tamara, Ajax | Ep 9 tag | London blames the East (Ep 10). Lord Lambrick: suspects at dawn (Ep 10) and never asks. Nixon: Season 2 |
 | Josephine fled with Grise | Josephine, Grise, a waterman | Ep 10 | Nathaniel: finds the empty jewel case that night (Ep 10). Alice: Season 2 (she left Josephine for the law) |
-| Josephine killed Miriam (Nathaniel) | — | — | Nathaniel: Ep 10, from Alice on the cellar step |
+| Josephine killed Miriam (Nathaniel) | — | — | Nathaniel: Alice says there's something about his mother she'll tell him later (Ep 8, the yard). He learns it in Ep 10, from Alice on the cellar step |
 | Marsh died at the wheel | The two core guard | Ep 9 | Nixon: Ep 10 Sc 4a (before dusk, before the Royal Engineers arrive) |
 | The Crown means to enter the vaults | The Duke, Eldgard | Ep 6 (the ultimatum) | Everyone: Ep 9 (the warrant) |
 | The Hargrave massacre | Eldgard, Ada, Marsh | Ep 8 cold open | Nixon: Ep 8 |
 | Marsh is Nixon's uncle | Ada, Marsh | Ep 4 (hinted) | Nixon: Ep 9 |
 | The yield is failing | Eldgard, Silas (the chief engineer) | Ep 1 | Lambrick: suspects Ep 2 (the hour of the Duke’s question), confirms Ep 4. London: Ep 4 |
-| A book in the Lambrick Narrows consignment: Hector's private audit proving the Ring's Gin Lane housings are fractured. Miriam stole it for Grise | Hector, Miriam, Grise | Ep 1 | Grise sells it back to Hector (Ep 4). Hector knows Gin Lane will fail and says nothing (Ep 6). Tamara: sees it in his drawer and Hector catches her eye (Ep 7); takes it and lays it on his chest as he dies (Ep 9) |
+| A book in the Lambrick Narrows consignment: Hector's private audit proving the Ring's Gin Lane housings are fractured. Miriam stole it for Grise | Hector, Miriam, Grise | Ep 1 | Grise sells it back to Hector (Ep 4). Hector knows Gin Lane will fail and says nothing (Ep 6). Tamara: sees it in his drawer and Hector catches her eye (Ep 7); takes it, shows it to him as he dies, and keeps it (Ep 9) |
 | Silas (the chief engineer) sold out to Lambrick | Silas, Lambrick | Ep 4 | Appears silently behind the Lambrick clerks with his ledger in Ep 10 |
 
 ## Setups and payoffs
@@ -135,7 +135,7 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Josephine burns her gloves while Grise stitches a knot (Ep 2) | Grise hands Josephine a new pair, knot inside, and takes her downriver (Ep 10) |
 | "I just want a room where you aren't holding a knife." (Ep 6) | Burned hand in ruined hand on the cellar step, no knife in it (Ep 10) |
 | "Blow out the lamp, Nat." The first time she uses his name, after the near-kiss (Ep 4) | "Together, Nat. Look at me. On three." (Ep 10) |
-| Eldgard put the lock's mind in Nathaniel (Ep 6); he asks his son to turn it (Ep 9) | Nathaniel turns it the other way (Ep 10) |
+| The child left the lock in Nathaniel and Eldgard buried it (Ep 6); he asks his son to turn it (Ep 9) | Nathaniel turns it the other way (Ep 10) |
 | "Did you ever see a son? Or did you just see the lock?" Cut off by Morgana's palm (Ep 9) | "You were going to tell me." The crystal father can never answer (Ep 10) |
 | Ada sends Marsh his spectacles, mended with thread (Eps 4–5) | He dies in them at the wheel (Ep 9); Nixon keeps them (Ep 10) |
 | Byron's years as a guard of the core; the ring (Eps 5–6) | He comes through the core guard's stair and talks half the guard down (Ep 9) |
@@ -143,7 +143,7 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Byron sealed alive in the ring's green shell (Ep 6) | Morgana keeps Eldgard in gallowglass, alive (Ep 10) |
 | The Duke's warrant: engineers at dusk (Ep 9) | They find Eldgard in crystal beside the empty pod (Ep 10) |
 | Under the bed: "Eight posts, Ali. At eight he's done." Neither sister moves (Ep 7 cold open). Seeded as Miriam's raid whisper (Ep 1) and Alice's knee-tap mirrored by the Lost One (Ep 3) | "Nine is the one where we get up" (Ep 8); Alice picks a new count, "On three," at the pod wheel (Ep 10); she lets go at the ship (Ep 10) |
-| Blue dyehouse pigment under Jennie's thumbnail (Ep 2 tag); Alice mentions the leaky stair while Josephine rinses her cuff and banks the address (Ep 4) | Alice sends the Lost One to Jennie's because it's the one address the Guard doesn't have (Ep 7). Alice sees Josephine notice her blue hem a half-second too late, and knows she gave the address away herself (Ep 8); Josephine sends the maid to Nixon |
+| Blue dyehouse pigment under Jennie's thumbnail (Ep 2 tag); Alice mentions the leaky stair while Josephine rinses her cuff and banks the address (Ep 4) | Alice sends the Lost One to Jennie's because it's the one address the Guard doesn't have (Ep 7). Alice sees Josephine notice her blue hem a half-second too late, and knows she gave the address away herself (Ep 8); Josephine sends the maid to Nixon. Nixon tells Nathaniel and Alice it was his mother's card (Ep 8, the yard) |
 | Miriam buys *J. Harding — three berths* (Ep 1, Vykra discipline, no Bounds names); "Tomorrow you choose where" (Ep 1); Nathaniel finds it in Jamie's coat and hides it from Nixon to protect his brother's secret (Eps 2, 5); meets Alice & the Lost One as strangers (Ep 3) | On the cellar step Alice explains Josephine went to stop Miriam taking Jamie away — both realize together who the third berth was for (Ep 10). At the ramp it stays in her pocket and she offers the Lost One the ship instead (Ep 10) |
 | "My father's first question wasn't who killed him — it was whether he'd opened anything. If the Guard takes her, he gets her first. I want her first." (Ep 3) | He refuses Nixon her whereabouts (Ep 5); demands Crown seal "before Eldgard sees the record" (Ep 8); turns the wheel the other way (Ep 10) |
 | Byron puts his name to "the green came up before the girl" (Ep 7) | Gin Lane sends the mob on to the canal basin; the Bounds stair is clear when the Lost One walks home (Ep 7) |
@@ -157,9 +157,8 @@ Unset: Marsh's arrest date, Nixon's mother's name, the exact year of the crash.
 | Cryo-sealed flesh: Alice's thumb misses Miriam's collarbone scar in dim lamplight and finds no bridge stab wound (Ep 2 Sc 11) | Grise checks the clean collarbone at the laundry and knows it isn't Miriam (Ep 4 Sc 8) |
 | Marsh's 20 years of quiet cleaning days vs. **dual resonance** (seeded in Ep 8 Sc 14: frost spiders 3 inches across the glass at her touch) | The Lost One slams her own free hand onto the glass to meet Morgana's palm, cracking the pane (Ep 9 Sc 9) |
 | Alistair drops the pod's manual key into acid (Ep 10 cold open); Tamara's cipher page proves it Saturday night | Eldgard cannot transfer the child without Nathaniel — explains why he waits and comes unarmed in Ep 9 Sc 9 |
-| Young Jamie reads by a forbidden candle (Ep 9 cold open) | St. Bartholomew's children's ward drops to candles (Ep 10 Sc 7) |
 | Ajax carries Hector's coat (Eps 3, 9) | Ajax carries Tamara's dark-blue cloak from Gin Lane over his arm at the depots (Ep 10 Sc 9) |
-| Alice snaps back too fiercely defending Nathaniel at the laundry (Ep 4 Sc 8); Eldgard circles Gin Lane (Ep 5) and buys 12 minutes of optics over the steam whistle (Ep 6) | Grise flags Alice's attachment to Josephine (Ep 6 Sc 9); Gin Lane's blast is coldly administrative, not accidental |
+| Alice snaps back too fiercely defending Nathaniel at the laundry (Ep 4 Sc 8); Eldgard circles Gin Lane and buys 12 minutes of optics over the steam whistle (Ep 6) | Grise flags Alice's attachment to Josephine (Ep 6 Sc 9); Gin Lane's blast is coldly administrative, not accidental |
 | Nathaniel demands Crown-seal Newgate custody before Eldgard sees the record (Ep 8 Sc 3); Tamara swallows the beacon warning at Eldgard's glance at her ink-smudged bridal glove and locks eyes with Alice (Ep 8 Sc 10) | Eldgard's noon override betrays *both* friends; Tamara's silence brings the ship over Tyburn (Ep 10) |
 | Jennie confesses the bridge arch on her knees; "She is really, truly gone" (Ep 6) | Jennie keeps it from Alice. In the riot she has to take the hand that told her (Ep 7); she names Josephine to Alice (Ep 8) and signs (Ep 9) |
 | "The spare orange you always carried" (Ep 6) | The orange in Jennie's room at dawn (Ep 10) |

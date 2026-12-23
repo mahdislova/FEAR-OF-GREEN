@@ -3,7 +3,7 @@
 **Age:** 25. **Role:** catalyst. Eldest son and heir.
 **Look:** to be written.
 
-- **Imprinted in 1873** with resistance to the Harding aura: the only Harding immune to it.
+- **1873:** Morgana's child came to him too, the same night it left the lock in Nathaniel (revealed Ep 9).
 - **Initiated on his 25th birthday:** shown the core. Morgana asks him: "Where is my child?"
 - **His plan:** free the child, not the mother (he can't bring himself to darken London), and run with Miriam. Half heroism, half cowardice.
 - **Ep 1:** breaks the ornament and frees the child.
