@@ -10,3 +10,4 @@ Earlier drafts (Episodes 1–4 scenes, the Eps 1–4 atlas, the Episode 1 prose 
 - `story-verdict.md`: full evaluation of the season (22 Dec 2026): cold-read log, verdict, canon-versus-page gaps, a grade for every scene, root causes and the route to scripts. Review, not canon.
 - `story-verdict-second-read.md`: a second, separately written answer to the same evaluation brief (22 Dec 2026), with a comparison of the two. Review, not canon.
 - `story-verdict-final.md`: **start here.** Settles the two verdicts above into one answer: one fault, seven moves, a cut list, and five questions for the writer (23 Dec 2026). Review, not canon.
+- `development-stage-1-diagnosis.md`: Stage 1 of the development pass (23 Dec 2026): what is canon, uncertain and contradictory, ten opportunities beyond the verdict, and recommendations on the five open decisions. Proposal, not canon.
